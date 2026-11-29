@@ -3,7 +3,9 @@ import sys, importlib, math
 sys.path.insert(0, ".")
 from kit import *
 from PIL import Image, ImageDraw
-mod = importlib.import_module(sys.argv[1]); lines = getattr(__import__("lines48"), sys.argv[2])
+mod = importlib.import_module(sys.argv[1])
+_lm, _lv = sys.argv[2].split(":") if ":" in sys.argv[2] else ("lines48", sys.argv[2])   # e.g. lines49:SHARMA6
+lines = getattr(__import__(_lm), _lv)
 R = Reel(mod.NAME, "story", lines); t = .25
 for L in lines:
     t += L.pre; L.t0 = t; L.t1 = t + max(1.2, len(L.say) / 14); t = L.t1 + L.gap
