@@ -4,7 +4,8 @@ from cast import *
 
 W, H, FPS = 1080, 1920, 30
 import os, importlib.util
-EPDIR = os.environ.get('EPDIR', '/home/claude/reel/ep01')
+HERE = os.path.dirname(os.path.abspath(__file__))
+EPDIR = os.path.abspath(os.environ.get('EPDIR', os.path.join(HERE, 'ep01')))
 TL = json.load(open(f'{EPDIR}/timeline.json'))
 VO, VSR = sf.read(f'{EPDIR}/vo.wav', dtype='float32')
 DUR = len(VO) / VSR + 0.5
@@ -13,7 +14,7 @@ NF = int(DUR * FPS)
 hop = VSR // FPS
 env = np.array([np.sqrt(np.mean(VO[i*hop:(i+1)*hop]**2)) if i*hop < len(VO) else 0 for i in range(NF + 2)])
 env = np.clip(env / (np.percentile(env[env > 0.005], 90) + 1e-6), 0, 1)
-LILITA = skia.Typeface.MakeFromFile('/root/fonts/LilitaOne-Regular.ttf')
+LILITA = skia.Typeface.MakeFromFile(os.path.join(HERE, 'fonts', 'LilitaOne-Regular.ttf'))
 
 def talk(spk, T):
     for l in TL:
