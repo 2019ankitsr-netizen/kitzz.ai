@@ -1,0 +1,882 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 4.323,
+  "words": [
+   [
+    0.25,
+    "Poori"
+   ],
+   [
+    0.517,
+    "duniya"
+   ],
+   [
+    0.851,
+    "ki"
+   ],
+   [
+    1.051,
+    "race..."
+   ],
+   [
+    1.652,
+    "aur"
+   ],
+   [
+    1.919,
+    "Ganesh"
+   ],
+   [
+    2.253,
+    "ji"
+   ],
+   [
+    2.453,
+    "ne"
+   ],
+   [
+    2.654,
+    "ek"
+   ],
+   [
+    2.921,
+    "kadam"
+   ],
+   [
+    3.255,
+    "bhi"
+   ],
+   [
+    3.455,
+    "nahi"
+   ],
+   [
+    3.722,
+    "dauda."
+   ]
+  ],
+  "rom": "Poori duniya ki race... aur Ganesh ji ne ek kadam bhi nahi dauda."
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "hook2",
+  "start": 4.428,
+  "end": 6.442,
+  "words": [
+   [
+    4.428,
+    "Phir"
+   ],
+   [
+    4.652,
+    "bhi"
+   ],
+   [
+    4.82,
+    "woh"
+   ],
+   [
+    4.987,
+    "jeet"
+   ],
+   [
+    5.211,
+    "gaye."
+   ],
+   [
+    5.714,
+    "Par"
+   ],
+   [
+    5.938,
+    "kaise?"
+   ]
+  ],
+  "rom": "Phir bhi woh jeet gaye. Par kaise?"
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "narad_arrive",
+  "start": 6.687,
+  "end": 10.189,
+  "words": [
+   [
+    6.687,
+    "Ek"
+   ],
+   [
+    6.899,
+    "din,"
+   ],
+   [
+    7.376,
+    "Kailash"
+   ],
+   [
+    7.642,
+    "par"
+   ],
+   [
+    7.854,
+    "Narad"
+   ],
+   [
+    8.119,
+    "Muni"
+   ],
+   [
+    8.331,
+    "aaye..."
+   ],
+   [
+    8.809,
+    "haath"
+   ],
+   [
+    9.021,
+    "mein"
+   ],
+   [
+    9.18,
+    "ek"
+   ],
+   [
+    9.393,
+    "sunehra"
+   ],
+   [
+    9.711,
+    "phal."
+   ]
+  ],
+  "rom": "Ek din, Kailash par Narad Muni aaye... haath mein ek sunehra phal."
+ },
+ {
+  "id": "04",
+  "spk": "NARAD",
+  "shot": "narad_talk",
+  "start": 10.329,
+  "end": 13.897,
+  "words": [
+   [
+    10.329,
+    "Narayan"
+   ],
+   [
+    10.658,
+    "Narayan!"
+   ],
+   [
+    11.262,
+    "Ye"
+   ],
+   [
+    11.426,
+    "gyaan"
+   ],
+   [
+    11.701,
+    "ka"
+   ],
+   [
+    11.866,
+    "phal"
+   ],
+   [
+    12.085,
+    "hai..."
+   ],
+   [
+    12.524,
+    "par"
+   ],
+   [
+    12.744,
+    "sirf"
+   ],
+   [
+    13.018,
+    "ek"
+   ],
+   [
+    13.238,
+    "ke"
+   ],
+   [
+    13.403,
+    "liye."
+   ]
+  ],
+  "rom": "Narayan Narayan! Ye gyaan ka phal hai... par sirf ek ke liye."
+ },
+ {
+  "id": "05",
+  "spk": "N",
+  "shot": "family",
+  "start": 14.072,
+  "end": 15.989,
+  "words": [
+   [
+    14.072,
+    "Shiv"
+   ],
+   [
+    14.291,
+    "ji"
+   ],
+   [
+    14.455,
+    "ke"
+   ],
+   [
+    14.619,
+    "do"
+   ],
+   [
+    14.784,
+    "bete."
+   ],
+   [
+    15.277,
+    "Phal"
+   ],
+   [
+    15.496,
+    "ek."
+   ]
+  ],
+  "rom": "Shiv ji ke do bete. Phal ek."
+ },
+ {
+  "id": "06",
+  "spk": "PARVATI",
+  "shot": "parvati",
+  "start": 16.199,
+  "end": 21.072,
+  "words": [
+   [
+    16.199,
+    "Jo"
+   ],
+   [
+    16.431,
+    "sabse"
+   ],
+   [
+    16.818,
+    "pehle"
+   ],
+   [
+    17.205,
+    "poori"
+   ],
+   [
+    17.514,
+    "duniya"
+   ],
+   [
+    17.901,
+    "ka"
+   ],
+   [
+    18.133,
+    "chakkar"
+   ],
+   [
+    18.597,
+    "lagakar"
+   ],
+   [
+    19.061,
+    "lautega,"
+   ],
+   [
+    19.835,
+    "phal"
+   ],
+   [
+    20.144,
+    "usi"
+   ],
+   [
+    20.453,
+    "ka."
+   ]
+  ],
+  "rom": "Jo sabse pehle poori duniya ka chakkar lagakar lautega, phal usi ka."
+ },
+ {
+  "id": "07",
+  "spk": "KARTIK",
+  "shot": "kartik",
+  "start": 21.212,
+  "end": 22.325,
+  "words": [
+   [
+    21.212,
+    "Ye"
+   ],
+   [
+    21.351,
+    "toh"
+   ],
+   [
+    21.49,
+    "bahut"
+   ],
+   [
+    21.722,
+    "aasaan"
+   ],
+   [
+    21.954,
+    "hai!"
+   ]
+  ],
+  "rom": "Ye toh bahut aasaan hai!"
+ },
+ {
+  "id": "08",
+  "spk": "N",
+  "shot": "fly",
+  "start": 22.405,
+  "end": 25.586,
+  "words": [
+   [
+    22.405,
+    "Kartikeya"
+   ],
+   [
+    22.81,
+    "apne"
+   ],
+   [
+    23.099,
+    "mor"
+   ],
+   [
+    23.33,
+    "par"
+   ],
+   [
+    23.561,
+    "baithe..."
+   ],
+   [
+    24.082,
+    "aur"
+   ],
+   [
+    24.313,
+    "zoom!"
+   ],
+   [
+    24.834,
+    "Udd"
+   ],
+   [
+    25.065,
+    "gaye."
+   ]
+  ],
+  "rom": "Kartikeya apne mor par baithe... aur zoom! Udd gaye."
+ },
+ {
+  "id": "09",
+  "spk": "N",
+  "shot": "mouse",
+  "start": 25.726,
+  "end": 28.847,
+  "words": [
+   [
+    25.726,
+    "Aur"
+   ],
+   [
+    25.966,
+    "Ganesh"
+   ],
+   [
+    26.266,
+    "ji?"
+   ],
+   [
+    26.746,
+    "Unki"
+   ],
+   [
+    27.046,
+    "sawaari..."
+   ],
+   [
+    27.646,
+    "ek"
+   ],
+   [
+    27.886,
+    "chhota"
+   ],
+   [
+    28.126,
+    "sa"
+   ],
+   [
+    28.306,
+    "chooha."
+   ]
+  ],
+  "rom": "Aur Ganesh ji? Unki sawaari... ek chhota sa chooha."
+ },
+ {
+  "id": "10",
+  "spk": "MUSHAK",
+  "shot": "mouse_talk",
+  "start": 28.952,
+  "end": 30.982,
+  "words": [
+   [
+    28.952,
+    "Prabhu..."
+   ],
+   [
+    29.5,
+    "hum"
+   ],
+   [
+    29.72,
+    "toh"
+   ],
+   [
+    29.884,
+    "agle"
+   ],
+   [
+    30.159,
+    "saal"
+   ],
+   [
+    30.378,
+    "pahunchenge."
+   ]
+  ],
+  "rom": "Prabhu... hum toh agle saal pahunchenge."
+ },
+ {
+  "id": "11",
+  "spk": "N",
+  "shot": "circle",
+  "start": 31.227,
+  "end": 36.248,
+  "words": [
+   [
+    31.227,
+    "Ganesh"
+   ],
+   [
+    31.562,
+    "ji"
+   ],
+   [
+    31.762,
+    "muskuraaye."
+   ],
+   [
+    32.566,
+    "Uthe..."
+   ],
+   [
+    33.168,
+    "aur"
+   ],
+   [
+    33.436,
+    "Mata-Pita"
+   ],
+   [
+    33.838,
+    "ke"
+   ],
+   [
+    34.039,
+    "chaaron"
+   ],
+   [
+    34.307,
+    "or..."
+   ],
+   [
+    34.909,
+    "teen"
+   ],
+   [
+    35.177,
+    "chakkar"
+   ],
+   [
+    35.579,
+    "lagaaye."
+   ]
+  ],
+  "rom": "Ganesh ji muskuraaye. Uthe... aur Mata-Pita ke chaaron or... teen chakkar lagaaye."
+ },
+ {
+  "id": "12",
+  "spk": "GANESH",
+  "shot": "ganesh_talk",
+  "start": 36.388,
+  "end": 39.579,
+  "words": [
+   [
+    36.388,
+    "Maa,"
+   ],
+   [
+    36.909,
+    "Pitaji..."
+   ],
+   [
+    37.56,
+    "meri"
+   ],
+   [
+    37.821,
+    "poori"
+   ],
+   [
+    38.081,
+    "duniya"
+   ],
+   [
+    38.407,
+    "toh"
+   ],
+   [
+    38.602,
+    "aap"
+   ],
+   [
+    38.863,
+    "hi"
+   ],
+   [
+    39.058,
+    "ho."
+   ]
+  ],
+  "rom": "Maa, Pitaji... meri poori duniya toh aap hi ho."
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "give_fruit",
+  "start": 39.859,
+  "end": 43.007,
+  "words": [
+   [
+    39.859,
+    "Shiv"
+   ],
+   [
+    40.088,
+    "ji"
+   ],
+   [
+    40.26,
+    "muskuraaye..."
+   ],
+   [
+    40.947,
+    "aur"
+   ],
+   [
+    41.175,
+    "phal"
+   ],
+   [
+    41.404,
+    "Ganesh"
+   ],
+   [
+    41.691,
+    "ke"
+   ],
+   [
+    41.862,
+    "haath"
+   ],
+   [
+    42.091,
+    "mein"
+   ],
+   [
+    42.263,
+    "rakh"
+   ],
+   [
+    42.492,
+    "diya."
+   ]
+  ],
+  "rom": "Shiv ji muskuraaye... aur phal Ganesh ke haath mein rakh diya."
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "return",
+  "start": 43.147,
+  "end": 45.789,
+  "words": [
+   [
+    43.147,
+    "Tabhi"
+   ],
+   [
+    43.411,
+    "Kartikeya"
+   ],
+   [
+    43.874,
+    "laute."
+   ],
+   [
+    44.468,
+    "Poori"
+   ],
+   [
+    44.732,
+    "duniya"
+   ],
+   [
+    45.062,
+    "ghoomkar."
+   ]
+  ],
+  "rom": "Tabhi Kartikeya laute. Poori duniya ghoomkar."
+ },
+ {
+  "id": "15",
+  "spk": "KARTIK",
+  "shot": "kartik_shock",
+  "start": 45.869,
+  "end": 47.89,
+  "words": [
+   [
+    45.869,
+    "Main"
+   ],
+   [
+    46.017,
+    "jeet"
+   ],
+   [
+    46.214,
+    "gaya!"
+   ],
+   [
+    46.657,
+    "...Ye"
+   ],
+   [
+    46.805,
+    "phal"
+   ],
+   [
+    47.002,
+    "iske"
+   ],
+   [
+    47.249,
+    "paas"
+   ],
+   [
+    47.446,
+    "kaise?"
+   ]
+  ],
+  "rom": "Main jeet gaya! ...Ye phal iske paas kaise?"
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "moral",
+  "start": 48.135,
+  "end": 53.4,
+  "words": [
+   [
+    48.135,
+    "Duniya"
+   ],
+   [
+    48.486,
+    "ghoomne"
+   ],
+   [
+    48.837,
+    "se"
+   ],
+   [
+    49.047,
+    "nahi..."
+   ],
+   [
+    49.679,
+    "jinse"
+   ],
+   [
+    50.03,
+    "aapki"
+   ],
+   [
+    50.381,
+    "duniya"
+   ],
+   [
+    50.732,
+    "hai,"
+   ],
+   [
+    51.294,
+    "unhe"
+   ],
+   [
+    51.645,
+    "poojne"
+   ],
+   [
+    51.996,
+    "se"
+   ],
+   [
+    52.207,
+    "jeet"
+   ],
+   [
+    52.487,
+    "milti"
+   ],
+   [
+    52.838,
+    "hai."
+   ]
+  ],
+  "rom": "Duniya ghoomne se nahi... jinse aapki duniya hai, unhe poojne se jeet milti hai."
+ },
+ {
+  "id": "17",
+  "spk": "N",
+  "shot": "leave",
+  "start": 53.645,
+  "end": 57.567,
+  "words": [
+   [
+    53.645,
+    "Par"
+   ],
+   [
+    53.89,
+    "Kartikeya"
+   ],
+   [
+    54.319,
+    "naraaz"
+   ],
+   [
+    54.626,
+    "hokar"
+   ],
+   [
+    54.932,
+    "Kailash"
+   ],
+   [
+    55.239,
+    "chhod"
+   ],
+   [
+    55.484,
+    "gaye."
+   ],
+   [
+    56.035,
+    "Kahan?"
+   ],
+   [
+    56.587,
+    "Part"
+   ],
+   [
+    56.893,
+    "2"
+   ],
+   [
+    57.077,
+    "mein."
+   ]
+  ],
+  "rom": "Par Kartikeya naraaz hokar Kailash chhod gaye. Kahan? Part 2 mein."
+ },
+ {
+  "id": "18",
+  "spk": "N",
+  "shot": "cta",
+  "start": 57.672,
+  "end": 62.152,
+  "words": [
+   [
+    57.672,
+    "Follow"
+   ],
+   [
+    57.961,
+    "karo..."
+   ],
+   [
+    58.612,
+    "aur"
+   ],
+   [
+    58.901,
+    "ye"
+   ],
+   [
+    59.117,
+    "reel"
+   ],
+   [
+    59.406,
+    "use"
+   ],
+   [
+    59.695,
+    "bhejo"
+   ],
+   [
+    59.984,
+    "jiski"
+   ],
+   [
+    60.346,
+    "duniya"
+   ],
+   [
+    60.707,
+    "uske"
+   ],
+   [
+    61.068,
+    "mummy-papa"
+   ],
+   [
+    61.574,
+    "hain."
+   ]
+  ],
+  "rom": "Follow karo... aur ye reel use bhejo jiski duniya uske mummy-papa hain."
+ }
+]

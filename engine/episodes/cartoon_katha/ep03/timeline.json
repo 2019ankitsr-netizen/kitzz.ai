@@ -1,0 +1,1130 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 5.561,
+  "words": [
+   [
+    0.25,
+    "Kashi"
+   ],
+   [
+    0.553,
+    "mein"
+   ],
+   [
+    0.781,
+    "Baba"
+   ],
+   [
+    1.085,
+    "Vishwanath"
+   ],
+   [
+    1.616,
+    "se"
+   ],
+   [
+    1.843,
+    "pehle..."
+   ],
+   [
+    2.602,
+    "log"
+   ],
+   [
+    2.906,
+    "ek"
+   ],
+   [
+    3.209,
+    "aur"
+   ],
+   [
+    3.512,
+    "darbaar"
+   ],
+   [
+    3.968,
+    "mein"
+   ],
+   [
+    4.195,
+    "haaziri"
+   ],
+   [
+    4.575,
+    "lagaate"
+   ],
+   [
+    4.954,
+    "hain."
+   ]
+  ],
+  "rom": "Kashi mein Baba Vishwanath se pehle... log ek aur darbaar mein haaziri lagaate hain."
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "kotwal",
+  "start": 5.666,
+  "end": 9.685,
+  "words": [
+   [
+    5.666,
+    "Kyunki"
+   ],
+   [
+    6.038,
+    "Kashi"
+   ],
+   [
+    6.336,
+    "mein"
+   ],
+   [
+    6.559,
+    "kuch"
+   ],
+   [
+    6.857,
+    "bhi..."
+   ],
+   [
+    7.452,
+    "inki"
+   ],
+   [
+    7.825,
+    "marzi"
+   ],
+   [
+    8.197,
+    "ke"
+   ],
+   [
+    8.42,
+    "bina"
+   ],
+   [
+    8.718,
+    "nahi"
+   ],
+   [
+    9.016,
+    "hota."
+   ]
+  ],
+  "rom": "Kyunki Kashi mein kuch bhi... inki marzi ke bina nahi hota."
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "reveal",
+  "start": 9.825,
+  "end": 13.693,
+  "words": [
+   [
+    9.825,
+    "Kashi"
+   ],
+   [
+    10.092,
+    "ke"
+   ],
+   [
+    10.292,
+    "Kotwal,"
+   ],
+   [
+    11.026,
+    "Kaal"
+   ],
+   [
+    11.292,
+    "Bhairav."
+   ],
+   [
+    11.959,
+    "Par"
+   ],
+   [
+    12.226,
+    "ye"
+   ],
+   [
+    12.426,
+    "Kotwal"
+   ],
+   [
+    12.826,
+    "bane"
+   ],
+   [
+    13.093,
+    "kaise?"
+   ]
+  ],
+  "rom": "Kashi ke Kotwal, Kaal Bhairav. Par ye Kotwal bane kaise?"
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "debate",
+  "start": 13.903,
+  "end": 18.467,
+  "words": [
+   [
+    13.903,
+    "Bahut"
+   ],
+   [
+    14.224,
+    "pehle,"
+   ],
+   [
+    14.867,
+    "Brahma"
+   ],
+   [
+    15.253,
+    "ji"
+   ],
+   [
+    15.446,
+    "aur"
+   ],
+   [
+    15.703,
+    "Vishnu"
+   ],
+   [
+    16.024,
+    "ji"
+   ],
+   [
+    16.217,
+    "mein"
+   ],
+   [
+    16.41,
+    "behes"
+   ],
+   [
+    16.732,
+    "hui..."
+   ],
+   [
+    17.31,
+    "sabse"
+   ],
+   [
+    17.632,
+    "bada"
+   ],
+   [
+    17.889,
+    "kaun?"
+   ]
+  ],
+  "rom": "Bahut pehle, Brahma ji aur Vishnu ji mein behes hui... sabse bada kaun?"
+ },
+ {
+  "id": "05",
+  "spk": "N",
+  "shot": "pillar",
+  "start": 18.607,
+  "end": 22.251,
+  "words": [
+   [
+    18.607,
+    "Tabhi"
+   ],
+   [
+    18.877,
+    "unke"
+   ],
+   [
+    19.215,
+    "beech"
+   ],
+   [
+    19.484,
+    "prakat"
+   ],
+   [
+    19.889,
+    "hua..."
+   ],
+   [
+    20.497,
+    "aag"
+   ],
+   [
+    20.766,
+    "ka"
+   ],
+   [
+    20.969,
+    "ek"
+   ],
+   [
+    21.239,
+    "anant"
+   ],
+   [
+    21.576,
+    "stambh."
+   ]
+  ],
+  "rom": "Tabhi unke beech prakat hua... aag ka ek anant stambh."
+ },
+ {
+  "id": "06",
+  "spk": "N",
+  "shot": "bet",
+  "start": 22.391,
+  "end": 26.004,
+  "words": [
+   [
+    22.391,
+    "Shart"
+   ],
+   [
+    22.708,
+    "lagi."
+   ],
+   [
+    23.278,
+    "Jo"
+   ],
+   [
+    23.469,
+    "iska"
+   ],
+   [
+    23.786,
+    "chhor"
+   ],
+   [
+    24.039,
+    "dhoondh"
+   ],
+   [
+    24.293,
+    "lega,"
+   ],
+   [
+    24.863,
+    "wahi"
+   ],
+   [
+    25.117,
+    "sabse"
+   ],
+   [
+    25.434,
+    "bada."
+   ]
+  ],
+  "rom": "Shart lagi. Jo iska chhor dhoondh lega, wahi sabse bada."
+ },
+ {
+  "id": "07",
+  "spk": "N",
+  "shot": "search",
+  "start": 26.144,
+  "end": 30.639,
+  "words": [
+   [
+    26.144,
+    "Vishnu"
+   ],
+   [
+    26.448,
+    "ji"
+   ],
+   [
+    26.63,
+    "neeche"
+   ],
+   [
+    26.873,
+    "gaye,"
+   ],
+   [
+    27.42,
+    "Brahma"
+   ],
+   [
+    27.784,
+    "ji"
+   ],
+   [
+    27.967,
+    "upar."
+   ],
+   [
+    28.574,
+    "Yugon"
+   ],
+   [
+    28.817,
+    "tak..."
+   ],
+   [
+    29.364,
+    "koi"
+   ],
+   [
+    29.607,
+    "chhor"
+   ],
+   [
+    29.85,
+    "nahi"
+   ],
+   [
+    30.092,
+    "mila."
+   ]
+  ],
+  "rom": "Vishnu ji neeche gaye, Brahma ji upar. Yugon tak... koi chhor nahi mila."
+ },
+ {
+  "id": "08",
+  "spk": "VISHNU",
+  "shot": "vishnu_talk",
+  "start": 30.779,
+  "end": 33.352,
+  "words": [
+   [
+    30.779,
+    "Main"
+   ],
+   [
+    30.963,
+    "haar"
+   ],
+   [
+    31.208,
+    "maanta"
+   ],
+   [
+    31.514,
+    "hoon."
+   ],
+   [
+    32.004,
+    "Iska"
+   ],
+   [
+    32.311,
+    "koi"
+   ],
+   [
+    32.556,
+    "ant"
+   ],
+   [
+    32.801,
+    "nahi."
+   ]
+  ],
+  "rom": "Main haar maanta hoon. Iska koi ant nahi."
+ },
+ {
+  "id": "09",
+  "spk": "BRAHMA",
+  "shot": "brahma_talk",
+  "start": 33.492,
+  "end": 35.193,
+  "words": [
+   [
+    33.492,
+    "Maine"
+   ],
+   [
+    33.705,
+    "toh"
+   ],
+   [
+    33.864,
+    "upar"
+   ],
+   [
+    34.13,
+    "ka"
+   ],
+   [
+    34.289,
+    "chhor"
+   ],
+   [
+    34.502,
+    "dekh"
+   ],
+   [
+    34.715,
+    "liya!"
+   ]
+  ],
+  "rom": "Maine toh upar ka chhor dekh liya!"
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "shiva_appear",
+  "start": 35.368,
+  "end": 38.767,
+  "words": [
+   [
+    35.368,
+    "Jhooth."
+   ],
+   [
+    35.905,
+    "Aur"
+   ],
+   [
+    36.143,
+    "us"
+   ],
+   [
+    36.382,
+    "jhooth"
+   ],
+   [
+    36.621,
+    "par..."
+   ],
+   [
+    37.157,
+    "stambh"
+   ],
+   [
+    37.455,
+    "se"
+   ],
+   [
+    37.634,
+    "Shiv"
+   ],
+   [
+    37.873,
+    "prakat"
+   ],
+   [
+    38.231,
+    "hue."
+   ]
+  ],
+  "rom": "Jhooth. Aur us jhooth par... stambh se Shiv prakat hue."
+ },
+ {
+  "id": "11",
+  "spk": "N",
+  "shot": "birth",
+  "start": 38.907,
+  "end": 46.015,
+  "words": [
+   [
+    38.907,
+    "Brahma"
+   ],
+   [
+    39.361,
+    "ji"
+   ],
+   [
+    39.588,
+    "ka"
+   ],
+   [
+    39.815,
+    "paanchvaan"
+   ],
+   [
+    40.193,
+    "sir"
+   ],
+   [
+    40.495,
+    "phir"
+   ],
+   [
+    40.798,
+    "bhi"
+   ],
+   [
+    41.025,
+    "ahankaar"
+   ],
+   [
+    41.478,
+    "mein"
+   ],
+   [
+    41.705,
+    "bolta"
+   ],
+   [
+    42.083,
+    "raha."
+   ],
+   [
+    42.764,
+    "Tab"
+   ],
+   [
+    43.066,
+    "Shiv"
+   ],
+   [
+    43.369,
+    "ke"
+   ],
+   [
+    43.596,
+    "krodh"
+   ],
+   [
+    43.974,
+    "se"
+   ],
+   [
+    44.201,
+    "janme..."
+   ],
+   [
+    44.957,
+    "Kaal"
+   ],
+   [
+    45.259,
+    "Bhairav."
+   ]
+  ],
+  "rom": "Brahma ji ka paanchvaan sir phir bhi ahankaar mein bolta raha. Tab Shiv ke krodh se janme... Kaal Bhairav."
+ },
+ {
+  "id": "12",
+  "spk": "N",
+  "shot": "strike",
+  "start": 46.19,
+  "end": 50.095,
+  "words": [
+   [
+    46.19,
+    "Ek"
+   ],
+   [
+    46.469,
+    "naakhun"
+   ],
+   [
+    46.818,
+    "ke"
+   ],
+   [
+    47.027,
+    "vaar"
+   ],
+   [
+    47.306,
+    "se..."
+   ],
+   [
+    47.864,
+    "jhooth"
+   ],
+   [
+    48.143,
+    "bolne"
+   ],
+   [
+    48.491,
+    "wala"
+   ],
+   [
+    48.77,
+    "paanchvaan"
+   ],
+   [
+    49.119,
+    "sir"
+   ],
+   [
+    49.397,
+    "alag."
+   ]
+  ],
+  "rom": "Ek naakhun ke vaar se... jhooth bolne wala paanchvaan sir alag."
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "stuck",
+  "start": 50.27,
+  "end": 55.457,
+  "words": [
+   [
+    50.27,
+    "Par"
+   ],
+   [
+    50.536,
+    "woh"
+   ],
+   [
+    50.735,
+    "kapaal"
+   ],
+   [
+    51.068,
+    "Bhairav"
+   ],
+   [
+    51.4,
+    "ke"
+   ],
+   [
+    51.6,
+    "haath"
+   ],
+   [
+    51.866,
+    "se"
+   ],
+   [
+    52.065,
+    "chipak"
+   ],
+   [
+    52.398,
+    "gaya."
+   ],
+   [
+    52.996,
+    "Aur"
+   ],
+   [
+    53.262,
+    "peeche"
+   ],
+   [
+    53.528,
+    "pad"
+   ],
+   [
+    53.794,
+    "gaya"
+   ],
+   [
+    54.06,
+    "Brahmahatya"
+   ],
+   [
+    54.659,
+    "ka"
+   ],
+   [
+    54.858,
+    "paap."
+   ]
+  ],
+  "rom": "Par woh kapaal Bhairav ke haath se chipak gaya. Aur peeche pad gaya Brahmahatya ka paap."
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "wander",
+  "start": 55.597,
+  "end": 58.91,
+  "words": [
+   [
+    55.597,
+    "Bhairav"
+   ],
+   [
+    55.935,
+    "teerth-teerth"
+   ],
+   [
+    56.476,
+    "bhatke..."
+   ],
+   [
+    57.152,
+    "par"
+   ],
+   [
+    57.422,
+    "paap"
+   ],
+   [
+    57.693,
+    "peechha"
+   ],
+   [
+    57.963,
+    "karta"
+   ],
+   [
+    58.302,
+    "raha."
+   ]
+  ],
+  "rom": "Bhairav teerth-teerth bhatke... par paap peechha karta raha."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "kashi_enter",
+  "start": 59.05,
+  "end": 63.78,
+  "words": [
+   [
+    59.05,
+    "Phir"
+   ],
+   [
+    59.35,
+    "jaise"
+   ],
+   [
+    59.651,
+    "hi"
+   ],
+   [
+    59.876,
+    "unhone"
+   ],
+   [
+    60.326,
+    "Kashi"
+   ],
+   [
+    60.627,
+    "mein"
+   ],
+   [
+    60.852,
+    "kadam"
+   ],
+   [
+    61.227,
+    "rakha..."
+   ],
+   [
+    61.903,
+    "kapaal"
+   ],
+   [
+    62.278,
+    "haath"
+   ],
+   [
+    62.579,
+    "se"
+   ],
+   [
+    62.804,
+    "gir"
+   ],
+   [
+    63.104,
+    "gaya."
+   ]
+  ],
+  "rom": "Phir jaise hi unhone Kashi mein kadam rakha... kapaal haath se gir gaya."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "kapal_mochan",
+  "start": 63.92,
+  "end": 66.477,
+  "words": [
+   [
+    63.92,
+    "Woh"
+   ],
+   [
+    64.107,
+    "jagah"
+   ],
+   [
+    64.419,
+    "aaj"
+   ],
+   [
+    64.668,
+    "kehlaati"
+   ],
+   [
+    65.042,
+    "hai..."
+   ],
+   [
+    65.541,
+    "Kapaal"
+   ],
+   [
+    65.853,
+    "Mochan."
+   ]
+  ],
+  "rom": "Woh jagah aaj kehlaati hai... Kapaal Mochan."
+ },
+ {
+  "id": "17",
+  "spk": "SHIVA",
+  "shot": "shiva_order",
+  "start": 66.687,
+  "end": 69.487,
+  "words": [
+   [
+    66.687,
+    "Bhairav,"
+   ],
+   [
+    67.354,
+    "aaj"
+   ],
+   [
+    67.62,
+    "se"
+   ],
+   [
+    67.82,
+    "tum"
+   ],
+   [
+    68.087,
+    "Kashi"
+   ],
+   [
+    68.354,
+    "ke"
+   ],
+   [
+    68.554,
+    "Kotwal"
+   ],
+   [
+    68.954,
+    "ho."
+   ]
+  ],
+  "rom": "Bhairav, aaj se tum Kashi ke Kotwal ho."
+ },
+ {
+  "id": "18",
+  "spk": "N",
+  "shot": "today",
+  "start": 69.697,
+  "end": 78.65,
+  "words": [
+   [
+    69.697,
+    "Isiliye"
+   ],
+   [
+    70.16,
+    "aaj"
+   ],
+   [
+    70.469,
+    "bhi"
+   ],
+   [
+    70.7,
+    "Kashi"
+   ],
+   [
+    71.009,
+    "jao,"
+   ],
+   [
+    71.704,
+    "toh"
+   ],
+   [
+    71.935,
+    "Bhairav"
+   ],
+   [
+    72.321,
+    "Baba"
+   ],
+   [
+    72.63,
+    "se"
+   ],
+   [
+    72.861,
+    "ijaazat"
+   ],
+   [
+    73.324,
+    "zaroor"
+   ],
+   [
+    73.71,
+    "lo."
+   ],
+   [
+    74.328,
+    "Aur"
+   ],
+   [
+    74.637,
+    "unke"
+   ],
+   [
+    75.022,
+    "vaahan,"
+   ],
+   [
+    75.794,
+    "kutte"
+   ],
+   [
+    76.18,
+    "ko"
+   ],
+   [
+    76.412,
+    "khaana"
+   ],
+   [
+    76.72,
+    "khilaana"
+   ],
+   [
+    77.106,
+    "shubh"
+   ],
+   [
+    77.415,
+    "maana"
+   ],
+   [
+    77.724,
+    "jaata"
+   ],
+   [
+    78.032,
+    "hai."
+   ]
+  ],
+  "rom": "Isiliye aaj bhi Kashi jao, toh Bhairav Baba se ijaazat zaroor lo. Aur unke vaahan, kutte ko khaana khilaana shubh maana jaata hai."
+ },
+ {
+  "id": "19",
+  "spk": "N",
+  "shot": "jayanti",
+  "start": 78.825,
+  "end": 81.533,
+  "words": [
+   [
+    78.825,
+    "Ek"
+   ],
+   [
+    79.134,
+    "December"
+   ],
+   [
+    79.599,
+    "ko"
+   ],
+   [
+    79.831,
+    "hai"
+   ],
+   [
+    80.063,
+    "Kaal"
+   ],
+   [
+    80.373,
+    "Bhairav"
+   ],
+   [
+    80.759,
+    "Jayanti."
+   ]
+  ],
+  "rom": "Ek December ko hai Kaal Bhairav Jayanti."
+ },
+ {
+  "id": "20",
+  "spk": "N",
+  "shot": "cta",
+  "start": 81.708,
+  "end": 86.127,
+  "words": [
+   [
+    81.708,
+    "Ye"
+   ],
+   [
+    81.984,
+    "reel"
+   ],
+   [
+    82.261,
+    "us"
+   ],
+   [
+    82.537,
+    "dost"
+   ],
+   [
+    82.882,
+    "ko"
+   ],
+   [
+    83.089,
+    "bhejo..."
+   ],
+   [
+    83.711,
+    "jo"
+   ],
+   [
+    83.918,
+    "Kashi"
+   ],
+   [
+    84.194,
+    "jaane"
+   ],
+   [
+    84.47,
+    "ka"
+   ],
+   [
+    84.677,
+    "plan"
+   ],
+   [
+    85.022,
+    "bana"
+   ],
+   [
+    85.299,
+    "raha"
+   ],
+   [
+    85.575,
+    "hai."
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo... jo Kashi jaane ka plan bana raha hai."
+ }
+]

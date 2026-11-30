@@ -1,0 +1,5 @@
+SHIVA = dict(skin='#86b8e6', cloth='#e08a2e', tiger=True, jata=True, tripundra=True, snake=True, mala=True, legs='#e08a2e')
+PARVATI = dict(skin='#eaa77a', cloth='#c7283c', sash='#f2b731', longhair=True, hair='#1d1414', crown=True, bindi=True, earring=True, legs='#c7283c')
+NARAD = dict(skin='#f0c08a', cloth='#f08a24', beard=True, shikha=True, mala=True)
+GANESH = dict(skin='#f0a986', cloth='#f6c431', sash='#d7263d', ganesh=True, belly=True, legs='#f6c431')
+KARTIK = dict(skin='#d99a6c', cloth='#2e8b6e', sash='#d7263d', crown=True, hair='#1d1414', earring=True)

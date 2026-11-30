@@ -1,0 +1,1156 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 6.153,
+  "words": [
+   [
+    0.25,
+    "Ek"
+   ],
+   [
+    0.507,
+    "minute"
+   ],
+   [
+    0.827,
+    "mein"
+   ],
+   [
+    1.02,
+    "Mahabharat"
+   ],
+   [
+    1.469,
+    "khatam"
+   ],
+   [
+    1.79,
+    "kar"
+   ],
+   [
+    2.047,
+    "sakta"
+   ],
+   [
+    2.367,
+    "tha..."
+   ],
+   [
+    2.881,
+    "phir"
+   ],
+   [
+    3.137,
+    "bhi"
+   ],
+   [
+    3.33,
+    "yuddh"
+   ],
+   [
+    3.651,
+    "se"
+   ],
+   [
+    3.843,
+    "pehle"
+   ],
+   [
+    4.164,
+    "usne"
+   ],
+   [
+    4.485,
+    "apna"
+   ],
+   [
+    4.806,
+    "sir"
+   ],
+   [
+    5.062,
+    "daan"
+   ],
+   [
+    5.319,
+    "kar"
+   ],
+   [
+    5.576,
+    "diya."
+   ]
+  ],
+  "rom": "Ek minute mein Mahabharat khatam kar sakta tha... phir bhi yuddh se pehle usne apna sir daan kar diya."
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "who",
+  "start": 6.293,
+  "end": 8.242,
+  "words": [
+   [
+    6.293,
+    "Toh"
+   ],
+   [
+    6.47,
+    "aakhir,"
+   ],
+   [
+    7.061,
+    "kaun"
+   ],
+   [
+    7.297,
+    "tha"
+   ],
+   [
+    7.474,
+    "ye"
+   ],
+   [
+    7.651,
+    "yoddha?"
+   ]
+  ],
+  "rom": "Toh aakhir, kaun tha ye yoddha?"
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "family",
+  "start": 8.417,
+  "end": 11.503,
+  "words": [
+   [
+    8.417,
+    "Barbareek."
+   ],
+   [
+    9.205,
+    "Bheem"
+   ],
+   [
+    9.467,
+    "ka"
+   ],
+   [
+    9.664,
+    "pota."
+   ],
+   [
+    10.255,
+    "Ghatotkach"
+   ],
+   [
+    10.715,
+    "ka"
+   ],
+   [
+    10.912,
+    "beta."
+   ]
+  ],
+  "rom": "Barbareek. Bheem ka pota. Ghatotkach ka beta."
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "boon",
+  "start": 11.643,
+  "end": 15.83,
+  "words": [
+   [
+    11.643,
+    "Tapasya"
+   ],
+   [
+    12.036,
+    "se"
+   ],
+   [
+    12.232,
+    "khush"
+   ],
+   [
+    12.494,
+    "hokar,"
+   ],
+   [
+    13.148,
+    "Shiv"
+   ],
+   [
+    13.409,
+    "ji"
+   ],
+   [
+    13.606,
+    "ne"
+   ],
+   [
+    13.802,
+    "use"
+   ],
+   [
+    14.064,
+    "diye..."
+   ],
+   [
+    14.652,
+    "sirf"
+   ],
+   [
+    14.98,
+    "teen"
+   ],
+   [
+    15.241,
+    "baan."
+   ]
+  ],
+  "rom": "Tapasya se khush hokar, Shiv ji ne use diye... sirf teen baan."
+ },
+ {
+  "id": "05",
+  "spk": "N",
+  "shot": "arrows",
+  "start": 15.97,
+  "end": 19.855,
+  "words": [
+   [
+    15.97,
+    "Pehla"
+   ],
+   [
+    16.317,
+    "baan"
+   ],
+   [
+    16.594,
+    "nishaan"
+   ],
+   [
+    16.941,
+    "lagaata..."
+   ],
+   [
+    17.635,
+    "doosra"
+   ],
+   [
+    17.982,
+    "un"
+   ],
+   [
+    18.26,
+    "sabko"
+   ],
+   [
+    18.607,
+    "khatam"
+   ],
+   [
+    18.953,
+    "kar"
+   ],
+   [
+    19.231,
+    "deta."
+   ]
+  ],
+  "rom": "Pehla baan nishaan lagaata... doosra un sabko khatam kar deta."
+ },
+ {
+  "id": "06",
+  "spk": "N",
+  "shot": "meet",
+  "start": 20.03,
+  "end": 23.701,
+  "words": [
+   [
+    20.03,
+    "Raaste"
+   ],
+   [
+    20.364,
+    "mein"
+   ],
+   [
+    20.564,
+    "mila"
+   ],
+   [
+    20.831,
+    "ek"
+   ],
+   [
+    21.098,
+    "boodha"
+   ],
+   [
+    21.365,
+    "Brahman..."
+   ],
+   [
+    22.166,
+    "asal"
+   ],
+   [
+    22.5,
+    "mein,"
+   ],
+   [
+    23.034,
+    "Krishna."
+   ]
+  ],
+  "rom": "Raaste mein mila ek boodha Brahman... asal mein, Krishna."
+ },
+ {
+  "id": "07",
+  "spk": "OLD",
+  "shot": "old_laugh",
+  "start": 23.841,
+  "end": 26.478,
+  "words": [
+   [
+    23.841,
+    "Teen"
+   ],
+   [
+    24.111,
+    "baan"
+   ],
+   [
+    24.382,
+    "lekar"
+   ],
+   [
+    24.72,
+    "yuddh"
+   ],
+   [
+    25.058,
+    "jeetoge?"
+   ],
+   [
+    25.734,
+    "Ha"
+   ],
+   [
+    25.937,
+    "ha!"
+   ]
+  ],
+  "rom": "Teen baan lekar yuddh jeetoge? Ha ha!"
+ },
+ {
+  "id": "08",
+  "spk": "BARB",
+  "shot": "barb_conf",
+  "start": 26.583,
+  "end": 29.087,
+  "words": [
+   [
+    26.583,
+    "Teen"
+   ],
+   [
+    26.827,
+    "kya,"
+   ],
+   [
+    27.377,
+    "Baba..."
+   ],
+   [
+    27.927,
+    "ek"
+   ],
+   [
+    28.171,
+    "hi"
+   ],
+   [
+    28.354,
+    "kaafi"
+   ],
+   [
+    28.598,
+    "hai."
+   ]
+  ],
+  "rom": "Teen kya, Baba... ek hi kaafi hai."
+ },
+ {
+  "id": "09",
+  "spk": "OLD",
+  "shot": "tree_challenge",
+  "start": 29.227,
+  "end": 32.009,
+  "words": [
+   [
+    29.227,
+    "Achha?"
+   ],
+   [
+    29.819,
+    "Is"
+   ],
+   [
+    30.056,
+    "peepal"
+   ],
+   [
+    30.352,
+    "ka"
+   ],
+   [
+    30.529,
+    "har"
+   ],
+   [
+    30.766,
+    "patta"
+   ],
+   [
+    31.062,
+    "bhedkar"
+   ],
+   [
+    31.417,
+    "dikhao."
+   ]
+  ],
+  "rom": "Achha? Is peepal ka har patta bhedkar dikhao."
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "hide_leaf",
+  "start": 32.149,
+  "end": 37.899,
+  "words": [
+   [
+    32.149,
+    "Barbareek"
+   ],
+   [
+    32.659,
+    "ne"
+   ],
+   [
+    32.877,
+    "aankhein"
+   ],
+   [
+    33.168,
+    "band"
+   ],
+   [
+    33.459,
+    "keen..."
+   ],
+   [
+    34.042,
+    "aur"
+   ],
+   [
+    34.333,
+    "Krishna"
+   ],
+   [
+    34.697,
+    "ne"
+   ],
+   [
+    34.915,
+    "chupke"
+   ],
+   [
+    35.279,
+    "se"
+   ],
+   [
+    35.497,
+    "ek"
+   ],
+   [
+    35.788,
+    "patta"
+   ],
+   [
+    36.152,
+    "pair"
+   ],
+   [
+    36.444,
+    "ke"
+   ],
+   [
+    36.662,
+    "neeche"
+   ],
+   [
+    36.953,
+    "daba"
+   ],
+   [
+    37.244,
+    "liya."
+   ]
+  ],
+  "rom": "Barbareek ne aankhein band keen... aur Krishna ne chupke se ek patta pair ke neeche daba liya."
+ },
+ {
+  "id": "11",
+  "spk": "N",
+  "shot": "arrow_tree",
+  "start": 38.004,
+  "end": 43.118,
+  "words": [
+   [
+    38.004,
+    "Baan"
+   ],
+   [
+    38.248,
+    "chhoota."
+   ],
+   [
+    38.796,
+    "Har"
+   ],
+   [
+    39.039,
+    "patte"
+   ],
+   [
+    39.344,
+    "mein"
+   ],
+   [
+    39.526,
+    "chhed."
+   ],
+   [
+    40.074,
+    "Phir"
+   ],
+   [
+    40.318,
+    "baan..."
+   ],
+   [
+    40.866,
+    "Krishna"
+   ],
+   [
+    41.17,
+    "ke"
+   ],
+   [
+    41.353,
+    "pair"
+   ],
+   [
+    41.596,
+    "ke"
+   ],
+   [
+    41.779,
+    "chaaron"
+   ],
+   [
+    42.023,
+    "or"
+   ],
+   [
+    42.266,
+    "ghoomne"
+   ],
+   [
+    42.57,
+    "laga."
+   ]
+  ],
+  "rom": "Baan chhoota. Har patte mein chhed. Phir baan... Krishna ke pair ke chaaron or ghoomne laga."
+ },
+ {
+  "id": "12",
+  "spk": "BARB",
+  "shot": "barb_warn",
+  "start": 43.258,
+  "end": 47.215,
+  "words": [
+   [
+    43.258,
+    "Pair"
+   ],
+   [
+    43.541,
+    "hata"
+   ],
+   [
+    43.824,
+    "lijiye"
+   ],
+   [
+    44.177,
+    "Baba,"
+   ],
+   [
+    44.813,
+    "varna"
+   ],
+   [
+    45.166,
+    "baan"
+   ],
+   [
+    45.448,
+    "aapka"
+   ],
+   [
+    45.802,
+    "pair"
+   ],
+   [
+    46.084,
+    "bhi"
+   ],
+   [
+    46.296,
+    "bhed"
+   ],
+   [
+    46.579,
+    "dega."
+   ]
+  ],
+  "rom": "Pair hata lijiye Baba, varna baan aapka pair bhi bhed dega."
+ },
+ {
+  "id": "13",
+  "spk": "OLD",
+  "shot": "old_ask",
+  "start": 47.39,
+  "end": 49.374,
+  "words": [
+   [
+    47.39,
+    "Kiski"
+   ],
+   [
+    47.7,
+    "taraf"
+   ],
+   [
+    48.01,
+    "se"
+   ],
+   [
+    48.196,
+    "ladoge,"
+   ],
+   [
+    48.816,
+    "veer?"
+   ]
+  ],
+  "rom": "Kiski taraf se ladoge, veer?"
+ },
+ {
+  "id": "14",
+  "spk": "BARB",
+  "shot": "barb_vow",
+  "start": 49.514,
+  "end": 53.146,
+  "words": [
+   [
+    49.514,
+    "Jo"
+   ],
+   [
+    49.693,
+    "haar"
+   ],
+   [
+    49.931,
+    "raha"
+   ],
+   [
+    50.169,
+    "hoga,"
+   ],
+   [
+    50.705,
+    "uski"
+   ],
+   [
+    51.003,
+    "taraf"
+   ],
+   [
+    51.3,
+    "se."
+   ],
+   [
+    51.777,
+    "Maa"
+   ],
+   [
+    51.955,
+    "ko"
+   ],
+   [
+    52.134,
+    "vachan"
+   ],
+   [
+    52.432,
+    "diya"
+   ],
+   [
+    52.67,
+    "hai."
+   ]
+  ],
+  "rom": "Jo haar raha hoga, uski taraf se. Maa ko vachan diya hai."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "seesaw",
+  "start": 53.356,
+  "end": 61.212,
+  "words": [
+   [
+    53.356,
+    "Yahi"
+   ],
+   [
+    53.625,
+    "tha"
+   ],
+   [
+    53.826,
+    "khatra."
+   ],
+   [
+    54.498,
+    "Ye"
+   ],
+   [
+    54.699,
+    "jis"
+   ],
+   [
+    54.968,
+    "taraf"
+   ],
+   [
+    55.303,
+    "jayega,"
+   ],
+   [
+    55.975,
+    "woh"
+   ],
+   [
+    56.176,
+    "jeetne"
+   ],
+   [
+    56.512,
+    "lagegi..."
+   ],
+   [
+    57.183,
+    "phir"
+   ],
+   [
+    57.452,
+    "ye"
+   ],
+   [
+    57.653,
+    "paala"
+   ],
+   [
+    57.922,
+    "badlega..."
+   ],
+   [
+    58.66,
+    "baar-baar..."
+   ],
+   [
+    59.399,
+    "jab"
+   ],
+   [
+    59.667,
+    "tak"
+   ],
+   [
+    59.936,
+    "dono"
+   ],
+   [
+    60.205,
+    "senayein"
+   ],
+   [
+    60.54,
+    "khatam."
+   ]
+  ],
+  "rom": "Yahi tha khatra. Ye jis taraf jayega, woh jeetne lagegi... phir ye paala badlega... baar-baar... jab tak dono senayein khatam."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "reveal",
+  "start": 61.422,
+  "end": 65.345,
+  "words": [
+   [
+    61.422,
+    "Krishna"
+   ],
+   [
+    61.772,
+    "ne"
+   ],
+   [
+    61.982,
+    "asli"
+   ],
+   [
+    62.332,
+    "roop"
+   ],
+   [
+    62.613,
+    "dikhaya..."
+   ],
+   [
+    63.313,
+    "aur"
+   ],
+   [
+    63.593,
+    "daan"
+   ],
+   [
+    63.874,
+    "mein"
+   ],
+   [
+    64.084,
+    "maanga"
+   ],
+   [
+    64.364,
+    "uska"
+   ],
+   [
+    64.714,
+    "sir."
+   ]
+  ],
+  "rom": "Krishna ne asli roop dikhaya... aur daan mein maanga uska sir."
+ },
+ {
+  "id": "17",
+  "spk": "BARB",
+  "shot": "barb_offer",
+  "start": 65.555,
+  "end": 69.654,
+  "words": [
+   [
+    65.555,
+    "Haazir"
+   ],
+   [
+    65.88,
+    "hai,"
+   ],
+   [
+    66.4,
+    "Prabhu."
+   ],
+   [
+    67.051,
+    "Bas"
+   ],
+   [
+    67.311,
+    "ek"
+   ],
+   [
+    67.572,
+    "ichchha..."
+   ],
+   [
+    68.222,
+    "poora"
+   ],
+   [
+    68.483,
+    "yuddh"
+   ],
+   [
+    68.808,
+    "dekhna"
+   ],
+   [
+    69.133,
+    "hai."
+   ]
+  ],
+  "rom": "Haazir hai, Prabhu. Bas ek ichchha... poora yuddh dekhna hai."
+ },
+ {
+  "id": "18",
+  "spk": "N",
+  "shot": "hilltop",
+  "start": 69.864,
+  "end": 73.736,
+  "words": [
+   [
+    69.864,
+    "Pahaadi"
+   ],
+   [
+    70.198,
+    "ki"
+   ],
+   [
+    70.398,
+    "choti"
+   ],
+   [
+    70.665,
+    "se..."
+   ],
+   [
+    71.199,
+    "atharah"
+   ],
+   [
+    71.599,
+    "din..."
+   ],
+   [
+    72.2,
+    "Barbareek"
+   ],
+   [
+    72.667,
+    "ne"
+   ],
+   [
+    72.868,
+    "sab"
+   ],
+   [
+    73.135,
+    "dekha."
+   ]
+  ],
+  "rom": "Pahaadi ki choti se... atharah din... Barbareek ne sab dekha."
+ },
+ {
+  "id": "19",
+  "spk": "N",
+  "shot": "boon2",
+  "start": 73.911,
+  "end": 79.567,
+  "words": [
+   [
+    73.911,
+    "Aur"
+   ],
+   [
+    74.212,
+    "Krishna"
+   ],
+   [
+    74.589,
+    "ne"
+   ],
+   [
+    74.816,
+    "vardaan"
+   ],
+   [
+    75.268,
+    "diya..."
+   ],
+   [
+    75.947,
+    "Kaliyug"
+   ],
+   [
+    76.399,
+    "mein"
+   ],
+   [
+    76.625,
+    "tum"
+   ],
+   [
+    76.927,
+    "mere"
+   ],
+   [
+    77.229,
+    "naam"
+   ],
+   [
+    77.53,
+    "se"
+   ],
+   [
+    77.757,
+    "pooje"
+   ],
+   [
+    78.058,
+    "jaoge."
+   ],
+   [
+    78.812,
+    "Shyam."
+   ]
+  ],
+  "rom": "Aur Krishna ne vardaan diya... Kaliyug mein tum mere naam se pooje jaoge. Shyam."
+ },
+ {
+  "id": "20",
+  "spk": "N",
+  "shot": "temple",
+  "start": 79.777,
+  "end": 83.221,
+  "words": [
+   [
+    79.777,
+    "Aaj"
+   ],
+   [
+    80.042,
+    "Rajasthan"
+   ],
+   [
+    80.505,
+    "mein"
+   ],
+   [
+    80.704,
+    "wahi"
+   ],
+   [
+    80.969,
+    "hain"
+   ],
+   [
+    81.168,
+    "Khatu"
+   ],
+   [
+    81.433,
+    "Shyam..."
+   ],
+   [
+    82.095,
+    "haare"
+   ],
+   [
+    82.36,
+    "ka"
+   ],
+   [
+    82.559,
+    "sahaara."
+   ]
+  ],
+  "rom": "Aaj Rajasthan mein wahi hain Khatu Shyam... haare ka sahaara."
+ },
+ {
+  "id": "21",
+  "spk": "N",
+  "shot": "cta",
+  "start": 83.466,
+  "end": 88.813,
+  "words": [
+   [
+    83.466,
+    "Ye"
+   ],
+   [
+    83.763,
+    "reel"
+   ],
+   [
+    84.06,
+    "us"
+   ],
+   [
+    84.357,
+    "dost"
+   ],
+   [
+    84.728,
+    "ko"
+   ],
+   [
+    84.951,
+    "bhejo..."
+   ],
+   [
+    85.62,
+    "jo"
+   ],
+   [
+    85.842,
+    "hamesha"
+   ],
+   [
+    86.214,
+    "haarne"
+   ],
+   [
+    86.585,
+    "wali"
+   ],
+   [
+    86.882,
+    "team"
+   ],
+   [
+    87.179,
+    "ko"
+   ],
+   [
+    87.402,
+    "support"
+   ],
+   [
+    87.847,
+    "karta"
+   ],
+   [
+    88.219,
+    "hai."
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo... jo hamesha haarne wali team ko support karta hai."
+ }
+]
