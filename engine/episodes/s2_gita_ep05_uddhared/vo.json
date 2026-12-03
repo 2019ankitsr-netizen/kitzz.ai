@@ -1,0 +1,65 @@
+{
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Tumhara sabse bada dushman? Shayad tum khud ho.",
+   "start": 0.3,
+   "end": 3.565
+  },
+  {
+   "key": "fear",
+   "text": "Arjun haar maan chuka tha. Dhanush neeche, himmat tooti hui.",
+   "start": 3.915,
+   "end": 7.844
+  },
+  {
+   "key": "krishna",
+   "text": "Tab Krishna bole,",
+   "start": 8.194,
+   "end": 9.701
+  },
+  {
+   "key": "sh1",
+   "text": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।",
+   "start": 10.151,
+   "end": 15.258
+  },
+  {
+   "key": "sh2",
+   "text": "आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥",
+   "start": 15.608,
+   "end": 19.991
+  },
+  {
+   "key": "mean1",
+   "text": "Yaani, apne aap ko, khud upar uthao. Khud ko kabhi neeche mat giraao.",
+   "start": 20.541,
+   "end": 25.635
+  },
+  {
+   "key": "mean2",
+   "text": "Kyunki tum hi apne sabse bade dost ho, aur tum hi apne sabse bade dushman.",
+   "start": 25.935,
+   "end": 31.535
+  },
+  {
+   "key": "today",
+   "text": "Wo andar ki awaaz: tumse nahi hoga, rehne do, kal karna. Wahi ripu hai.",
+   "start": 31.935,
+   "end": 37.12
+  },
+  {
+   "key": "shoot",
+   "text": "Aaj ek seedhi chadho. Khud ka haath pakdo, aur utho.",
+   "start": 37.47,
+   "end": 41.412
+  },
+  {
+   "key": "cta",
+   "text": "Jise aaj ye sunna zaroori hai, use ye bhejo. Kyunki,",
+   "start": 41.912,
+   "end": 45.98
+  }
+ ],
+ "total": 46.33
+}
