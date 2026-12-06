@@ -1,0 +1,65 @@
+{
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Tumhare andar kya hai, jo kabhi nahi marta?",
+   "start": 0.3,
+   "end": 3.393
+  },
+  {
+   "key": "fear",
+   "text": "Arjun dara hua tha. Apnon ko khone ka darr, maut ka darr.",
+   "start": 3.743,
+   "end": 7.976
+  },
+  {
+   "key": "krishna",
+   "text": "Tab Krishna bole,",
+   "start": 8.326,
+   "end": 9.833
+  },
+  {
+   "key": "sh1",
+   "text": "न जायते म्रियते वा कदाचि- / न्नायं भूत्वा भविता वा न भूयः ।",
+   "start": 10.283,
+   "end": 16.441
+  },
+  {
+   "key": "sh2",
+   "text": "अजो नित्यः शाश्वतोऽयं पुराणो / न हन्यते हन्यमाने शरीरे ॥",
+   "start": 16.791,
+   "end": 22.869
+  },
+  {
+   "key": "mean1",
+   "text": "Yaani, aatma ka na janm hota hai, na mrityu. Wo kabhi khatam nahi hoti.",
+   "start": 23.419,
+   "end": 28.528
+  },
+  {
+   "key": "mean2",
+   "text": "Wo ajanma hai, nitya hai. Shareer marta hai, tum nahi.",
+   "start": 28.828,
+   "end": 32.491
+  },
+  {
+   "key": "today",
+   "text": "Naukri gayi? Dil toota? Result kharab aaya? Ye sab badalta hai. Jo tum ho, wo nahi toot-ta.",
+   "start": 32.891,
+   "end": 39.532
+  },
+  {
+   "key": "shoot",
+   "text": "Toh darr ko chhodo, aur phir se khade ho jao.",
+   "start": 39.882,
+   "end": 42.91
+  },
+  {
+   "key": "cta",
+   "text": "Jo aaj kisi ko khone se darr raha hai, use ye bhejo. Kyunki,",
+   "start": 43.41,
+   "end": 47.811
+  }
+ ],
+ "total": 48.161
+}
