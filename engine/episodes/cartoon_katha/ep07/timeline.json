@@ -1,0 +1,994 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 3.228,
+  "words": [
+   [
+    0.25,
+    "Shanivaar"
+   ],
+   [
+    0.675,
+    "ko"
+   ],
+   [
+    0.888,
+    "Shani"
+   ],
+   [
+    1.172,
+    "dev"
+   ],
+   [
+    1.456,
+    "par"
+   ],
+   [
+    1.739,
+    "tel"
+   ],
+   [
+    2.023,
+    "kyun"
+   ],
+   [
+    2.306,
+    "chadhaate"
+   ],
+   [
+    2.661,
+    "hain?"
+   ]
+  ],
+  "rom": "Shanivaar ko Shani dev par tel kyun chadhaate hain?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 3.333,
+  "end": 6.698,
+  "words": [
+   [
+    3.333,
+    "Iska"
+   ],
+   [
+    3.645,
+    "jawaab"
+   ],
+   [
+    3.956,
+    "Shani"
+   ],
+   [
+    4.206,
+    "dev"
+   ],
+   [
+    4.455,
+    "mein"
+   ],
+   [
+    4.642,
+    "nahi..."
+   ],
+   [
+    5.202,
+    "Hanuman"
+   ],
+   [
+    5.576,
+    "ji"
+   ],
+   [
+    5.763,
+    "mein"
+   ],
+   [
+    5.95,
+    "chhupa"
+   ],
+   [
+    6.199,
+    "hai."
+   ]
+  ],
+  "rom": "Iska jawaab Shani dev mein nahi... Hanuman ji mein chhupa hai."
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "ravan_court",
+  "start": 6.838,
+  "end": 12.452,
+  "words": [
+   [
+    6.838,
+    "Katha"
+   ],
+   [
+    7.149,
+    "ke"
+   ],
+   [
+    7.383,
+    "anusaar,"
+   ],
+   [
+    8.241,
+    "Lanka"
+   ],
+   [
+    8.553,
+    "ke"
+   ],
+   [
+    8.787,
+    "raja"
+   ],
+   [
+    9.099,
+    "Raavan"
+   ],
+   [
+    9.489,
+    "ne..."
+   ],
+   [
+    10.112,
+    "navgrahon"
+   ],
+   [
+    10.658,
+    "ko"
+   ],
+   [
+    10.892,
+    "kaid"
+   ],
+   [
+    11.204,
+    "kar"
+   ],
+   [
+    11.516,
+    "rakha"
+   ],
+   [
+    11.828,
+    "tha."
+   ]
+  ],
+  "rom": "Katha ke anusaar, Lanka ke raja Raavan ne... navgrahon ko kaid kar rakha tha."
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "steps",
+  "start": 12.592,
+  "end": 16.421,
+  "words": [
+   [
+    12.592,
+    "Sab"
+   ],
+   [
+    12.856,
+    "grah"
+   ],
+   [
+    13.186,
+    "uske"
+   ],
+   [
+    13.516,
+    "singhaasan"
+   ],
+   [
+    13.912,
+    "ki"
+   ],
+   [
+    14.11,
+    "seedhiyon"
+   ],
+   [
+    14.44,
+    "par,"
+   ],
+   [
+    15.034,
+    "uske"
+   ],
+   [
+    15.364,
+    "pairon"
+   ],
+   [
+    15.628,
+    "ke"
+   ],
+   [
+    15.826,
+    "neeche."
+   ]
+  ],
+  "rom": "Sab grah uske singhaasan ki seedhiyon par, uske pairon ke neeche."
+ },
+ {
+  "id": "05",
+  "spk": "N",
+  "shot": "gaze",
+  "start": 16.561,
+  "end": 21.091,
+  "words": [
+   [
+    16.561,
+    "Par"
+   ],
+   [
+    16.831,
+    "Shani"
+   ],
+   [
+    17.101,
+    "dev"
+   ],
+   [
+    17.372,
+    "ki"
+   ],
+   [
+    17.575,
+    "nazar"
+   ],
+   [
+    17.913,
+    "jaise"
+   ],
+   [
+    18.183,
+    "hi"
+   ],
+   [
+    18.386,
+    "Raavan"
+   ],
+   [
+    18.724,
+    "par"
+   ],
+   [
+    18.995,
+    "padi..."
+   ],
+   [
+    19.603,
+    "uske"
+   ],
+   [
+    19.941,
+    "bure"
+   ],
+   [
+    20.212,
+    "din"
+   ],
+   [
+    20.482,
+    "shuru."
+   ]
+  ],
+  "rom": "Par Shani dev ki nazar jaise hi Raavan par padi... uske bure din shuru."
+ },
+ {
+  "id": "06",
+  "spk": "RAVAN",
+  "shot": "ravan_angry",
+  "start": 21.231,
+  "end": 23.187,
+  "words": [
+   [
+    21.231,
+    "Ise"
+   ],
+   [
+    21.468,
+    "andheri"
+   ],
+   [
+    21.764,
+    "kothri"
+   ],
+   [
+    22.061,
+    "mein"
+   ],
+   [
+    22.239,
+    "band"
+   ],
+   [
+    22.476,
+    "kar"
+   ],
+   [
+    22.713,
+    "do!"
+   ]
+  ],
+  "rom": "Ise andheri kothri mein band kar do!"
+ },
+ {
+  "id": "07",
+  "spk": "N",
+  "shot": "prison",
+  "start": 23.362,
+  "end": 27.272,
+  "words": [
+   [
+    23.362,
+    "Barson"
+   ],
+   [
+    23.77,
+    "tak"
+   ],
+   [
+    24.095,
+    "Shani"
+   ],
+   [
+    24.421,
+    "dev"
+   ],
+   [
+    24.747,
+    "us"
+   ],
+   [
+    25.073,
+    "andheri"
+   ],
+   [
+    25.48,
+    "kaid"
+   ],
+   [
+    25.806,
+    "mein"
+   ],
+   [
+    26.05,
+    "tadapte"
+   ],
+   [
+    26.539,
+    "rahe."
+   ]
+  ],
+  "rom": "Barson tak Shani dev us andheri kaid mein tadapte rahe."
+ },
+ {
+  "id": "08",
+  "spk": "N",
+  "shot": "hanuman_arrive",
+  "start": 27.412,
+  "end": 30.554,
+  "words": [
+   [
+    27.412,
+    "Phir"
+   ],
+   [
+    27.641,
+    "ek"
+   ],
+   [
+    27.869,
+    "din"
+   ],
+   [
+    28.098,
+    "Lanka"
+   ],
+   [
+    28.326,
+    "mein"
+   ],
+   [
+    28.497,
+    "aaye..."
+   ],
+   [
+    29.012,
+    "Ram"
+   ],
+   [
+    29.24,
+    "ke"
+   ],
+   [
+    29.411,
+    "doot,"
+   ],
+   [
+    29.926,
+    "Hanuman."
+   ]
+  ],
+  "rom": "Phir ek din Lanka mein aaye... Ram ke doot, Hanuman."
+ },
+ {
+  "id": "09",
+  "spk": "N",
+  "shot": "hear",
+  "start": 30.694,
+  "end": 34.723,
+  "words": [
+   [
+    30.694,
+    "Sita"
+   ],
+   [
+    30.972,
+    "maa"
+   ],
+   [
+    31.18,
+    "ki"
+   ],
+   [
+    31.389,
+    "khoj"
+   ],
+   [
+    31.666,
+    "mein"
+   ],
+   [
+    31.875,
+    "ghoomte"
+   ],
+   [
+    32.222,
+    "hue..."
+   ],
+   [
+    32.847,
+    "unhe"
+   ],
+   [
+    33.195,
+    "ek"
+   ],
+   [
+    33.473,
+    "karaah"
+   ],
+   [
+    33.82,
+    "sunaai"
+   ],
+   [
+    34.167,
+    "di."
+   ]
+  ],
+  "rom": "Sita maa ki khoj mein ghoomte hue... unhe ek karaah sunaai di."
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "break",
+  "start": 34.863,
+  "end": 38.118,
+  "words": [
+   [
+    34.863,
+    "Hanuman"
+   ],
+   [
+    35.288,
+    "ji"
+   ],
+   [
+    35.5,
+    "ne"
+   ],
+   [
+    35.712,
+    "ek"
+   ],
+   [
+    35.995,
+    "hi"
+   ],
+   [
+    36.207,
+    "jhatke"
+   ],
+   [
+    36.561,
+    "mein"
+   ],
+   [
+    36.773,
+    "woh"
+   ],
+   [
+    36.986,
+    "kaid"
+   ],
+   [
+    37.269,
+    "tod"
+   ],
+   [
+    37.552,
+    "di."
+   ]
+  ],
+  "rom": "Hanuman ji ne ek hi jhatke mein woh kaid tod di."
+ },
+ {
+  "id": "11",
+  "spk": "N",
+  "shot": "wounded",
+  "start": 38.258,
+  "end": 41.727,
+  "words": [
+   [
+    38.258,
+    "Par"
+   ],
+   [
+    38.52,
+    "Shani"
+   ],
+   [
+    38.781,
+    "dev"
+   ],
+   [
+    39.043,
+    "ka"
+   ],
+   [
+    39.24,
+    "shareer..."
+   ],
+   [
+    39.894,
+    "dard"
+   ],
+   [
+    40.222,
+    "aur"
+   ],
+   [
+    40.484,
+    "ghaavon"
+   ],
+   [
+    40.745,
+    "se"
+   ],
+   [
+    40.942,
+    "bhara"
+   ],
+   [
+    41.204,
+    "tha."
+   ]
+  ],
+  "rom": "Par Shani dev ka shareer... dard aur ghaavon se bhara tha."
+ },
+ {
+  "id": "12",
+  "spk": "N",
+  "shot": "oil",
+  "start": 41.867,
+  "end": 45.526,
+  "words": [
+   [
+    41.867,
+    "Tab"
+   ],
+   [
+    42.129,
+    "Hanuman"
+   ],
+   [
+    42.521,
+    "ji"
+   ],
+   [
+    42.717,
+    "ne"
+   ],
+   [
+    42.913,
+    "unke"
+   ],
+   [
+    43.239,
+    "ghaavon"
+   ],
+   [
+    43.501,
+    "par..."
+   ],
+   [
+    44.089,
+    "sarson"
+   ],
+   [
+    44.415,
+    "ka"
+   ],
+   [
+    44.611,
+    "tel"
+   ],
+   [
+    44.873,
+    "lagaaya."
+   ]
+  ],
+  "rom": "Tab Hanuman ji ne unke ghaavon par... sarson ka tel lagaaya."
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "healed",
+  "start": 45.666,
+  "end": 48.593,
+  "words": [
+   [
+    45.666,
+    "Aur"
+   ],
+   [
+    45.91,
+    "dekhte"
+   ],
+   [
+    46.215,
+    "hi"
+   ],
+   [
+    46.398,
+    "dekhte..."
+   ],
+   [
+    47.008,
+    "saara"
+   ],
+   [
+    47.252,
+    "dard"
+   ],
+   [
+    47.557,
+    "gaayab"
+   ],
+   [
+    47.861,
+    "ho"
+   ],
+   [
+    48.044,
+    "gaya."
+   ]
+  ],
+  "rom": "Aur dekhte hi dekhte... saara dard gaayab ho gaya."
+ },
+ {
+  "id": "14",
+  "spk": "SHANI",
+  "shot": "shani_promise",
+  "start": 48.768,
+  "end": 53.071,
+  "words": [
+   [
+    48.768,
+    "Hanuman,"
+   ],
+   [
+    49.444,
+    "aaj"
+   ],
+   [
+    49.69,
+    "se"
+   ],
+   [
+    49.875,
+    "jo"
+   ],
+   [
+    50.059,
+    "mujh"
+   ],
+   [
+    50.305,
+    "par"
+   ],
+   [
+    50.551,
+    "tel"
+   ],
+   [
+    50.797,
+    "chadhaayega,"
+   ],
+   [
+    51.473,
+    "main"
+   ],
+   [
+    51.657,
+    "uski"
+   ],
+   [
+    51.964,
+    "peeda"
+   ],
+   [
+    52.21,
+    "kam"
+   ],
+   [
+    52.456,
+    "karoonga."
+   ]
+  ],
+  "rom": "Hanuman, aaj se jo mujh par tel chadhaayega, main uski peeda kam karoonga."
+ },
+ {
+  "id": "15",
+  "spk": "SHANI",
+  "shot": "shani_promise2",
+  "start": 53.211,
+  "end": 55.832,
+  "words": [
+   [
+    53.211,
+    "Aur"
+   ],
+   [
+    53.48,
+    "aapke"
+   ],
+   [
+    53.816,
+    "bhakton"
+   ],
+   [
+    54.152,
+    "ko"
+   ],
+   [
+    54.353,
+    "main"
+   ],
+   [
+    54.555,
+    "kabhi"
+   ],
+   [
+    54.824,
+    "nahi"
+   ],
+   [
+    55.093,
+    "sataaunga."
+   ]
+  ],
+  "rom": "Aur aapke bhakton ko main kabhi nahi sataaunga."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "today",
+  "start": 56.042,
+  "end": 60.589,
+  "words": [
+   [
+    56.042,
+    "Isiliye"
+   ],
+   [
+    56.444,
+    "har"
+   ],
+   [
+    56.711,
+    "shanivaar..."
+   ],
+   [
+    57.446,
+    "Shani"
+   ],
+   [
+    57.714,
+    "dev"
+   ],
+   [
+    57.981,
+    "par"
+   ],
+   [
+    58.249,
+    "tel,"
+   ],
+   [
+    58.851,
+    "aur"
+   ],
+   [
+    59.118,
+    "Hanuman"
+   ],
+   [
+    59.519,
+    "ji"
+   ],
+   [
+    59.72,
+    "ki"
+   ],
+   [
+    59.92,
+    "Chalisa."
+   ]
+  ],
+  "rom": "Isiliye har shanivaar... Shani dev par tel, aur Hanuman ji ki Chalisa."
+ },
+ {
+  "id": "17",
+  "spk": "N",
+  "shot": "sadesati",
+  "start": 60.729,
+  "end": 64.744,
+  "words": [
+   [
+    60.729,
+    "Manyata"
+   ],
+   [
+    61.167,
+    "hai,"
+   ],
+   [
+    61.751,
+    "isse"
+   ],
+   [
+    62.116,
+    "saadhe"
+   ],
+   [
+    62.408,
+    "saati"
+   ],
+   [
+    62.7,
+    "ka"
+   ],
+   [
+    62.919,
+    "asar"
+   ],
+   [
+    63.284,
+    "bhi"
+   ],
+   [
+    63.503,
+    "halka"
+   ],
+   [
+    63.868,
+    "hota"
+   ],
+   [
+    64.16,
+    "hai."
+   ]
+  ],
+  "rom": "Manyata hai, isse saadhe saati ka asar bhi halka hota hai."
+ },
+ {
+  "id": "18",
+  "spk": "N",
+  "shot": "cta",
+  "start": 64.919,
+  "end": 71.038,
+  "words": [
+   [
+    64.919,
+    "Ye"
+   ],
+   [
+    65.174,
+    "reel"
+   ],
+   [
+    65.429,
+    "us"
+   ],
+   [
+    65.684,
+    "dost"
+   ],
+   [
+    66.003,
+    "ko"
+   ],
+   [
+    66.194,
+    "bhejo..."
+   ],
+   [
+    66.767,
+    "jiski"
+   ],
+   [
+    67.086,
+    "saadhe"
+   ],
+   [
+    67.341,
+    "saati"
+   ],
+   [
+    67.596,
+    "chal"
+   ],
+   [
+    67.851,
+    "rahi"
+   ],
+   [
+    68.106,
+    "hai."
+   ],
+   [
+    68.616,
+    "Aur"
+   ],
+   [
+    68.871,
+    "follow"
+   ],
+   [
+    69.126,
+    "karo,"
+   ],
+   [
+    69.7,
+    "agli"
+   ],
+   [
+    70.018,
+    "katha"
+   ],
+   [
+    70.273,
+    "ke"
+   ],
+   [
+    70.465,
+    "liye."
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo... jiski saadhe saati chal rahi hai. Aur follow karo, agli katha ke liye."
+ }
+]
