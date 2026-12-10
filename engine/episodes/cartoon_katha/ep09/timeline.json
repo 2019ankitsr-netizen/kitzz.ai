@@ -1,0 +1,1148 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 4.55,
+  "words": [
+   [
+    0.25,
+    "Ek"
+   ],
+   [
+    0.503,
+    "chawal"
+   ],
+   [
+    0.819,
+    "ka"
+   ],
+   [
+    1.009,
+    "daana..."
+   ],
+   [
+    1.578,
+    "aur"
+   ],
+   [
+    1.831,
+    "das"
+   ],
+   [
+    2.084,
+    "hazaar"
+   ],
+   [
+    2.4,
+    "rishiyon"
+   ],
+   [
+    2.716,
+    "ka"
+   ],
+   [
+    2.906,
+    "pet"
+   ],
+   [
+    3.159,
+    "bhar"
+   ],
+   [
+    3.412,
+    "gaya!"
+   ],
+   [
+    3.981,
+    "Kaise?"
+   ]
+  ],
+  "rom": "Ek chawal ka daana... aur das hazaar rishiyon ka pet bhar gaya! Kaise?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 4.655,
+  "end": 7.504,
+  "words": [
+   [
+    4.655,
+    "Aur"
+   ],
+   [
+    4.909,
+    "vo"
+   ],
+   [
+    5.099,
+    "daana"
+   ],
+   [
+    5.352,
+    "mila"
+   ],
+   [
+    5.605,
+    "tha..."
+   ],
+   [
+    6.111,
+    "ek"
+   ],
+   [
+    6.365,
+    "khaali"
+   ],
+   [
+    6.618,
+    "bartan"
+   ],
+   [
+    6.998,
+    "mein."
+   ]
+  ],
+  "rom": "Aur vo daana mila tha... ek khaali bartan mein."
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "patra",
+  "start": 7.644,
+  "end": 12.931,
+  "words": [
+   [
+    7.644,
+    "Katha"
+   ],
+   [
+    7.93,
+    "ke"
+   ],
+   [
+    8.144,
+    "anusaar,"
+   ],
+   [
+    8.93,
+    "vanvaas"
+   ],
+   [
+    9.359,
+    "mein"
+   ],
+   [
+    9.573,
+    "Pandavon"
+   ],
+   [
+    9.93,
+    "ke"
+   ],
+   [
+    10.145,
+    "paas"
+   ],
+   [
+    10.43,
+    "tha"
+   ],
+   [
+    10.645,
+    "Surya"
+   ],
+   [
+    11.002,
+    "dev"
+   ],
+   [
+    11.288,
+    "ka"
+   ],
+   [
+    11.502,
+    "diya"
+   ],
+   [
+    11.788,
+    "Akshaya"
+   ],
+   [
+    12.216,
+    "Patra."
+   ]
+  ],
+  "rom": "Katha ke anusaar, vanvaas mein Pandavon ke paas tha Surya dev ka diya Akshaya Patra."
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "rule",
+  "start": 13.071,
+  "end": 18.324,
+  "words": [
+   [
+    13.071,
+    "Usmein"
+   ],
+   [
+    13.391,
+    "se"
+   ],
+   [
+    13.583,
+    "roz"
+   ],
+   [
+    13.839,
+    "bharpet"
+   ],
+   [
+    14.224,
+    "khaana"
+   ],
+   [
+    14.48,
+    "nikalta..."
+   ],
+   [
+    15.185,
+    "par"
+   ],
+   [
+    15.441,
+    "tabhi"
+   ],
+   [
+    15.697,
+    "tak,"
+   ],
+   [
+    16.274,
+    "jab"
+   ],
+   [
+    16.53,
+    "tak"
+   ],
+   [
+    16.786,
+    "Draupadi"
+   ],
+   [
+    17.17,
+    "khud"
+   ],
+   [
+    17.427,
+    "na"
+   ],
+   [
+    17.619,
+    "kha"
+   ],
+   [
+    17.811,
+    "lein."
+   ]
+  ],
+  "rom": "Usmein se roz bharpet khaana nikalta... par tabhi tak, jab tak Draupadi khud na kha lein."
+ },
+ {
+  "id": "05",
+  "spk": "N",
+  "shot": "duryo",
+  "start": 18.464,
+  "end": 21.511,
+  "words": [
+   [
+    18.464,
+    "Duryodhan"
+   ],
+   [
+    18.917,
+    "ko"
+   ],
+   [
+    19.112,
+    "ye"
+   ],
+   [
+    19.307,
+    "pata"
+   ],
+   [
+    19.566,
+    "tha."
+   ],
+   [
+    20.085,
+    "Usne"
+   ],
+   [
+    20.409,
+    "ek"
+   ],
+   [
+    20.668,
+    "chaal"
+   ],
+   [
+    20.928,
+    "chali."
+   ]
+  ],
+  "rom": "Duryodhan ko ye pata tha. Usne ek chaal chali."
+ },
+ {
+  "id": "06",
+  "spk": "N",
+  "shot": "durvasa",
+  "start": 21.651,
+  "end": 25.764,
+  "words": [
+   [
+    21.651,
+    "Usne"
+   ],
+   [
+    22.0,
+    "gussail"
+   ],
+   [
+    22.418,
+    "rishi"
+   ],
+   [
+    22.697,
+    "Durvasa"
+   ],
+   [
+    23.115,
+    "ko"
+   ],
+   [
+    23.324,
+    "bheja..."
+   ],
+   [
+    23.952,
+    "das"
+   ],
+   [
+    24.23,
+    "hazaar"
+   ],
+   [
+    24.579,
+    "shishyon"
+   ],
+   [
+    24.927,
+    "ke"
+   ],
+   [
+    25.137,
+    "saath."
+   ]
+  ],
+  "rom": "Usne gussail rishi Durvasa ko bheja... das hazaar shishyon ke saath."
+ },
+ {
+  "id": "07",
+  "spk": "N",
+  "shot": "empty",
+  "start": 25.904,
+  "end": 29.268,
+  "words": [
+   [
+    25.904,
+    "Aur"
+   ],
+   [
+    26.168,
+    "theek"
+   ],
+   [
+    26.432,
+    "us"
+   ],
+   [
+    26.696,
+    "samay,"
+   ],
+   [
+    27.355,
+    "jab"
+   ],
+   [
+    27.619,
+    "Draupadi"
+   ],
+   [
+    28.015,
+    "khaana"
+   ],
+   [
+    28.279,
+    "kha"
+   ],
+   [
+    28.477,
+    "chuki"
+   ],
+   [
+    28.741,
+    "thin."
+   ]
+  ],
+  "rom": "Aur theek us samay, jab Draupadi khaana kha chuki thin."
+ },
+ {
+  "id": "08",
+  "spk": "DURVASA",
+  "shot": "order",
+  "start": 29.408,
+  "end": 32.962,
+  "words": [
+   [
+    29.408,
+    "Hum"
+   ],
+   [
+    29.641,
+    "nadi"
+   ],
+   [
+    29.874,
+    "mein"
+   ],
+   [
+    30.049,
+    "snaan"
+   ],
+   [
+    30.34,
+    "karke"
+   ],
+   [
+    30.632,
+    "aate"
+   ],
+   [
+    30.865,
+    "hain."
+   ],
+   [
+    31.331,
+    "Tab"
+   ],
+   [
+    31.564,
+    "tak"
+   ],
+   [
+    31.797,
+    "bhojan"
+   ],
+   [
+    32.088,
+    "taiyaar"
+   ],
+   [
+    32.38,
+    "rakhna!"
+   ]
+  ],
+  "rom": "Hum nadi mein snaan karke aate hain. Tab tak bhojan taiyaar rakhna!"
+ },
+ {
+  "id": "09",
+  "spk": "N",
+  "shot": "panic",
+  "start": 33.137,
+  "end": 36.766,
+  "words": [
+   [
+    33.137,
+    "Bartan"
+   ],
+   [
+    33.564,
+    "khaali..."
+   ],
+   [
+    34.205,
+    "aur"
+   ],
+   [
+    34.489,
+    "Rishi"
+   ],
+   [
+    34.774,
+    "Durvasa"
+   ],
+   [
+    35.201,
+    "ka"
+   ],
+   [
+    35.414,
+    "shraap"
+   ],
+   [
+    35.77,
+    "mashhoor"
+   ],
+   [
+    36.197,
+    "tha."
+   ]
+  ],
+  "rom": "Bartan khaali... aur Rishi Durvasa ka shraap mashhoor tha."
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "pray",
+  "start": 36.906,
+  "end": 40.65,
+  "words": [
+   [
+    36.906,
+    "Ghabraayi"
+   ],
+   [
+    37.33,
+    "Draupadi"
+   ],
+   [
+    37.754,
+    "ne"
+   ],
+   [
+    37.966,
+    "aankhein"
+   ],
+   [
+    38.248,
+    "band"
+   ],
+   [
+    38.531,
+    "kin..."
+   ],
+   [
+    39.096,
+    "aur"
+   ],
+   [
+    39.378,
+    "Krishna"
+   ],
+   [
+    39.731,
+    "ko"
+   ],
+   [
+    39.943,
+    "pukaara."
+   ]
+  ],
+  "rom": "Ghabraayi Draupadi ne aankhein band kin... aur Krishna ko pukaara."
+ },
+ {
+  "id": "11",
+  "spk": "DRAUPADI",
+  "shot": "pray_line",
+  "start": 40.79,
+  "end": 44.121,
+  "words": [
+   [
+    40.79,
+    "Hey"
+   ],
+   [
+    40.968,
+    "Krishna,"
+   ],
+   [
+    41.563,
+    "meri"
+   ],
+   [
+    41.801,
+    "madad"
+   ],
+   [
+    42.098,
+    "karo!"
+   ],
+   [
+    42.634,
+    "Ab"
+   ],
+   [
+    42.872,
+    "tum"
+   ],
+   [
+    43.11,
+    "hi"
+   ],
+   [
+    43.288,
+    "mujhe"
+   ],
+   [
+    43.526,
+    "bachaao!"
+   ]
+  ],
+  "rom": "Hey Krishna, meri madad karo! Ab tum hi mujhe bachaao!"
+ },
+ {
+  "id": "12",
+  "spk": "N",
+  "shot": "arrive",
+  "start": 44.296,
+  "end": 46.558,
+  "words": [
+   [
+    44.296,
+    "Krishna"
+   ],
+   [
+    44.586,
+    "turant"
+   ],
+   [
+    44.876,
+    "aaye..."
+   ],
+   [
+    45.398,
+    "par"
+   ],
+   [
+    45.63,
+    "aate"
+   ],
+   [
+    45.862,
+    "hi"
+   ],
+   [
+    46.036,
+    "bole,"
+   ]
+  ],
+  "rom": "Krishna turant aaye... par aate hi bole,"
+ },
+ {
+  "id": "13",
+  "spk": "KRISHNA",
+  "shot": "hungry",
+  "start": 46.663,
+  "end": 49.861,
+  "words": [
+   [
+    46.663,
+    "Sakhi,"
+   ],
+   [
+    47.25,
+    "bahut"
+   ],
+   [
+    47.577,
+    "bhookh"
+   ],
+   [
+    47.838,
+    "lagi"
+   ],
+   [
+    48.099,
+    "hai."
+   ],
+   [
+    48.621,
+    "Kuch"
+   ],
+   [
+    48.882,
+    "khaane"
+   ],
+   [
+    49.143,
+    "ko"
+   ],
+   [
+    49.339,
+    "do!"
+   ]
+  ],
+  "rom": "Sakhi, bahut bhookh lagi hai. Kuch khaane ko do!"
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "shock",
+  "start": 50.036,
+  "end": 52.57,
+  "words": [
+   [
+    50.036,
+    "Draupadi"
+   ],
+   [
+    50.447,
+    "hairaan..."
+   ],
+   [
+    51.132,
+    "bartan"
+   ],
+   [
+    51.543,
+    "toh"
+   ],
+   [
+    51.748,
+    "khaali"
+   ],
+   [
+    52.022,
+    "hai!"
+   ]
+  ],
+  "rom": "Draupadi hairaan... bartan toh khaali hai!"
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "grain",
+  "start": 52.71,
+  "end": 58.412,
+  "words": [
+   [
+    52.71,
+    "Krishna"
+   ],
+   [
+    53.042,
+    "ne"
+   ],
+   [
+    53.241,
+    "bartan"
+   ],
+   [
+    53.638,
+    "dekha..."
+   ],
+   [
+    54.235,
+    "kinaare"
+   ],
+   [
+    54.567,
+    "par"
+   ],
+   [
+    54.832,
+    "chipka"
+   ],
+   [
+    55.163,
+    "tha,"
+   ],
+   [
+    55.694,
+    "ek"
+   ],
+   [
+    55.959,
+    "chawal"
+   ],
+   [
+    56.29,
+    "ka"
+   ],
+   [
+    56.489,
+    "daana"
+   ],
+   [
+    56.754,
+    "aur"
+   ],
+   [
+    57.02,
+    "saag"
+   ],
+   [
+    57.285,
+    "ka"
+   ],
+   [
+    57.484,
+    "ek"
+   ],
+   [
+    57.749,
+    "patta."
+   ]
+  ],
+  "rom": "Krishna ne bartan dekha... kinaare par chipka tha, ek chawal ka daana aur saag ka ek patta."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "eat",
+  "start": 58.552,
+  "end": 62.564,
+  "words": [
+   [
+    58.552,
+    "Unhone"
+   ],
+   [
+    58.953,
+    "vahi"
+   ],
+   [
+    59.22,
+    "khaaya..."
+   ],
+   [
+    59.822,
+    "aur"
+   ],
+   [
+    60.09,
+    "kaha,"
+   ],
+   [
+    60.692,
+    "poore"
+   ],
+   [
+    60.959,
+    "sansaar"
+   ],
+   [
+    61.294,
+    "ki"
+   ],
+   [
+    61.494,
+    "bhookh"
+   ],
+   [
+    61.762,
+    "shaant"
+   ],
+   [
+    62.029,
+    "ho."
+   ]
+  ],
+  "rom": "Unhone vahi khaaya... aur kaha, poore sansaar ki bhookh shaant ho."
+ },
+ {
+  "id": "17",
+  "spk": "N",
+  "shot": "river",
+  "start": 62.704,
+  "end": 66.274,
+  "words": [
+   [
+    62.704,
+    "Udhar"
+   ],
+   [
+    63.017,
+    "nadi"
+   ],
+   [
+    63.268,
+    "mein..."
+   ],
+   [
+    63.769,
+    "das"
+   ],
+   [
+    64.02,
+    "hazaar"
+   ],
+   [
+    64.333,
+    "rishiyon"
+   ],
+   [
+    64.646,
+    "ke"
+   ],
+   [
+    64.834,
+    "pet"
+   ],
+   [
+    65.084,
+    "achaanak"
+   ],
+   [
+    65.46,
+    "bhar"
+   ],
+   [
+    65.711,
+    "gaye."
+   ]
+  ],
+  "rom": "Udhar nadi mein... das hazaar rishiyon ke pet achaanak bhar gaye."
+ },
+ {
+  "id": "18",
+  "spk": "N",
+  "shot": "burp",
+  "start": 66.414,
+  "end": 69.248,
+  "words": [
+   [
+    66.414,
+    "Dakaar"
+   ],
+   [
+    66.736,
+    "par"
+   ],
+   [
+    66.994,
+    "dakaar!"
+   ],
+   [
+    67.638,
+    "Ab"
+   ],
+   [
+    67.895,
+    "khaana"
+   ],
+   [
+    68.153,
+    "khaane"
+   ],
+   [
+    68.411,
+    "kaun"
+   ],
+   [
+    68.668,
+    "jaaye?"
+   ]
+  ],
+  "rom": "Dakaar par dakaar! Ab khaana khaane kaun jaaye?"
+ },
+ {
+  "id": "19",
+  "spk": "N",
+  "shot": "flee",
+  "start": 69.388,
+  "end": 74.524,
+  "words": [
+   [
+    69.388,
+    "Durvasa"
+   ],
+   [
+    69.804,
+    "samajh"
+   ],
+   [
+    70.151,
+    "gaye..."
+   ],
+   [
+    70.776,
+    "ye"
+   ],
+   [
+    70.984,
+    "Krishna"
+   ],
+   [
+    71.331,
+    "ki"
+   ],
+   [
+    71.539,
+    "leela"
+   ],
+   [
+    71.817,
+    "hai."
+   ],
+   [
+    72.372,
+    "Aur"
+   ],
+   [
+    72.65,
+    "chupchaap"
+   ],
+   [
+    73.066,
+    "vahaan"
+   ],
+   [
+    73.344,
+    "se"
+   ],
+   [
+    73.552,
+    "nikal"
+   ],
+   [
+    73.899,
+    "gaye."
+   ]
+  ],
+  "rom": "Durvasa samajh gaye... ye Krishna ki leela hai. Aur chupchaap vahaan se nikal gaye."
+ },
+ {
+  "id": "20",
+  "spk": "N",
+  "shot": "moral",
+  "start": 74.664,
+  "end": 79.102,
+  "words": [
+   [
+    74.664,
+    "Isiliye"
+   ],
+   [
+    75.08,
+    "kehte"
+   ],
+   [
+    75.427,
+    "hain..."
+   ],
+   [
+    75.981,
+    "ann"
+   ],
+   [
+    76.328,
+    "ka"
+   ],
+   [
+    76.536,
+    "ek"
+   ],
+   [
+    76.814,
+    "daana"
+   ],
+   [
+    77.091,
+    "bhi,"
+   ],
+   [
+    77.646,
+    "kabhi"
+   ],
+   [
+    77.923,
+    "chhota"
+   ],
+   [
+    78.2,
+    "nahi"
+   ],
+   [
+    78.478,
+    "hota."
+   ]
+  ],
+  "rom": "Isiliye kehte hain... ann ka ek daana bhi, kabhi chhota nahi hota."
+ },
+ {
+  "id": "21",
+  "spk": "N",
+  "shot": "cta",
+  "start": 79.277,
+  "end": 84.665,
+  "words": [
+   [
+    79.277,
+    "Ye"
+   ],
+   [
+    79.492,
+    "reel"
+   ],
+   [
+    79.78,
+    "us"
+   ],
+   [
+    80.067,
+    "dost"
+   ],
+   [
+    80.426,
+    "ko"
+   ],
+   [
+    80.642,
+    "bhejo"
+   ],
+   [
+    80.929,
+    "jo"
+   ],
+   [
+    81.145,
+    "hamesha"
+   ],
+   [
+    81.504,
+    "kehta"
+   ],
+   [
+    81.863,
+    "hai,"
+   ],
+   [
+    82.438,
+    "khaana"
+   ],
+   [
+    82.725,
+    "khatam!"
+   ],
+   [
+    83.443,
+    "Aur"
+   ],
+   [
+    83.731,
+    "follow"
+   ],
+   [
+    84.018,
+    "karo!"
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo jo hamesha kehta hai, khaana khatam! Aur follow karo!"
+ }
+]
