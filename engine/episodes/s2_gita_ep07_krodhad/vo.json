@@ -1,0 +1,65 @@
+{
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Gussa tumhe 5 kadam mein barbaad kar deta hai. Kaise?",
+   "start": 0.3,
+   "end": 4.169
+  },
+  {
+   "key": "fear",
+   "text": "Arjun ke mann mein krodh tha, moh tha. Wo sahi soch hi nahi pa raha tha.",
+   "start": 4.519,
+   "end": 9.276
+  },
+  {
+   "key": "krishna",
+   "text": "Tab Krishna bole,",
+   "start": 9.626,
+   "end": 11.133
+  },
+  {
+   "key": "sh1",
+   "text": "क्रोधाद्भवति सम्मोहः / सम्मोहात्स्मृतिविभ्रमः ।",
+   "start": 11.583,
+   "end": 16.301
+  },
+  {
+   "key": "sh2",
+   "text": "स्मृतिभ्रंशाद्बुद्धिनाशो / बुद्धिनाशात्प्रणश्यति ॥",
+   "start": 16.651,
+   "end": 22.059
+  },
+  {
+   "key": "mean1",
+   "text": "Yaani, gusse se mann par parda padta hai, aur yaad bhatak jaati hai.",
+   "start": 22.609,
+   "end": 27.248
+  },
+  {
+   "key": "mean2",
+   "text": "Yaad gayi, toh buddhi gayi. Aur buddhi gayi, toh sab gaya.",
+   "start": 27.548,
+   "end": 31.382
+  },
+  {
+   "key": "today",
+   "text": "Mummy pe chillana? Dost ko galat message? Office mein gusse wala email? Baad mein, bas pachhtava.",
+   "start": 31.782,
+   "end": 38.934
+  },
+  {
+   "key": "shoot",
+   "text": "Toh agli baar gussa aaye, 10 second ruko, phir bolo.",
+   "start": 39.284,
+   "end": 43.316
+  },
+  {
+   "key": "cta",
+   "text": "Jise sabse jaldi gussa aata hai, use ye bhejo. Kyunki,",
+   "start": 43.816,
+   "end": 48.158
+  }
+ ],
+ "total": 48.508
+}
