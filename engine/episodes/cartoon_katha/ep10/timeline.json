@@ -1,0 +1,1214 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 3.831,
+  "words": [
+   [
+    0.25,
+    "Arjun"
+   ],
+   [
+    0.648,
+    "ke"
+   ],
+   [
+    0.847,
+    "rath"
+   ],
+   [
+    1.112,
+    "ke"
+   ],
+   [
+    1.311,
+    "jhande"
+   ],
+   [
+    1.576,
+    "par..."
+   ],
+   [
+    2.173,
+    "Hanuman"
+   ],
+   [
+    2.571,
+    "ji"
+   ],
+   [
+    2.77,
+    "kyun"
+   ],
+   [
+    3.036,
+    "baithe"
+   ],
+   [
+    3.301,
+    "the?"
+   ]
+  ],
+  "rom": "Arjun ke rath ke jhande par... Hanuman ji kyun baithe the?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 3.936,
+  "end": 7.844,
+  "words": [
+   [
+    3.936,
+    "Aur"
+   ],
+   [
+    4.201,
+    "yuddh"
+   ],
+   [
+    4.532,
+    "khatam"
+   ],
+   [
+    4.863,
+    "hote"
+   ],
+   [
+    5.128,
+    "hi..."
+   ],
+   [
+    5.658,
+    "woh"
+   ],
+   [
+    5.857,
+    "rath"
+   ],
+   [
+    6.122,
+    "jalkar"
+   ],
+   [
+    6.519,
+    "raakh"
+   ],
+   [
+    6.784,
+    "kyun"
+   ],
+   [
+    7.049,
+    "ho"
+   ],
+   [
+    7.248,
+    "gaya?"
+   ]
+  ],
+  "rom": "Aur yuddh khatam hote hi... woh rath jalkar raakh kyun ho gaya?"
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "rameshwaram",
+  "start": 7.984,
+  "end": 12.019,
+  "words": [
+   [
+    7.984,
+    "Katha"
+   ],
+   [
+    8.232,
+    "ke"
+   ],
+   [
+    8.418,
+    "anusaar,"
+   ],
+   [
+    9.101,
+    "yuddh"
+   ],
+   [
+    9.412,
+    "se"
+   ],
+   [
+    9.598,
+    "bahut"
+   ],
+   [
+    9.908,
+    "pehle..."
+   ],
+   [
+    10.529,
+    "Arjun"
+   ],
+   [
+    10.902,
+    "Rameshwaram"
+   ],
+   [
+    11.398,
+    "pahunche."
+   ]
+  ],
+  "rom": "Katha ke anusaar, yuddh se bahut pehle... Arjun Rameshwaram pahunche."
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "setu",
+  "start": 12.159,
+  "end": 15.43,
+  "words": [
+   [
+    12.159,
+    "Samudra"
+   ],
+   [
+    12.516,
+    "par"
+   ],
+   [
+    12.754,
+    "Ram"
+   ],
+   [
+    12.992,
+    "Setu"
+   ],
+   [
+    13.23,
+    "dekhkar..."
+   ],
+   [
+    13.884,
+    "Arjun"
+   ],
+   [
+    14.241,
+    "ko"
+   ],
+   [
+    14.419,
+    "ghamand"
+   ],
+   [
+    14.717,
+    "aa"
+   ],
+   [
+    14.895,
+    "gaya."
+   ]
+  ],
+  "rom": "Samudra par Ram Setu dekhkar... Arjun ko ghamand aa gaya."
+ },
+ {
+  "id": "05",
+  "spk": "ARJUN",
+  "shot": "arjun_boast",
+  "start": 15.57,
+  "end": 18.191,
+  "words": [
+   [
+    15.57,
+    "Pattharon"
+   ],
+   [
+    15.898,
+    "ka"
+   ],
+   [
+    16.062,
+    "pul?"
+   ],
+   [
+    16.553,
+    "Main"
+   ],
+   [
+    16.717,
+    "hota"
+   ],
+   [
+    16.936,
+    "toh"
+   ],
+   [
+    17.099,
+    "teeron"
+   ],
+   [
+    17.318,
+    "se"
+   ],
+   [
+    17.482,
+    "bana"
+   ],
+   [
+    17.7,
+    "deta!"
+   ]
+  ],
+  "rom": "Pattharon ka pul? Main hota toh teeron se bana deta!"
+ },
+ {
+  "id": "06",
+  "spk": "N",
+  "shot": "monkey",
+  "start": 18.366,
+  "end": 21.194,
+  "words": [
+   [
+    18.366,
+    "Paas"
+   ],
+   [
+    18.681,
+    "baitha"
+   ],
+   [
+    18.995,
+    "ek"
+   ],
+   [
+    19.309,
+    "chhota"
+   ],
+   [
+    19.623,
+    "sa"
+   ],
+   [
+    19.859,
+    "bandar"
+   ],
+   [
+    20.251,
+    "muskuraaya."
+   ]
+  ],
+  "rom": "Paas baitha ek chhota sa bandar muskuraaya."
+ },
+ {
+  "id": "07",
+  "spk": "VANAR",
+  "shot": "challenge",
+  "start": 21.334,
+  "end": 24.919,
+  "words": [
+   [
+    21.334,
+    "Toh"
+   ],
+   [
+    21.516,
+    "banaao!"
+   ],
+   [
+    22.124,
+    "Agar"
+   ],
+   [
+    22.428,
+    "mere"
+   ],
+   [
+    22.671,
+    "wazan"
+   ],
+   [
+    22.975,
+    "se"
+   ],
+   [
+    23.157,
+    "toot"
+   ],
+   [
+    23.4,
+    "gaya,"
+   ],
+   [
+    23.947,
+    "toh"
+   ],
+   [
+    24.129,
+    "tum"
+   ],
+   [
+    24.372,
+    "haare."
+   ]
+  ],
+  "rom": "Toh banaao! Agar mere wazan se toot gaya, toh tum haare."
+ },
+ {
+  "id": "08",
+  "spk": "N",
+  "shot": "build",
+  "start": 25.094,
+  "end": 27.836,
+  "words": [
+   [
+    25.094,
+    "Arjun"
+   ],
+   [
+    25.468,
+    "ne"
+   ],
+   [
+    25.655,
+    "pal"
+   ],
+   [
+    25.904,
+    "bhar"
+   ],
+   [
+    26.153,
+    "mein"
+   ],
+   [
+    26.34,
+    "teeron"
+   ],
+   [
+    26.59,
+    "ka"
+   ],
+   [
+    26.776,
+    "pul"
+   ],
+   [
+    27.026,
+    "bana"
+   ],
+   [
+    27.275,
+    "diya."
+   ]
+  ],
+  "rom": "Arjun ne pal bhar mein teeron ka pul bana diya."
+ },
+ {
+  "id": "09",
+  "spk": "N",
+  "shot": "break",
+  "start": 27.976,
+  "end": 31.053,
+  "words": [
+   [
+    27.976,
+    "Bandar"
+   ],
+   [
+    28.284,
+    "ne"
+   ],
+   [
+    28.468,
+    "bas"
+   ],
+   [
+    28.714,
+    "ek"
+   ],
+   [
+    28.96,
+    "pair"
+   ],
+   [
+    29.207,
+    "rakha..."
+   ],
+   [
+    29.76,
+    "aur"
+   ],
+   [
+    30.007,
+    "pul"
+   ],
+   [
+    30.253,
+    "toot"
+   ],
+   [
+    30.499,
+    "gaya!"
+   ]
+  ],
+  "rom": "Bandar ne bas ek pair rakha... aur pul toot gaya!"
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "rebuild",
+  "start": 31.228,
+  "end": 35.263,
+  "words": [
+   [
+    31.228,
+    "Sharminda"
+   ],
+   [
+    31.625,
+    "Arjun"
+   ],
+   [
+    32.021,
+    "ne"
+   ],
+   [
+    32.22,
+    "Krishna"
+   ],
+   [
+    32.551,
+    "ko"
+   ],
+   [
+    32.749,
+    "yaad"
+   ],
+   [
+    33.014,
+    "kiya..."
+   ],
+   [
+    33.609,
+    "aur"
+   ],
+   [
+    33.874,
+    "phir"
+   ],
+   [
+    34.138,
+    "se"
+   ],
+   [
+    34.337,
+    "pul"
+   ],
+   [
+    34.601,
+    "banaaya."
+   ]
+  ],
+  "rom": "Sharminda Arjun ne Krishna ko yaad kiya... aur phir se pul banaaya."
+ },
+ {
+  "id": "11",
+  "spk": "N",
+  "shot": "hold",
+  "start": 35.403,
+  "end": 38.789,
+  "words": [
+   [
+    35.403,
+    "Is"
+   ],
+   [
+    35.632,
+    "baar"
+   ],
+   [
+    35.862,
+    "bandar"
+   ],
+   [
+    36.149,
+    "ne"
+   ],
+   [
+    36.321,
+    "poora"
+   ],
+   [
+    36.551,
+    "zor"
+   ],
+   [
+    36.78,
+    "lagaaya,"
+   ],
+   [
+    37.354,
+    "par"
+   ],
+   [
+    37.584,
+    "pul"
+   ],
+   [
+    37.814,
+    "hila"
+   ],
+   [
+    38.043,
+    "tak"
+   ],
+   [
+    38.273,
+    "nahi."
+   ]
+  ],
+  "rom": "Is baar bandar ne poora zor lagaaya, par pul hila tak nahi."
+ },
+ {
+  "id": "12",
+  "spk": "N",
+  "shot": "turtle",
+  "start": 38.929,
+  "end": 43.083,
+  "words": [
+   [
+    38.929,
+    "Neeche"
+   ],
+   [
+    39.221,
+    "jhaanka"
+   ],
+   [
+    39.512,
+    "toh..."
+   ],
+   [
+    40.095,
+    "ek"
+   ],
+   [
+    40.387,
+    "vishaal"
+   ],
+   [
+    40.751,
+    "kachhua"
+   ],
+   [
+    41.115,
+    "pul"
+   ],
+   [
+    41.407,
+    "ko"
+   ],
+   [
+    41.625,
+    "peeth"
+   ],
+   [
+    41.917,
+    "par"
+   ],
+   [
+    42.208,
+    "thaame"
+   ],
+   [
+    42.5,
+    "tha."
+   ]
+  ],
+  "rom": "Neeche jhaanka toh... ek vishaal kachhua pul ko peeth par thaame tha."
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "reveal",
+  "start": 43.223,
+  "end": 47.411,
+  "words": [
+   [
+    43.223,
+    "Kachhue"
+   ],
+   [
+    43.555,
+    "ke"
+   ],
+   [
+    43.755,
+    "roop"
+   ],
+   [
+    44.02,
+    "mein"
+   ],
+   [
+    44.22,
+    "the"
+   ],
+   [
+    44.419,
+    "Shri"
+   ],
+   [
+    44.685,
+    "Krishna,"
+   ],
+   [
+    45.35,
+    "aur"
+   ],
+   [
+    45.616,
+    "woh"
+   ],
+   [
+    45.815,
+    "bandar..."
+   ],
+   [
+    46.48,
+    "Hanuman"
+   ],
+   [
+    46.879,
+    "ji!"
+   ]
+  ],
+  "rom": "Kachhue ke roop mein the Shri Krishna, aur woh bandar... Hanuman ji!"
+ },
+ {
+  "id": "14",
+  "spk": "HANUMAN",
+  "shot": "promise",
+  "start": 47.586,
+  "end": 50.842,
+  "words": [
+   [
+    47.586,
+    "Arjun,"
+   ],
+   [
+    48.262,
+    "yuddh"
+   ],
+   [
+    48.569,
+    "mein"
+   ],
+   [
+    48.753,
+    "main"
+   ],
+   [
+    48.938,
+    "tumhare"
+   ],
+   [
+    49.306,
+    "rath"
+   ],
+   [
+    49.552,
+    "ke"
+   ],
+   [
+    49.736,
+    "jhande"
+   ],
+   [
+    49.982,
+    "par"
+   ],
+   [
+    50.228,
+    "rahoonga."
+   ]
+  ],
+  "rom": "Arjun, yuddh mein main tumhare rath ke jhande par rahoonga."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "war",
+  "start": 51.017,
+  "end": 55.758,
+  "words": [
+   [
+    51.017,
+    "Athaarah"
+   ],
+   [
+    51.43,
+    "din"
+   ],
+   [
+    51.704,
+    "tak"
+   ],
+   [
+    51.979,
+    "divya"
+   ],
+   [
+    52.323,
+    "astra"
+   ],
+   [
+    52.735,
+    "rath"
+   ],
+   [
+    53.01,
+    "par"
+   ],
+   [
+    53.284,
+    "baraste"
+   ],
+   [
+    53.697,
+    "rahe..."
+   ],
+   [
+    54.315,
+    "par"
+   ],
+   [
+    54.59,
+    "rath"
+   ],
+   [
+    54.864,
+    "data"
+   ],
+   [
+    55.139,
+    "raha."
+   ]
+  ],
+  "rom": "Athaarah din tak divya astra rath par baraste rahe... par rath data raha."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "krishna_ask",
+  "start": 55.898,
+  "end": 59.48,
+  "words": [
+   [
+    55.898,
+    "Yuddh"
+   ],
+   [
+    56.249,
+    "ke"
+   ],
+   [
+    56.46,
+    "baad"
+   ],
+   [
+    56.741,
+    "Krishna"
+   ],
+   [
+    57.092,
+    "bole:"
+   ],
+   [
+    57.373,
+    "Arjun,"
+   ],
+   [
+    58.145,
+    "pehle"
+   ],
+   [
+    58.497,
+    "tum"
+   ],
+   [
+    58.778,
+    "utro."
+   ]
+  ],
+  "rom": "Yuddh ke baad Krishna bole: Arjun, pehle tum utro."
+ },
+ {
+  "id": "17",
+  "spk": "N",
+  "shot": "dismount",
+  "start": 59.62,
+  "end": 64.235,
+  "words": [
+   [
+    59.62,
+    "Arjun"
+   ],
+   [
+    60.067,
+    "utre,"
+   ],
+   [
+    60.811,
+    "phir"
+   ],
+   [
+    61.109,
+    "Krishna..."
+   ],
+   [
+    61.853,
+    "jhande"
+   ],
+   [
+    62.151,
+    "se"
+   ],
+   [
+    62.374,
+    "Hanuman"
+   ],
+   [
+    62.821,
+    "ji"
+   ],
+   [
+    63.044,
+    "antardhaan"
+   ],
+   [
+    63.565,
+    "hue..."
+   ]
+  ],
+  "rom": "Arjun utre, phir Krishna... jhande se Hanuman ji antardhaan hue..."
+ },
+ {
+  "id": "18",
+  "spk": "N",
+  "shot": "burn",
+  "start": 64.34,
+  "end": 66.808,
+  "words": [
+   [
+    64.34,
+    "Aur"
+   ],
+   [
+    64.6,
+    "rath"
+   ],
+   [
+    64.859,
+    "apne"
+   ],
+   [
+    65.184,
+    "aap"
+   ],
+   [
+    65.444,
+    "dhoo-dhoo"
+   ],
+   [
+    65.704,
+    "kar"
+   ],
+   [
+    65.963,
+    "jal"
+   ],
+   [
+    66.223,
+    "utha!"
+   ]
+  ],
+  "rom": "Aur rath apne aap dhoo-dhoo kar jal utha!"
+ },
+ {
+  "id": "19",
+  "spk": "KRISHNA",
+  "shot": "explain",
+  "start": 66.983,
+  "end": 71.681,
+  "words": [
+   [
+    66.983,
+    "Ye"
+   ],
+   [
+    67.181,
+    "rath"
+   ],
+   [
+    67.446,
+    "toh"
+   ],
+   [
+    67.644,
+    "kab"
+   ],
+   [
+    67.909,
+    "ka"
+   ],
+   [
+    68.108,
+    "jal"
+   ],
+   [
+    68.372,
+    "chuka"
+   ],
+   [
+    68.637,
+    "tha"
+   ],
+   [
+    68.835,
+    "Arjun,"
+   ],
+   [
+    69.563,
+    "hamare"
+   ],
+   [
+    69.894,
+    "baithe"
+   ],
+   [
+    70.159,
+    "rehne"
+   ],
+   [
+    70.49,
+    "se"
+   ],
+   [
+    70.688,
+    "hi"
+   ],
+   [
+    70.887,
+    "tika"
+   ],
+   [
+    71.152,
+    "tha."
+   ]
+  ],
+  "rom": "Ye rath toh kab ka jal chuka tha Arjun, hamare baithe rehne se hi tika tha."
+ },
+ {
+  "id": "20",
+  "spk": "N",
+  "shot": "moral",
+  "start": 71.856,
+  "end": 75.03,
+  "words": [
+   [
+    71.856,
+    "Jo"
+   ],
+   [
+    72.036,
+    "raksha"
+   ],
+   [
+    72.335,
+    "dikhti"
+   ],
+   [
+    72.635,
+    "nahi..."
+   ],
+   [
+    73.174,
+    "aksar"
+   ],
+   [
+    73.533,
+    "wahi"
+   ],
+   [
+    73.773,
+    "sabse"
+   ],
+   [
+    74.072,
+    "badi"
+   ],
+   [
+    74.312,
+    "hoti"
+   ],
+   [
+    74.551,
+    "hai."
+   ]
+  ],
+  "rom": "Jo raksha dikhti nahi... aksar wahi sabse badi hoti hai."
+ },
+ {
+  "id": "21",
+  "spk": "N",
+  "shot": "gita",
+  "start": 75.17,
+  "end": 80.796,
+  "words": [
+   [
+    75.17,
+    "Aur"
+   ],
+   [
+    75.487,
+    "isi"
+   ],
+   [
+    75.804,
+    "yuddhbhoomi"
+   ],
+   [
+    76.359,
+    "par"
+   ],
+   [
+    76.676,
+    "Krishna"
+   ],
+   [
+    77.072,
+    "ne"
+   ],
+   [
+    77.31,
+    "Gita"
+   ],
+   [
+    77.627,
+    "sunaai..."
+   ],
+   [
+    78.419,
+    "bees"
+   ],
+   [
+    78.736,
+    "December"
+   ],
+   [
+    79.211,
+    "ko"
+   ],
+   [
+    79.449,
+    "hai"
+   ],
+   [
+    79.687,
+    "Gita"
+   ],
+   [
+    80.004,
+    "Jayanti."
+   ]
+  ],
+  "rom": "Aur isi yuddhbhoomi par Krishna ne Gita sunaai... bees December ko hai Gita Jayanti."
+ },
+ {
+  "id": "22",
+  "spk": "N",
+  "shot": "cta",
+  "start": 80.971,
+  "end": 87.649,
+  "words": [
+   [
+    80.971,
+    "Ye"
+   ],
+   [
+    81.238,
+    "reel"
+   ],
+   [
+    81.505,
+    "us"
+   ],
+   [
+    81.772,
+    "dost"
+   ],
+   [
+    82.106,
+    "ko"
+   ],
+   [
+    82.307,
+    "bhejo..."
+   ],
+   [
+    82.908,
+    "jo"
+   ],
+   [
+    83.108,
+    "chupchaap"
+   ],
+   [
+    83.509,
+    "tumhari"
+   ],
+   [
+    83.909,
+    "raksha"
+   ],
+   [
+    84.243,
+    "karta"
+   ],
+   [
+    84.577,
+    "hai."
+   ],
+   [
+    85.111,
+    "Aur"
+   ],
+   [
+    85.379,
+    "follow"
+   ],
+   [
+    85.646,
+    "karo,"
+   ],
+   [
+    86.247,
+    "agli"
+   ],
+   [
+    86.581,
+    "katha"
+   ],
+   [
+    86.848,
+    "ke"
+   ],
+   [
+    87.048,
+    "liye."
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo... jo chupchaap tumhari raksha karta hai. Aur follow karo, agli katha ke liye."
+ }
+]
