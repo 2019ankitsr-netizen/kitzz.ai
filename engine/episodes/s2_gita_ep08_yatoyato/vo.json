@@ -1,0 +1,65 @@
+{
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Padhne baitho, aur 2 minute mein phone haath mein? Kyun?",
+   "start": 0.3,
+   "end": 3.807
+  },
+  {
+   "key": "fear",
+   "text": "Arjun ne bhi kaha tha, Krishna, ye mann bahut chanchal hai. Hawa ki tarah, pakad mein nahi aata.",
+   "start": 4.157,
+   "end": 10.227
+  },
+  {
+   "key": "krishna",
+   "text": "Tab Krishna bole,",
+   "start": 10.577,
+   "end": 12.084
+  },
+  {
+   "key": "sh1",
+   "text": "यतो यतो निश्चरति / मनश्चञ्चलमस्थिरम् ।",
+   "start": 12.534,
+   "end": 17.068
+  },
+  {
+   "key": "sh2",
+   "text": "ततस्ततो नियम्यैतद् / आत्मन्येव वशं नयेत् ॥",
+   "start": 17.418,
+   "end": 22.28
+  },
+  {
+   "key": "mean1",
+   "text": "Yaani, ye chanchal, asthir mann, jahan jahan bhi bhatke,",
+   "start": 22.83,
+   "end": 26.726
+  },
+  {
+   "key": "mean2",
+   "text": "Wahan wahan se use khincho, aur wapas, apne andar le aao.",
+   "start": 26.976,
+   "end": 31.487
+  },
+  {
+   "key": "today",
+   "text": "Padhai mein reel? Meeting mein phone? Pooja mein bhi Insta? Mann toh bhaagega hi.",
+   "start": 31.887,
+   "end": 37.172
+  },
+  {
+   "key": "shoot",
+   "text": "Toh mann bhaage, toh khud ko daanto mat. Bas har baar, pyaar se, wapas le aao.",
+   "start": 37.522,
+   "end": 42.983
+  },
+  {
+   "key": "cta",
+   "text": "Jiska mann padhai mein nahi lagta, use ye bhejo. Kyunki,",
+   "start": 43.483,
+   "end": 47.582
+  }
+ ],
+ "total": 47.932
+}
