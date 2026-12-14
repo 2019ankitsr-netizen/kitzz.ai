@@ -1,0 +1,1024 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 4.217,
+  "words": [
+   [
+    0.25,
+    "Pralay"
+   ],
+   [
+    0.6,
+    "mein"
+   ],
+   [
+    0.775,
+    "poori"
+   ],
+   [
+    1.008,
+    "duniya"
+   ],
+   [
+    1.3,
+    "doob"
+   ],
+   [
+    1.534,
+    "jaayegi..."
+   ],
+   [
+    2.117,
+    "par"
+   ],
+   [
+    2.35,
+    "ek"
+   ],
+   [
+    2.584,
+    "shehar"
+   ],
+   [
+    2.875,
+    "nahi"
+   ],
+   [
+    3.109,
+    "doobega."
+   ],
+   [
+    3.692,
+    "Kyun?"
+   ]
+  ],
+  "rom": "Pralay mein poori duniya doob jaayegi... par ek shehar nahi doobega. Kyun?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 4.322,
+  "end": 8.828,
+  "words": [
+   [
+    4.322,
+    "Woh"
+   ],
+   [
+    4.507,
+    "shehar"
+   ],
+   [
+    4.816,
+    "hai"
+   ],
+   [
+    5.001,
+    "Kashi."
+   ],
+   [
+    5.557,
+    "Aur"
+   ],
+   [
+    5.804,
+    "katha"
+   ],
+   [
+    6.05,
+    "ke"
+   ],
+   [
+    6.236,
+    "anusaar..."
+   ],
+   [
+    6.915,
+    "ye"
+   ],
+   [
+    7.1,
+    "dharti"
+   ],
+   [
+    7.408,
+    "par"
+   ],
+   [
+    7.655,
+    "tika"
+   ],
+   [
+    7.902,
+    "hi"
+   ],
+   [
+    8.087,
+    "nahi"
+   ],
+   [
+    8.334,
+    "hai."
+   ]
+  ],
+  "rom": "Woh shehar hai Kashi. Aur katha ke anusaar... ye dharti par tika hi nahi hai."
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "trishul_reveal",
+  "start": 8.933,
+  "end": 12.375,
+  "words": [
+   [
+    8.933,
+    "Ye"
+   ],
+   [
+    9.157,
+    "tika"
+   ],
+   [
+    9.457,
+    "hai..."
+   ],
+   [
+    10.055,
+    "Mahadev"
+   ],
+   [
+    10.504,
+    "ke"
+   ],
+   [
+    10.729,
+    "trishul"
+   ],
+   [
+    11.178,
+    "ki"
+   ],
+   [
+    11.402,
+    "nok"
+   ],
+   [
+    11.701,
+    "par!"
+   ]
+  ],
+  "rom": "Ye tika hai... Mahadev ke trishul ki nok par!"
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "create",
+  "start": 12.585,
+  "end": 18.416,
+  "words": [
+   [
+    12.585,
+    "Shiv"
+   ],
+   [
+    12.869,
+    "Puraan"
+   ],
+   [
+    13.225,
+    "ke"
+   ],
+   [
+    13.438,
+    "anusaar,"
+   ],
+   [
+    14.22,
+    "srishti"
+   ],
+   [
+    14.576,
+    "se"
+   ],
+   [
+    14.789,
+    "bhi"
+   ],
+   [
+    15.003,
+    "pehle..."
+   ],
+   [
+    15.714,
+    "Shiv"
+   ],
+   [
+    15.998,
+    "ne"
+   ],
+   [
+    16.212,
+    "apne"
+   ],
+   [
+    16.567,
+    "tej"
+   ],
+   [
+    16.852,
+    "se"
+   ],
+   [
+    17.065,
+    "ek"
+   ],
+   [
+    17.35,
+    "nagri"
+   ],
+   [
+    17.705,
+    "banaai."
+   ]
+  ],
+  "rom": "Shiv Puraan ke anusaar, srishti se bhi pehle... Shiv ne apne tej se ek nagri banaai."
+ },
+ {
+  "id": "05",
+  "spk": "N",
+  "shot": "city_light",
+  "start": 18.556,
+  "end": 22.266,
+  "words": [
+   [
+    18.556,
+    "Paanch"
+   ],
+   [
+    18.812,
+    "kos"
+   ],
+   [
+    19.068,
+    "ki"
+   ],
+   [
+    19.26,
+    "ye"
+   ],
+   [
+    19.452,
+    "nagri"
+   ],
+   [
+    19.772,
+    "thi..."
+   ],
+   [
+    20.283,
+    "Kashi,"
+   ],
+   [
+    20.859,
+    "yaani"
+   ],
+   [
+    21.115,
+    "roshni"
+   ],
+   [
+    21.435,
+    "ka"
+   ],
+   [
+    21.627,
+    "shehar."
+   ]
+  ],
+  "rom": "Paanch kos ki ye nagri thi... Kashi, yaani roshni ka shehar."
+ },
+ {
+  "id": "06",
+  "spk": "N",
+  "shot": "vishnu_tapas",
+  "start": 22.406,
+  "end": 26.297,
+  "words": [
+   [
+    22.406,
+    "Vishnu"
+   ],
+   [
+    22.72,
+    "ji"
+   ],
+   [
+    22.908,
+    "ne"
+   ],
+   [
+    23.097,
+    "yahan"
+   ],
+   [
+    23.348,
+    "tapasya"
+   ],
+   [
+    23.724,
+    "ki,"
+   ],
+   [
+    24.226,
+    "aur"
+   ],
+   [
+    24.477,
+    "unke"
+   ],
+   [
+    24.791,
+    "kaan"
+   ],
+   [
+    25.042,
+    "se"
+   ],
+   [
+    25.23,
+    "ek"
+   ],
+   [
+    25.481,
+    "mani"
+   ],
+   [
+    25.732,
+    "giri."
+   ]
+  ],
+  "rom": "Vishnu ji ne yahan tapasya ki, aur unke kaan se ek mani giri."
+ },
+ {
+  "id": "07",
+  "spk": "N",
+  "shot": "manikarnika_name",
+  "start": 26.437,
+  "end": 29.521,
+  "words": [
+   [
+    26.437,
+    "Woh"
+   ],
+   [
+    26.642,
+    "pavitra"
+   ],
+   [
+    27.054,
+    "jagah"
+   ],
+   [
+    27.396,
+    "aaj"
+   ],
+   [
+    27.67,
+    "kehlaati"
+   ],
+   [
+    28.082,
+    "hai..."
+   ],
+   [
+    28.63,
+    "Manikarnika."
+   ]
+  ],
+  "rom": "Woh pavitra jagah aaj kehlaati hai... Manikarnika."
+ },
+ {
+  "id": "08",
+  "spk": "N",
+  "shot": "flood",
+  "start": 29.731,
+  "end": 35.346,
+  "words": [
+   [
+    29.731,
+    "Phir"
+   ],
+   [
+    29.983,
+    "jab"
+   ],
+   [
+    30.236,
+    "Brahma"
+   ],
+   [
+    30.614,
+    "ji"
+   ],
+   [
+    30.803,
+    "ka"
+   ],
+   [
+    30.993,
+    "ek"
+   ],
+   [
+    31.245,
+    "din"
+   ],
+   [
+    31.497,
+    "khatam"
+   ],
+   [
+    31.813,
+    "hua,"
+   ],
+   [
+    32.381,
+    "tab"
+   ],
+   [
+    32.633,
+    "pralay"
+   ],
+   [
+    33.011,
+    "aaya..."
+   ],
+   [
+    33.579,
+    "chaaron"
+   ],
+   [
+    33.832,
+    "or"
+   ],
+   [
+    34.084,
+    "bas"
+   ],
+   [
+    34.336,
+    "jal"
+   ],
+   [
+    34.589,
+    "hi"
+   ],
+   [
+    34.778,
+    "jal."
+   ]
+  ],
+  "rom": "Phir jab Brahma ji ka ek din khatam hua, tab pralay aaya... chaaron or bas jal hi jal."
+ },
+ {
+  "id": "09",
+  "spk": "N",
+  "shot": "lift",
+  "start": 35.486,
+  "end": 38.538,
+  "words": [
+   [
+    35.486,
+    "Par"
+   ],
+   [
+    35.751,
+    "Shiv"
+   ],
+   [
+    36.017,
+    "ne"
+   ],
+   [
+    36.216,
+    "Kashi"
+   ],
+   [
+    36.481,
+    "ko"
+   ],
+   [
+    36.68,
+    "apne"
+   ],
+   [
+    37.012,
+    "trishul"
+   ],
+   [
+    37.41,
+    "par"
+   ],
+   [
+    37.676,
+    "utha"
+   ],
+   [
+    37.941,
+    "liya."
+   ]
+  ],
+  "rom": "Par Shiv ne Kashi ko apne trishul par utha liya."
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "safe",
+  "start": 38.678,
+  "end": 43.364,
+  "words": [
+   [
+    38.678,
+    "Poori"
+   ],
+   [
+    38.976,
+    "srishti"
+   ],
+   [
+    39.348,
+    "doob"
+   ],
+   [
+    39.645,
+    "gayi..."
+   ],
+   [
+    40.315,
+    "par"
+   ],
+   [
+    40.612,
+    "Kashi"
+   ],
+   [
+    40.91,
+    "trishul"
+   ],
+   [
+    41.356,
+    "ki"
+   ],
+   [
+    41.579,
+    "nok"
+   ],
+   [
+    41.877,
+    "par"
+   ],
+   [
+    42.174,
+    "surakshit"
+   ],
+   [
+    42.695,
+    "rahi."
+   ]
+  ],
+  "rom": "Poori srishti doob gayi... par Kashi trishul ki nok par surakshit rahi."
+ },
+ {
+  "id": "11",
+  "spk": "N",
+  "shot": "place_back",
+  "start": 43.504,
+  "end": 47.229,
+  "words": [
+   [
+    43.504,
+    "Aur"
+   ],
+   [
+    43.761,
+    "nayi"
+   ],
+   [
+    44.018,
+    "srishti"
+   ],
+   [
+    44.339,
+    "mein..."
+   ],
+   [
+    44.853,
+    "Shiv"
+   ],
+   [
+    45.11,
+    "ne"
+   ],
+   [
+    45.302,
+    "use"
+   ],
+   [
+    45.559,
+    "phir"
+   ],
+   [
+    45.816,
+    "dharti"
+   ],
+   [
+    46.137,
+    "par"
+   ],
+   [
+    46.394,
+    "rakh"
+   ],
+   [
+    46.651,
+    "diya."
+   ]
+  ],
+  "rom": "Aur nayi srishti mein... Shiv ne use phir dharti par rakh diya."
+ },
+ {
+  "id": "12",
+  "spk": "SHIVA",
+  "shot": "shiva_vow",
+  "start": 47.369,
+  "end": 49.44,
+  "words": [
+   [
+    47.369,
+    "Is"
+   ],
+   [
+    47.62,
+    "nagri"
+   ],
+   [
+    47.934,
+    "ko"
+   ],
+   [
+    48.122,
+    "main"
+   ],
+   [
+    48.31,
+    "kabhi"
+   ],
+   [
+    48.561,
+    "nahi"
+   ],
+   [
+    48.812,
+    "chhodunga."
+   ]
+  ],
+  "rom": "Is nagri ko main kabhi nahi chhodunga."
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "avimukt",
+  "start": 49.65,
+  "end": 54.058,
+  "words": [
+   [
+    49.65,
+    "Isiliye"
+   ],
+   [
+    50.098,
+    "Kashi"
+   ],
+   [
+    50.397,
+    "ko"
+   ],
+   [
+    50.621,
+    "kehte"
+   ],
+   [
+    50.995,
+    "hain"
+   ],
+   [
+    51.219,
+    "Avimukt..."
+   ],
+   [
+    52.116,
+    "jise"
+   ],
+   [
+    52.414,
+    "Shiv"
+   ],
+   [
+    52.713,
+    "kabhi"
+   ],
+   [
+    53.012,
+    "nahi"
+   ],
+   [
+    53.311,
+    "chhodte."
+   ]
+  ],
+  "rom": "Isiliye Kashi ko kehte hain Avimukt... jise Shiv kabhi nahi chhodte."
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "taarak",
+  "start": 54.233,
+  "end": 60.49,
+  "words": [
+   [
+    54.233,
+    "Aur"
+   ],
+   [
+    54.531,
+    "manyata"
+   ],
+   [
+    54.978,
+    "hai"
+   ],
+   [
+    55.202,
+    "ki"
+   ],
+   [
+    55.425,
+    "Manikarnika"
+   ],
+   [
+    56.021,
+    "par,"
+   ],
+   [
+    56.692,
+    "Shiv"
+   ],
+   [
+    56.989,
+    "khud..."
+   ],
+   [
+    57.66,
+    "aatma"
+   ],
+   [
+    58.032,
+    "ke"
+   ],
+   [
+    58.256,
+    "kaan"
+   ],
+   [
+    58.554,
+    "mein"
+   ],
+   [
+    58.777,
+    "Taarak"
+   ],
+   [
+    59.15,
+    "mantra"
+   ],
+   [
+    59.522,
+    "sunaate"
+   ],
+   [
+    59.894,
+    "hain."
+   ]
+  ],
+  "rom": "Aur manyata hai ki Manikarnika par, Shiv khud... aatma ke kaan mein Taarak mantra sunaate hain."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "moksha",
+  "start": 60.63,
+  "end": 64.809,
+  "words": [
+   [
+    60.63,
+    "Isliye"
+   ],
+   [
+    61.048,
+    "kehte"
+   ],
+   [
+    61.397,
+    "hain,"
+   ],
+   [
+    61.954,
+    "Kashi"
+   ],
+   [
+    62.232,
+    "mein"
+   ],
+   [
+    62.441,
+    "ant"
+   ],
+   [
+    62.72,
+    "bhi..."
+   ],
+   [
+    63.277,
+    "moksh"
+   ],
+   [
+    63.625,
+    "ka"
+   ],
+   [
+    63.834,
+    "darwaaza"
+   ],
+   [
+    64.252,
+    "hai."
+   ]
+  ],
+  "rom": "Isliye kehte hain, Kashi mein ant bhi... moksh ka darwaaza hai."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "aarti",
+  "start": 64.984,
+  "end": 70.529,
+  "words": [
+   [
+    64.984,
+    "Aaj"
+   ],
+   [
+    65.265,
+    "bhi"
+   ],
+   [
+    65.476,
+    "Ganga"
+   ],
+   [
+    65.756,
+    "aarti"
+   ],
+   [
+    66.107,
+    "mein"
+   ],
+   [
+    66.318,
+    "jab"
+   ],
+   [
+    66.599,
+    "Har"
+   ],
+   [
+    66.879,
+    "Har"
+   ],
+   [
+    67.16,
+    "Mahadev"
+   ],
+   [
+    67.581,
+    "goonjta"
+   ],
+   [
+    67.932,
+    "hai..."
+   ],
+   [
+    68.494,
+    "lagta"
+   ],
+   [
+    68.845,
+    "hai,"
+   ],
+   [
+    69.406,
+    "Shiv"
+   ],
+   [
+    69.687,
+    "yahin"
+   ],
+   [
+    69.968,
+    "hain."
+   ]
+  ],
+  "rom": "Aaj bhi Ganga aarti mein jab Har Har Mahadev goonjta hai... lagta hai, Shiv yahin hain."
+ },
+ {
+  "id": "17",
+  "spk": "N",
+  "shot": "cta",
+  "start": 70.704,
+  "end": 75.962,
+  "words": [
+   [
+    70.704,
+    "Ye"
+   ],
+   [
+    70.946,
+    "reel"
+   ],
+   [
+    71.188,
+    "us"
+   ],
+   [
+    71.429,
+    "dost"
+   ],
+   [
+    71.732,
+    "ko"
+   ],
+   [
+    71.913,
+    "bhejo..."
+   ],
+   [
+    72.457,
+    "jo"
+   ],
+   [
+    72.638,
+    "Banaras"
+   ],
+   [
+    73.001,
+    "se"
+   ],
+   [
+    73.182,
+    "hai."
+   ],
+   [
+    73.666,
+    "Aur"
+   ],
+   [
+    73.907,
+    "follow"
+   ],
+   [
+    74.149,
+    "karo,"
+   ],
+   [
+    74.693,
+    "agli"
+   ],
+   [
+    74.995,
+    "katha"
+   ],
+   [
+    75.237,
+    "ke"
+   ],
+   [
+    75.418,
+    "liye."
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo... jo Banaras se hai. Aur follow karo, agli katha ke liye."
+ }
+]
