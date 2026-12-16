@@ -1,0 +1,1030 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 4.516,
+  "words": [
+   [
+    0.25,
+    "Tirupati"
+   ],
+   [
+    0.621,
+    "Balaji"
+   ],
+   [
+    0.93,
+    "ke"
+   ],
+   [
+    1.116,
+    "darshan"
+   ],
+   [
+    1.487,
+    "se"
+   ],
+   [
+    1.672,
+    "pehle..."
+   ],
+   [
+    2.29,
+    "ek"
+   ],
+   [
+    2.538,
+    "aur"
+   ],
+   [
+    2.785,
+    "darshan"
+   ],
+   [
+    3.156,
+    "zaroori"
+   ],
+   [
+    3.465,
+    "hai."
+   ],
+   [
+    3.96,
+    "Kyun?"
+   ]
+  ],
+  "rom": "Tirupati Balaji ke darshan se pehle... ek aur darshan zaroori hai. Kyun?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 4.621,
+  "end": 8.823,
+  "words": [
+   [
+    4.621,
+    "Kyunki"
+   ],
+   [
+    4.965,
+    "katha"
+   ],
+   [
+    5.241,
+    "ke"
+   ],
+   [
+    5.448,
+    "anusaar,"
+   ],
+   [
+    6.205,
+    "ye"
+   ],
+   [
+    6.412,
+    "pahaadi"
+   ],
+   [
+    6.756,
+    "asal"
+   ],
+   [
+    7.101,
+    "mein"
+   ],
+   [
+    7.307,
+    "Varaha"
+   ],
+   [
+    7.652,
+    "Bhagwan"
+   ],
+   [
+    8.065,
+    "ki"
+   ],
+   [
+    8.272,
+    "thi!"
+   ]
+  ],
+  "rom": "Kyunki katha ke anusaar, ye pahaadi asal mein Varaha Bhagwan ki thi!"
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "ocean_earth",
+  "start": 8.963,
+  "end": 13.478,
+  "words": [
+   [
+    8.963,
+    "Bahut"
+   ],
+   [
+    9.29,
+    "pehle,"
+   ],
+   [
+    9.944,
+    "asur"
+   ],
+   [
+    10.272,
+    "Hiranyaksh"
+   ],
+   [
+    10.795,
+    "dharti"
+   ],
+   [
+    11.122,
+    "ko"
+   ],
+   [
+    11.319,
+    "samudra"
+   ],
+   [
+    11.711,
+    "ki"
+   ],
+   [
+    11.908,
+    "gehraai"
+   ],
+   [
+    12.3,
+    "mein"
+   ],
+   [
+    12.497,
+    "le"
+   ],
+   [
+    12.693,
+    "gaya"
+   ],
+   [
+    12.955,
+    "tha."
+   ]
+  ],
+  "rom": "Bahut pehle, asur Hiranyaksh dharti ko samudra ki gehraai mein le gaya tha."
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "varaha_lift",
+  "start": 13.618,
+  "end": 18.854,
+  "words": [
+   [
+    13.618,
+    "Tab"
+   ],
+   [
+    13.894,
+    "Vishnu"
+   ],
+   [
+    14.238,
+    "ji"
+   ],
+   [
+    14.445,
+    "ne"
+   ],
+   [
+    14.652,
+    "Varaha"
+   ],
+   [
+    14.996,
+    "roop"
+   ],
+   [
+    15.272,
+    "liya..."
+   ],
+   [
+    15.892,
+    "aur"
+   ],
+   [
+    16.167,
+    "apne"
+   ],
+   [
+    16.512,
+    "daanton"
+   ],
+   [
+    16.787,
+    "par"
+   ],
+   [
+    17.063,
+    "dharti"
+   ],
+   [
+    17.407,
+    "ko"
+   ],
+   [
+    17.614,
+    "upar"
+   ],
+   [
+    17.958,
+    "utha"
+   ],
+   [
+    18.234,
+    "laaye."
+   ]
+  ],
+  "rom": "Tab Vishnu ji ne Varaha roop liya... aur apne daanton par dharti ko upar utha laaye."
+ },
+ {
+  "id": "05",
+  "spk": "N",
+  "shot": "seven_hills",
+  "start": 18.994,
+  "end": 24.228,
+  "words": [
+   [
+    18.994,
+    "Uske"
+   ],
+   [
+    19.368,
+    "baad"
+   ],
+   [
+    19.667,
+    "Varaha"
+   ],
+   [
+    20.041,
+    "Bhagwan,"
+   ],
+   [
+    20.863,
+    "saat"
+   ],
+   [
+    21.162,
+    "pahaadiyon"
+   ],
+   [
+    21.611,
+    "waali"
+   ],
+   [
+    21.91,
+    "is"
+   ],
+   [
+    22.209,
+    "dharti"
+   ],
+   [
+    22.583,
+    "par"
+   ],
+   [
+    22.882,
+    "aakar"
+   ],
+   [
+    23.256,
+    "bas"
+   ],
+   [
+    23.555,
+    "gaye."
+   ]
+  ],
+  "rom": "Uske baad Varaha Bhagwan, saat pahaadiyon waali is dharti par aakar bas gaye."
+ },
+ {
+  "id": "06",
+  "spk": "N",
+  "shot": "srinivasa_arrive",
+  "start": 24.368,
+  "end": 29.652,
+  "words": [
+   [
+    24.368,
+    "Yugon"
+   ],
+   [
+    24.67,
+    "baad,"
+   ],
+   [
+    25.349,
+    "Kaliyug"
+   ],
+   [
+    25.802,
+    "ki"
+   ],
+   [
+    26.029,
+    "shuruaat"
+   ],
+   [
+    26.482,
+    "mein,"
+   ],
+   [
+    27.085,
+    "Vishnu"
+   ],
+   [
+    27.463,
+    "ji"
+   ],
+   [
+    27.689,
+    "Srinivas"
+   ],
+   [
+    28.218,
+    "bankar"
+   ],
+   [
+    28.671,
+    "yahan"
+   ],
+   [
+    28.973,
+    "aaye."
+   ]
+  ],
+  "rom": "Yugon baad, Kaliyug ki shuruaat mein, Vishnu ji Srinivas bankar yahan aaye."
+ },
+ {
+  "id": "07",
+  "spk": "N",
+  "shot": "search",
+  "start": 29.792,
+  "end": 36.62,
+  "words": [
+   [
+    29.792,
+    "Katha"
+   ],
+   [
+    30.071,
+    "ke"
+   ],
+   [
+    30.28,
+    "anusaar,"
+   ],
+   [
+    31.046,
+    "woh"
+   ],
+   [
+    31.255,
+    "Lakshmi"
+   ],
+   [
+    31.673,
+    "ji"
+   ],
+   [
+    31.882,
+    "ko"
+   ],
+   [
+    32.091,
+    "dhoondhte"
+   ],
+   [
+    32.44,
+    "hue"
+   ],
+   [
+    32.719,
+    "Vaikunth"
+   ],
+   [
+    33.067,
+    "chhod"
+   ],
+   [
+    33.346,
+    "aaye"
+   ],
+   [
+    33.624,
+    "the..."
+   ],
+   [
+    34.182,
+    "aur"
+   ],
+   [
+    34.46,
+    "unhe"
+   ],
+   [
+    34.809,
+    "rehne"
+   ],
+   [
+    35.157,
+    "ko"
+   ],
+   [
+    35.366,
+    "jagah"
+   ],
+   [
+    35.715,
+    "chahiye"
+   ],
+   [
+    36.063,
+    "thi."
+   ]
+  ],
+  "rom": "Katha ke anusaar, woh Lakshmi ji ko dhoondhte hue Vaikunth chhod aaye the... aur unhe rehne ko jagah chahiye thi."
+ },
+ {
+  "id": "08",
+  "spk": "SRINI",
+  "shot": "ask_land",
+  "start": 36.76,
+  "end": 40.527,
+  "words": [
+   [
+    36.76,
+    "Aadi"
+   ],
+   [
+    37.007,
+    "Varaha"
+   ],
+   [
+    37.316,
+    "Swami,"
+   ],
+   [
+    37.934,
+    "is"
+   ],
+   [
+    38.181,
+    "pahaadi"
+   ],
+   [
+    38.489,
+    "par"
+   ],
+   [
+    38.736,
+    "mujhe"
+   ],
+   [
+    38.983,
+    "thodi"
+   ],
+   [
+    39.23,
+    "si"
+   ],
+   [
+    39.416,
+    "jagah"
+   ],
+   [
+    39.724,
+    "de"
+   ],
+   [
+    39.91,
+    "dijiye."
+   ]
+  ],
+  "rom": "Aadi Varaha Swami, is pahaadi par mujhe thodi si jagah de dijiye."
+ },
+ {
+  "id": "09",
+  "spk": "VARAHA",
+  "shot": "varaha_price",
+  "start": 40.702,
+  "end": 44.505,
+  "words": [
+   [
+    40.702,
+    "Jagah"
+   ],
+   [
+    41.061,
+    "to"
+   ],
+   [
+    41.276,
+    "de"
+   ],
+   [
+    41.492,
+    "doonga..."
+   ],
+   [
+    42.137,
+    "par"
+   ],
+   [
+    42.424,
+    "badle"
+   ],
+   [
+    42.783,
+    "mein"
+   ],
+   [
+    42.998,
+    "tum"
+   ],
+   [
+    43.286,
+    "mujhe"
+   ],
+   [
+    43.573,
+    "kya"
+   ],
+   [
+    43.86,
+    "doge?"
+   ]
+  ],
+  "rom": "Jagah to de doonga... par badle mein tum mujhe kya doge?"
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "no_money",
+  "start": 44.68,
+  "end": 48.711,
+  "words": [
+   [
+    44.68,
+    "Srinivas"
+   ],
+   [
+    45.121,
+    "ke"
+   ],
+   [
+    45.31,
+    "paas"
+   ],
+   [
+    45.562,
+    "dene"
+   ],
+   [
+    45.814,
+    "ko"
+   ],
+   [
+    46.003,
+    "kuch"
+   ],
+   [
+    46.255,
+    "nahi"
+   ],
+   [
+    46.507,
+    "tha..."
+   ],
+   [
+    47.011,
+    "to"
+   ],
+   [
+    47.2,
+    "unhone"
+   ],
+   [
+    47.578,
+    "ek"
+   ],
+   [
+    47.83,
+    "vachan"
+   ],
+   [
+    48.144,
+    "diya."
+   ]
+  ],
+  "rom": "Srinivas ke paas dene ko kuch nahi tha... to unhone ek vachan diya."
+ },
+ {
+  "id": "11",
+  "spk": "SRINI",
+  "shot": "vow",
+  "start": 48.851,
+  "end": 53.03,
+  "words": [
+   [
+    48.851,
+    "Mere"
+   ],
+   [
+    49.093,
+    "bhakt"
+   ],
+   [
+    49.396,
+    "pehle"
+   ],
+   [
+    49.699,
+    "aapke"
+   ],
+   [
+    50.002,
+    "darshan"
+   ],
+   [
+    50.365,
+    "karenge,"
+   ],
+   [
+    50.971,
+    "aur"
+   ],
+   [
+    51.213,
+    "pehla"
+   ],
+   [
+    51.516,
+    "bhog"
+   ],
+   [
+    51.758,
+    "bhi"
+   ],
+   [
+    51.94,
+    "aapko"
+   ],
+   [
+    52.243,
+    "hi"
+   ],
+   [
+    52.424,
+    "lagega."
+   ]
+  ],
+  "rom": "Mere bhakt pehle aapke darshan karenge, aur pehla bhog bhi aapko hi lagega."
+ },
+ {
+  "id": "12",
+  "spk": "N",
+  "shot": "grant",
+  "start": 53.205,
+  "end": 57.333,
+  "words": [
+   [
+    53.205,
+    "Varaha"
+   ],
+   [
+    53.538,
+    "Bhagwan"
+   ],
+   [
+    53.937,
+    "muskuraaye..."
+   ],
+   [
+    54.736,
+    "aur"
+   ],
+   [
+    55.003,
+    "Srinivas"
+   ],
+   [
+    55.469,
+    "ko"
+   ],
+   [
+    55.669,
+    "pahaadi"
+   ],
+   [
+    56.002,
+    "par"
+   ],
+   [
+    56.268,
+    "jagah"
+   ],
+   [
+    56.601,
+    "de"
+   ],
+   [
+    56.801,
+    "di."
+   ]
+  ],
+  "rom": "Varaha Bhagwan muskuraaye... aur Srinivas ko pahaadi par jagah de di."
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "temple_now",
+  "start": 57.473,
+  "end": 62.85,
+  "words": [
+   [
+    57.473,
+    "Isiliye"
+   ],
+   [
+    57.928,
+    "aaj"
+   ],
+   [
+    58.231,
+    "bhi"
+   ],
+   [
+    58.458,
+    "Swami"
+   ],
+   [
+    58.836,
+    "Pushkarini"
+   ],
+   [
+    59.367,
+    "ke"
+   ],
+   [
+    59.594,
+    "kinaare,"
+   ],
+   [
+    60.351,
+    "Shri"
+   ],
+   [
+    60.654,
+    "Bhu"
+   ],
+   [
+    60.881,
+    "Varaha"
+   ],
+   [
+    61.26,
+    "Swami"
+   ],
+   [
+    61.638,
+    "ka"
+   ],
+   [
+    61.866,
+    "mandir"
+   ],
+   [
+    62.244,
+    "hai."
+   ]
+  ],
+  "rom": "Isiliye aaj bhi Swami Pushkarini ke kinaare, Shri Bhu Varaha Swami ka mandir hai."
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "incomplete",
+  "start": 62.99,
+  "end": 67.849,
+  "words": [
+   [
+    62.99,
+    "Manyata"
+   ],
+   [
+    63.425,
+    "hai"
+   ],
+   [
+    63.643,
+    "ki"
+   ],
+   [
+    63.86,
+    "yahan"
+   ],
+   [
+    64.15,
+    "darshan"
+   ],
+   [
+    64.585,
+    "kiye"
+   ],
+   [
+    64.875,
+    "bina,"
+   ],
+   [
+    65.528,
+    "Tirumala"
+   ],
+   [
+    65.963,
+    "ki"
+   ],
+   [
+    66.181,
+    "yatra"
+   ],
+   [
+    66.543,
+    "adhoori"
+   ],
+   [
+    66.906,
+    "rehti"
+   ],
+   [
+    67.269,
+    "hai."
+   ]
+  ],
+  "rom": "Manyata hai ki yahan darshan kiye bina, Tirumala ki yatra adhoori rehti hai."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "naivedya",
+  "start": 67.989,
+  "end": 72.975,
+  "words": [
+   [
+    67.989,
+    "Aur"
+   ],
+   [
+    68.27,
+    "parampara"
+   ],
+   [
+    68.691,
+    "ke"
+   ],
+   [
+    68.902,
+    "anusaar,"
+   ],
+   [
+    69.674,
+    "pehla"
+   ],
+   [
+    70.025,
+    "naivedya"
+   ],
+   [
+    70.447,
+    "aaj"
+   ],
+   [
+    70.728,
+    "bhi"
+   ],
+   [
+    70.938,
+    "Varaha"
+   ],
+   [
+    71.29,
+    "Swami"
+   ],
+   [
+    71.641,
+    "ko"
+   ],
+   [
+    71.851,
+    "hi"
+   ],
+   [
+    72.062,
+    "chadhta"
+   ],
+   [
+    72.413,
+    "hai."
+   ]
+  ],
+  "rom": "Aur parampara ke anusaar, pehla naivedya aaj bhi Varaha Swami ko hi chadhta hai."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "cta",
+  "start": 73.15,
+  "end": 79.136,
+  "words": [
+   [
+    73.15,
+    "Ye"
+   ],
+   [
+    73.413,
+    "reel"
+   ],
+   [
+    73.676,
+    "us"
+   ],
+   [
+    73.939,
+    "dost"
+   ],
+   [
+    74.268,
+    "ko"
+   ],
+   [
+    74.466,
+    "bhejo..."
+   ],
+   [
+    75.058,
+    "jo"
+   ],
+   [
+    75.255,
+    "Tirupati"
+   ],
+   [
+    75.65,
+    "ja"
+   ],
+   [
+    75.847,
+    "raha"
+   ],
+   [
+    76.11,
+    "hai."
+   ],
+   [
+    76.636,
+    "Aur"
+   ],
+   [
+    76.899,
+    "follow"
+   ],
+   [
+    77.162,
+    "karo,"
+   ],
+   [
+    77.754,
+    "agli"
+   ],
+   [
+    78.083,
+    "katha"
+   ],
+   [
+    78.346,
+    "ke"
+   ],
+   [
+    78.544,
+    "liye."
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo... jo Tirupati ja raha hai. Aur follow karo, agli katha ke liye."
+ }
+]
