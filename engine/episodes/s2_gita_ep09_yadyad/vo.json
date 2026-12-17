@@ -1,0 +1,65 @@
+{
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Bachche aapki baat nahi sunte? Woh aapko dekhte hain.",
+   "start": 0.3,
+   "end": 4.187
+  },
+  {
+   "key": "fear",
+   "text": "Arjun soch raha tha, main yuddh chhod bhi doon, toh kisko fark padega?",
+   "start": 4.537,
+   "end": 9.282
+  },
+  {
+   "key": "krishna",
+   "text": "Tab Krishna bole,",
+   "start": 9.632,
+   "end": 11.139
+  },
+  {
+   "key": "sh1",
+   "text": "यद्यदाचरति श्रेष्ठस् / तत्तदेवेतरो जनः ।",
+   "start": 11.589,
+   "end": 16.609
+  },
+  {
+   "key": "sh2",
+   "text": "स यत्प्रमाणं कुरुते / लोकस्तदनुवर्तते ॥",
+   "start": 16.959,
+   "end": 21.646
+  },
+  {
+   "key": "mean1",
+   "text": "Yaani, bade log jo jo karte hain, baaki log bhi wahi karte hain.",
+   "start": 22.196,
+   "end": 26.6
+  },
+  {
+   "key": "mean2",
+   "text": "Woh jo misaal banaate hain, duniya usi par chalti hai.",
+   "start": 26.85,
+   "end": 30.545
+  },
+  {
+   "key": "today",
+   "text": "Papa khaane pe phone chalaayein, toh bachcha bhi. Boss late aaye, toh team bhi. Didi padhe, toh chhota bhi.",
+   "start": 30.945,
+   "end": 37.753
+  },
+  {
+   "key": "shoot",
+   "text": "Toh kisi ko sikhaana hai? Bolo kam, karke dikhao zyada.",
+   "start": 38.103,
+   "end": 42.345
+  },
+  {
+   "key": "cta",
+   "text": "Jisko sab follow karte hain, use ye bhejo. Kyunki,",
+   "start": 42.845,
+   "end": 46.476
+  }
+ ],
+ "total": 46.826
+}
