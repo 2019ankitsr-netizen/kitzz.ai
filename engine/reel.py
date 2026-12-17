@@ -64,7 +64,10 @@ class Reel:
                 sf.write(key, a, A.SR); open(key + ".json", "w").write(meta)
             ns = getattr(self, "nat_speed", 1.0)          # optional pace-up of natural (Parler) voices, applied after the cache
             if nat and abs(ns - 1.0) > .01:
-                import librosa; a = librosa.effects.time_stretch(a, rate=ns).astype(np.float32)
+                import librosa
+                for pad, rr_ in ((0, ns), (0, ns + .001), (512, ns), (1024, ns + .002)):   # phase-vocoder edge case on some lengths
+                    try: a = librosa.effects.time_stretch(np.pad(a, (0, pad)), rate=rr_).astype(np.float32); break
+                    except Exception: continue
             L.t0, L.t1 = t, t + len(a) / A.SR
             if L.sfx: self.events.append((max(0, t - 0.05), L.sfx))
             parts += [a, A.silence(L.gap)]; t = L.t1 + L.gap
