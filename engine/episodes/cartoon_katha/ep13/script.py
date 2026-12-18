@@ -1,0 +1,40 @@
+# (id, speaker, devanagari for TTS, roman caption, speed, pause_after_s, shot)
+LINES = [
+ ("01","N","पलनी में लाखों भक्त अपना सिर क्यों मुंडवाते हैं?",
+          "Palani mein laakhon bhakt apna sir kyun mundwaate hain?",1.0,0.15,"hook"),
+ ("02","N","क्योंकि कथा के अनुसार, यहाँ भगवान कार्तिकेय खुद... सब कुछ छोड़कर संन्यासी बन गए थे!",
+          "Kyunki katha ke anusaar, yahan Bhagwan Kartikeya khud... sab kuch chhodkar sanyasi ban gaye the!",1.0,0.2,"twist"),
+ ("03","N","याद है ज्ञान के फल की रेस? गणेश जी ने माता-पिता के चक्कर लगाए... और फल जीत लिया।",
+          "Yaad hai gyaan ke phal ki race? Ganesh ji ne Mata-Pita ke chakkar lagaaye... aur phal jeet liya.",1.0,0.2,"recap"),
+ ("04","N","पूरी दुनिया घूमकर लौटे कार्तिकेय को लगा... उनके साथ नाइंसाफ़ी हुई।",
+          "Poori duniya ghoomkar laute Kartikeya ko laga... unke saath naainsaafi hui.",1.0,0.2,"upset"),
+ ("05","KARTIK","अब मैं कैलाश पर नहीं रहूँगा, मैं जा रहा हूँ!",
+          "Ab main Kailash par nahi rahoonga, main ja raha hoon!",1.0,0.2,"kartik_angry"),
+ ("06","N","वो मोर पर बैठे, और उड़ते-उड़ते दक्षिण की एक शांत पहाड़ी पर उतरे।",
+          "Woh mor par baithe, aur udte-udte dakshin ki ek shaant pahaadi par utre.",1.0,0.2,"fly_south"),
+ ("07","N","वहाँ उन्होंने मुकुट उतारा, गहने उतारे, सिर मुंडवा लिया... बस एक लंगोटी और हाथ में एक डंडा।",
+          "Wahan unhone mukut utaara, gehne utaare, sir mundwa liya... bas ek langoti aur haath mein ek danda.",1.0,0.2,"renounce"),
+ ("08","N","इसीलिए यहाँ उनका नाम है... दंडायुधपाणि। यानी डंडा धारण करने वाले।",
+          "Isiliye yahan unka naam hai... Dandayudhapani. Yaani danda dhaaran karne waale.",1.0,0.2,"name"),
+ ("09","N","उधर कैलाश पर माँ पार्वती बेचैन थीं। शिव जी के साथ वो बेटे को मनाने निकल पड़ीं।",
+          "Udhar Kailash par Maa Parvati bechain thin. Shiv ji ke saath woh bete ko manaane nikal padin.",1.0,0.2,"parents_follow"),
+ ("10","PARVATI","बेटा, एक फल के लिए इतना गुस्सा? तुम तो खुद ज्ञान का फल हो!",
+          "Beta, ek phal ke liye itna gussa? Tum toh khud gyaan ka phal ho!",1.0,0.25,"parvati_talk"),
+ ("11","N","मान्यता है, यही पलम नी... आगे चलकर बन गया पलनी!",
+          "Manyata hai, yahi Pazham Nee... aage chalkar ban gaya Palani!",1.0,0.2,"palani_name"),
+ ("12","N","पर कार्तिकेय कैलाश नहीं लौटे। वो आज भी उसी पहाड़ी पर, संन्यासी रूप में खड़े हैं।",
+          "Par Kartikeya Kailash nahi laute. Woh aaj bhi usi pahaadi par, sanyasi roop mein khade hain.",1.0,0.2,"temple_now"),
+ ("13","N","और भक्त? उनके जैसा बनने के लिए... अपने बाल चढ़ा देते हैं।",
+          "Aur bhakt? Unke jaisa banne ke liye... apne baal chadha dete hain.",1.0,0.2,"tonsure"),
+ ("14","N","मान्यता है, यहाँ का पंचामृत प्रसाद... भाई गणेश ने उन्हें मनाने के लिए बनाया था।",
+          "Manyata hai, yahan ka panchamrit prasad... bhai Ganesh ne unhe manaane ke liye banaaya tha.",1.0,0.25,"panchamrit"),
+ ("15","N","ये रील अपने भाई-बहन को भेजो... जिससे बचपन में हर चीज़ बाँटनी पड़ी। और फ़ॉलो करो!",
+          "Ye reel apne bhai-behen ko bhejo... jisse bachpan mein har cheez baantni padi. Aur follow karo!",1.0,0.6,"cta"),
+]
+for _l in LINES: assert len(_l[2].split()) == len(_l[3].split()), _l[0]
+NARR = "Rohit speaks in a deep, expressive and dramatic storytelling voice at a moderately fast pace, with rich emotion and natural intonation"
+PVOICES = {
+ "N":       (NARR, 0, 2),
+ "KARTIK":  ("Aman speaks in an upset, hurt and firm young voice at a moderate pace with clear pronunciation", 0, 1),
+ "PARVATI": ("Divya speaks in a warm, gentle and loving motherly voice at a moderate pace", 0, 1),
+}

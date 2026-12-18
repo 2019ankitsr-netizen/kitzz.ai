@@ -1,0 +1,968 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 3.368,
+  "words": [
+   [
+    0.25,
+    "Palani"
+   ],
+   [
+    0.604,
+    "mein"
+   ],
+   [
+    0.817,
+    "laakhon"
+   ],
+   [
+    1.1,
+    "bhakt"
+   ],
+   [
+    1.455,
+    "apna"
+   ],
+   [
+    1.809,
+    "sir"
+   ],
+   [
+    2.092,
+    "kyun"
+   ],
+   [
+    2.376,
+    "mundwaate"
+   ],
+   [
+    2.801,
+    "hain?"
+   ]
+  ],
+  "rom": "Palani mein laakhon bhakt apna sir kyun mundwaate hain?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 3.473,
+  "end": 9.506,
+  "words": [
+   [
+    3.473,
+    "Kyunki"
+   ],
+   [
+    3.828,
+    "katha"
+   ],
+   [
+    4.112,
+    "ke"
+   ],
+   [
+    4.325,
+    "anusaar,"
+   ],
+   [
+    5.105,
+    "yahan"
+   ],
+   [
+    5.389,
+    "Bhagwan"
+   ],
+   [
+    5.815,
+    "Kartikeya"
+   ],
+   [
+    6.312,
+    "khud..."
+   ],
+   [
+    6.951,
+    "sab"
+   ],
+   [
+    7.234,
+    "kuch"
+   ],
+   [
+    7.518,
+    "chhodkar"
+   ],
+   [
+    7.944,
+    "sanyasi"
+   ],
+   [
+    8.37,
+    "ban"
+   ],
+   [
+    8.654,
+    "gaye"
+   ],
+   [
+    8.938,
+    "the!"
+   ]
+  ],
+  "rom": "Kyunki katha ke anusaar, yahan Bhagwan Kartikeya khud... sab kuch chhodkar sanyasi ban gaye the!"
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "recap",
+  "start": 9.646,
+  "end": 16.365,
+  "words": [
+   [
+    9.646,
+    "Yaad"
+   ],
+   [
+    9.951,
+    "hai"
+   ],
+   [
+    10.18,
+    "gyaan"
+   ],
+   [
+    10.562,
+    "ke"
+   ],
+   [
+    10.791,
+    "phal"
+   ],
+   [
+    11.096,
+    "ki"
+   ],
+   [
+    11.326,
+    "race?"
+   ],
+   [
+    12.013,
+    "Ganesh"
+   ],
+   [
+    12.395,
+    "ji"
+   ],
+   [
+    12.624,
+    "ne"
+   ],
+   [
+    12.853,
+    "Mata-Pita"
+   ],
+   [
+    13.311,
+    "ke"
+   ],
+   [
+    13.54,
+    "chakkar"
+   ],
+   [
+    13.998,
+    "lagaaye..."
+   ],
+   [
+    14.762,
+    "aur"
+   ],
+   [
+    15.067,
+    "phal"
+   ],
+   [
+    15.372,
+    "jeet"
+   ],
+   [
+    15.678,
+    "liya."
+   ]
+  ],
+  "rom": "Yaad hai gyaan ke phal ki race? Ganesh ji ne Mata-Pita ke chakkar lagaaye... aur phal jeet liya."
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "upset",
+  "start": 16.505,
+  "end": 21.091,
+  "words": [
+   [
+    16.505,
+    "Poori"
+   ],
+   [
+    16.801,
+    "duniya"
+   ],
+   [
+    17.171,
+    "ghoomkar"
+   ],
+   [
+    17.615,
+    "laute"
+   ],
+   [
+    17.911,
+    "Kartikeya"
+   ],
+   [
+    18.428,
+    "ko"
+   ],
+   [
+    18.65,
+    "laga..."
+   ],
+   [
+    19.316,
+    "unke"
+   ],
+   [
+    19.686,
+    "saath"
+   ],
+   [
+    19.982,
+    "naainsaafi"
+   ],
+   [
+    20.426,
+    "hui."
+   ]
+  ],
+  "rom": "Poori duniya ghoomkar laute Kartikeya ko laga... unke saath naainsaafi hui."
+ },
+ {
+  "id": "05",
+  "spk": "KARTIK",
+  "shot": "kartik_angry",
+  "start": 21.231,
+  "end": 24.058,
+  "words": [
+   [
+    21.231,
+    "Ab"
+   ],
+   [
+    21.467,
+    "main"
+   ],
+   [
+    21.644,
+    "Kailash"
+   ],
+   [
+    21.938,
+    "par"
+   ],
+   [
+    22.174,
+    "nahi"
+   ],
+   [
+    22.409,
+    "rahoonga,"
+   ],
+   [
+    22.998,
+    "main"
+   ],
+   [
+    23.175,
+    "ja"
+   ],
+   [
+    23.351,
+    "raha"
+   ],
+   [
+    23.587,
+    "hoon!"
+   ]
+  ],
+  "rom": "Ab main Kailash par nahi rahoonga, main ja raha hoon!"
+ },
+ {
+  "id": "06",
+  "spk": "N",
+  "shot": "fly_south",
+  "start": 24.198,
+  "end": 28.961,
+  "words": [
+   [
+    24.198,
+    "Woh"
+   ],
+   [
+    24.408,
+    "mor"
+   ],
+   [
+    24.688,
+    "par"
+   ],
+   [
+    24.968,
+    "baithe,"
+   ],
+   [
+    25.599,
+    "aur"
+   ],
+   [
+    25.879,
+    "udte-udte"
+   ],
+   [
+    26.439,
+    "dakshin"
+   ],
+   [
+    26.86,
+    "ki"
+   ],
+   [
+    27.07,
+    "ek"
+   ],
+   [
+    27.35,
+    "shaant"
+   ],
+   [
+    27.63,
+    "pahaadi"
+   ],
+   [
+    27.981,
+    "par"
+   ],
+   [
+    28.261,
+    "utre."
+   ]
+  ],
+  "rom": "Woh mor par baithe, aur udte-udte dakshin ki ek shaant pahaadi par utre."
+ },
+ {
+  "id": "07",
+  "spk": "N",
+  "shot": "renounce",
+  "start": 29.101,
+  "end": 36.052,
+  "words": [
+   [
+    29.101,
+    "Wahan"
+   ],
+   [
+    29.394,
+    "unhone"
+   ],
+   [
+    29.833,
+    "mukut"
+   ],
+   [
+    30.199,
+    "utaara,"
+   ],
+   [
+    30.931,
+    "gehne"
+   ],
+   [
+    31.296,
+    "utaare,"
+   ],
+   [
+    32.028,
+    "sir"
+   ],
+   [
+    32.321,
+    "mundwa"
+   ],
+   [
+    32.687,
+    "liya..."
+   ],
+   [
+    33.345,
+    "bas"
+   ],
+   [
+    33.638,
+    "ek"
+   ],
+   [
+    33.93,
+    "langoti"
+   ],
+   [
+    34.296,
+    "aur"
+   ],
+   [
+    34.589,
+    "haath"
+   ],
+   [
+    34.881,
+    "mein"
+   ],
+   [
+    35.101,
+    "ek"
+   ],
+   [
+    35.394,
+    "danda."
+   ]
+  ],
+  "rom": "Wahan unhone mukut utaara, gehne utaare, sir mundwa liya... bas ek langoti aur haath mein ek danda."
+ },
+ {
+  "id": "08",
+  "spk": "N",
+  "shot": "name",
+  "start": 36.192,
+  "end": 41.661,
+  "words": [
+   [
+    36.192,
+    "Isiliye"
+   ],
+   [
+    36.682,
+    "yahan"
+   ],
+   [
+    37.008,
+    "unka"
+   ],
+   [
+    37.416,
+    "naam"
+   ],
+   [
+    37.743,
+    "hai..."
+   ],
+   [
+    38.396,
+    "Dandayudhapani."
+   ],
+   [
+    39.457,
+    "Yaani"
+   ],
+   [
+    39.783,
+    "danda"
+   ],
+   [
+    40.11,
+    "dhaaran"
+   ],
+   [
+    40.518,
+    "karne"
+   ],
+   [
+    40.926,
+    "waale."
+   ]
+  ],
+  "rom": "Isiliye yahan unka naam hai... Dandayudhapani. Yaani danda dhaaran karne waale."
+ },
+ {
+  "id": "09",
+  "spk": "N",
+  "shot": "parents_follow",
+  "start": 41.801,
+  "end": 47.56,
+  "words": [
+   [
+    41.801,
+    "Udhar"
+   ],
+   [
+    42.165,
+    "Kailash"
+   ],
+   [
+    42.53,
+    "par"
+   ],
+   [
+    42.821,
+    "Maa"
+   ],
+   [
+    43.04,
+    "Parvati"
+   ],
+   [
+    43.477,
+    "bechain"
+   ],
+   [
+    43.842,
+    "thin."
+   ],
+   [
+    44.425,
+    "Shiv"
+   ],
+   [
+    44.717,
+    "ji"
+   ],
+   [
+    44.935,
+    "ke"
+   ],
+   [
+    45.154,
+    "saath"
+   ],
+   [
+    45.446,
+    "woh"
+   ],
+   [
+    45.664,
+    "bete"
+   ],
+   [
+    45.956,
+    "ko"
+   ],
+   [
+    46.175,
+    "manaane"
+   ],
+   [
+    46.539,
+    "nikal"
+   ],
+   [
+    46.904,
+    "padin."
+   ]
+  ],
+  "rom": "Udhar Kailash par Maa Parvati bechain thin. Shiv ji ke saath woh bete ko manaane nikal padin."
+ },
+ {
+  "id": "10",
+  "spk": "PARVATI",
+  "shot": "parvati_talk",
+  "start": 47.7,
+  "end": 51.773,
+  "words": [
+   [
+    47.7,
+    "Beta,"
+   ],
+   [
+    48.223,
+    "ek"
+   ],
+   [
+    48.456,
+    "phal"
+   ],
+   [
+    48.689,
+    "ke"
+   ],
+   [
+    48.863,
+    "liye"
+   ],
+   [
+    49.096,
+    "itna"
+   ],
+   [
+    49.387,
+    "gussa?"
+   ],
+   [
+    49.969,
+    "Tum"
+   ],
+   [
+    50.202,
+    "toh"
+   ],
+   [
+    50.376,
+    "khud"
+   ],
+   [
+    50.609,
+    "gyaan"
+   ],
+   [
+    50.9,
+    "ka"
+   ],
+   [
+    51.075,
+    "phal"
+   ],
+   [
+    51.307,
+    "ho!"
+   ]
+  ],
+  "rom": "Beta, ek phal ke liye itna gussa? Tum toh khud gyaan ka phal ho!"
+ },
+ {
+  "id": "11",
+  "spk": "N",
+  "shot": "palani_name",
+  "start": 51.948,
+  "end": 55.58,
+  "words": [
+   [
+    51.948,
+    "Manyata"
+   ],
+   [
+    52.317,
+    "hai,"
+   ],
+   [
+    52.81,
+    "yahi"
+   ],
+   [
+    53.056,
+    "Pazham"
+   ],
+   [
+    53.364,
+    "Nee..."
+   ],
+   [
+    53.856,
+    "aage"
+   ],
+   [
+    54.103,
+    "chalkar"
+   ],
+   [
+    54.472,
+    "ban"
+   ],
+   [
+    54.718,
+    "gaya"
+   ],
+   [
+    54.965,
+    "Palani!"
+   ]
+  ],
+  "rom": "Manyata hai, yahi Pazham Nee... aage chalkar ban gaya Palani!"
+ },
+ {
+  "id": "12",
+  "spk": "N",
+  "shot": "temple_now",
+  "start": 55.72,
+  "end": 61.548,
+  "words": [
+   [
+    55.72,
+    "Par"
+   ],
+   [
+    56.005,
+    "Kartikeya"
+   ],
+   [
+    56.502,
+    "Kailash"
+   ],
+   [
+    56.857,
+    "nahi"
+   ],
+   [
+    57.142,
+    "laute."
+   ],
+   [
+    57.781,
+    "Woh"
+   ],
+   [
+    57.995,
+    "aaj"
+   ],
+   [
+    58.279,
+    "bhi"
+   ],
+   [
+    58.492,
+    "usi"
+   ],
+   [
+    58.777,
+    "pahaadi"
+   ],
+   [
+    59.132,
+    "par,"
+   ],
+   [
+    59.772,
+    "sanyasi"
+   ],
+   [
+    60.198,
+    "roop"
+   ],
+   [
+    60.482,
+    "mein"
+   ],
+   [
+    60.696,
+    "khade"
+   ],
+   [
+    60.98,
+    "hain."
+   ]
+  ],
+  "rom": "Par Kartikeya Kailash nahi laute. Woh aaj bhi usi pahaadi par, sanyasi roop mein khade hain."
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "tonsure",
+  "start": 61.688,
+  "end": 65.893,
+  "words": [
+   [
+    61.688,
+    "Aur"
+   ],
+   [
+    61.947,
+    "bhakt?"
+   ],
+   [
+    62.594,
+    "Unke"
+   ],
+   [
+    62.917,
+    "jaisa"
+   ],
+   [
+    63.176,
+    "banne"
+   ],
+   [
+    63.5,
+    "ke"
+   ],
+   [
+    63.694,
+    "liye..."
+   ],
+   [
+    64.276,
+    "apne"
+   ],
+   [
+    64.599,
+    "baal"
+   ],
+   [
+    64.858,
+    "chadha"
+   ],
+   [
+    65.117,
+    "dete"
+   ],
+   [
+    65.375,
+    "hain."
+   ]
+  ],
+  "rom": "Aur bhakt? Unke jaisa banne ke liye... apne baal chadha dete hain."
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "panchamrit",
+  "start": 66.033,
+  "end": 72.353,
+  "words": [
+   [
+    66.033,
+    "Manyata"
+   ],
+   [
+    66.507,
+    "hai,"
+   ],
+   [
+    67.139,
+    "yahan"
+   ],
+   [
+    67.455,
+    "ka"
+   ],
+   [
+    67.692,
+    "panchamrit"
+   ],
+   [
+    68.166,
+    "prasad..."
+   ],
+   [
+    69.035,
+    "bhai"
+   ],
+   [
+    69.351,
+    "Ganesh"
+   ],
+   [
+    69.746,
+    "ne"
+   ],
+   [
+    69.983,
+    "unhe"
+   ],
+   [
+    70.378,
+    "manaane"
+   ],
+   [
+    70.773,
+    "ke"
+   ],
+   [
+    71.01,
+    "liye"
+   ],
+   [
+    71.326,
+    "banaaya"
+   ],
+   [
+    71.721,
+    "tha."
+   ]
+  ],
+  "rom": "Manyata hai, yahan ka panchamrit prasad... bhai Ganesh ne unhe manaane ke liye banaaya tha."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "cta",
+  "start": 72.528,
+  "end": 78.597,
+  "words": [
+   [
+    72.528,
+    "Ye"
+   ],
+   [
+    72.745,
+    "reel"
+   ],
+   [
+    73.034,
+    "apne"
+   ],
+   [
+    73.395,
+    "bhai-behen"
+   ],
+   [
+    73.901,
+    "ko"
+   ],
+   [
+    74.118,
+    "bhejo..."
+   ],
+   [
+    74.768,
+    "jisse"
+   ],
+   [
+    75.129,
+    "bachpan"
+   ],
+   [
+    75.562,
+    "mein"
+   ],
+   [
+    75.779,
+    "har"
+   ],
+   [
+    76.068,
+    "cheez"
+   ],
+   [
+    76.357,
+    "baantni"
+   ],
+   [
+    76.718,
+    "padi."
+   ],
+   [
+    77.368,
+    "Aur"
+   ],
+   [
+    77.657,
+    "follow"
+   ],
+   [
+    77.946,
+    "karo!"
+   ]
+  ],
+  "rom": "Ye reel apne bhai-behen ko bhejo... jisse bachpan mein har cheez baantni padi. Aur follow karo!"
+ }
+]
