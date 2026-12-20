@@ -1,0 +1,65 @@
+{
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Jo badal nahi sakta, uske liye kitna rooge?",
+   "start": 0.3,
+   "end": 3.593
+  },
+  {
+   "key": "fear",
+   "text": "Arjun ro raha tha, apno ko khone ke darr se. Haath se dhanush chhoot gaya.",
+   "start": 3.943,
+   "end": 9.045
+  },
+  {
+   "key": "krishna",
+   "text": "Tab Krishna bole,",
+   "start": 9.395,
+   "end": 10.902
+  },
+  {
+   "key": "sh1",
+   "text": "जातस्य हि ध्रुवो मृत्यु- / र्ध्रुवं जन्म मृतस्य च ।",
+   "start": 11.352,
+   "end": 16.315
+  },
+  {
+   "key": "sh2",
+   "text": "तस्मादपरिहार्येऽर्थे / न त्वं शोचितुमर्हसि ॥",
+   "start": 16.665,
+   "end": 21.706
+  },
+  {
+   "key": "mean1",
+   "text": "Yaani, jo janma hai, uska jaana tay hai. Aur jo gaya, uska phir aana tay hai.",
+   "start": 22.256,
+   "end": 28.059
+  },
+  {
+   "key": "mean2",
+   "text": "Toh jo tal hi nahi sakta, us par shok mat karo.",
+   "start": 28.309,
+   "end": 31.842
+  },
+  {
+   "key": "today",
+   "text": "Dosti tooti? Nayi banegi. Naukri gayi? Nayi milegi. Koi apna gaya? Uski seekh aapke saath hai.",
+   "start": 32.242,
+   "end": 39.321
+  },
+  {
+   "key": "shoot",
+   "text": "Toh jo beet gaya, use vida karo. Aur jo aane wala hai, uske liye khade ho jao.",
+   "start": 39.671,
+   "end": 45.428
+  },
+  {
+   "key": "cta",
+   "text": "Jo kisi purani baat pe atka hai, use ye bhejo. Kyunki,",
+   "start": 45.928,
+   "end": 50.128
+  }
+ ],
+ "total": 50.478
+}
