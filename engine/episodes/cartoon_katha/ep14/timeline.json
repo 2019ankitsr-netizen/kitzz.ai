@@ -1,0 +1,916 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 3.932,
+  "words": [
+   [
+    0.25,
+    "Ganesh"
+   ],
+   [
+    0.573,
+    "ji"
+   ],
+   [
+    0.767,
+    "ki"
+   ],
+   [
+    0.961,
+    "pooja"
+   ],
+   [
+    1.219,
+    "mein"
+   ],
+   [
+    1.413,
+    "Tulsi"
+   ],
+   [
+    1.736,
+    "kabhi"
+   ],
+   [
+    1.994,
+    "nahi"
+   ],
+   [
+    2.252,
+    "chadhaate..."
+   ],
+   [
+    2.898,
+    "pata"
+   ],
+   [
+    3.157,
+    "hai"
+   ],
+   [
+    3.351,
+    "kyun?"
+   ]
+  ],
+  "rom": "Ganesh ji ki pooja mein Tulsi kabhi nahi chadhaate... pata hai kyun?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 4.037,
+  "end": 9.306,
+  "words": [
+   [
+    4.037,
+    "Kyunki"
+   ],
+   [
+    4.362,
+    "katha"
+   ],
+   [
+    4.622,
+    "ke"
+   ],
+   [
+    4.817,
+    "anusaar..."
+   ],
+   [
+    5.533,
+    "ek"
+   ],
+   [
+    5.793,
+    "shraap"
+   ],
+   [
+    6.118,
+    "ki"
+   ],
+   [
+    6.314,
+    "wajah"
+   ],
+   [
+    6.639,
+    "se!"
+   ],
+   [
+    7.159,
+    "Aur"
+   ],
+   [
+    7.419,
+    "shraap"
+   ],
+   [
+    7.745,
+    "diya"
+   ],
+   [
+    8.005,
+    "tha"
+   ],
+   [
+    8.2,
+    "khud"
+   ],
+   [
+    8.46,
+    "Tulsi"
+   ],
+   [
+    8.786,
+    "ne."
+   ]
+  ],
+  "rom": "Kyunki katha ke anusaar... ek shraap ki wajah se! Aur shraap diya tha khud Tulsi ne."
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "meditate",
+  "start": 9.446,
+  "end": 14.257,
+  "words": [
+   [
+    9.446,
+    "Bahut"
+   ],
+   [
+    9.81,
+    "pehle,"
+   ],
+   [
+    10.539,
+    "Ganga"
+   ],
+   [
+    10.831,
+    "kinaare,"
+   ],
+   [
+    11.56,
+    "yuva"
+   ],
+   [
+    11.852,
+    "Ganesh"
+   ],
+   [
+    12.216,
+    "ji"
+   ],
+   [
+    12.435,
+    "gehre"
+   ],
+   [
+    12.799,
+    "dhyaan"
+   ],
+   [
+    13.164,
+    "mein"
+   ],
+   [
+    13.382,
+    "baithe"
+   ],
+   [
+    13.674,
+    "the."
+   ]
+  ],
+  "rom": "Bahut pehle, Ganga kinaare, yuva Ganesh ji gehre dhyaan mein baithe the."
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "tulsi_sees",
+  "start": 14.397,
+  "end": 18.893,
+  "words": [
+   [
+    14.397,
+    "Tabhi"
+   ],
+   [
+    14.631,
+    "wahan"
+   ],
+   [
+    14.864,
+    "se"
+   ],
+   [
+    15.039,
+    "Tulsi"
+   ],
+   [
+    15.331,
+    "naam"
+   ],
+   [
+    15.565,
+    "ki"
+   ],
+   [
+    15.74,
+    "ek"
+   ],
+   [
+    15.974,
+    "sundar"
+   ],
+   [
+    16.266,
+    "kanya"
+   ],
+   [
+    16.558,
+    "guzri..."
+   ],
+   [
+    17.142,
+    "aur"
+   ],
+   [
+    17.375,
+    "unhe"
+   ],
+   [
+    17.667,
+    "dekhti"
+   ],
+   [
+    17.959,
+    "hi"
+   ],
+   [
+    18.134,
+    "reh"
+   ],
+   [
+    18.368,
+    "gayi."
+   ]
+  ],
+  "rom": "Tabhi wahan se Tulsi naam ki ek sundar kanya guzri... aur unhe dekhti hi reh gayi."
+ },
+ {
+  "id": "05",
+  "spk": "TULSI",
+  "shot": "proposal",
+  "start": 19.033,
+  "end": 21.442,
+  "words": [
+   [
+    19.033,
+    "Ganesh"
+   ],
+   [
+    19.327,
+    "ji,"
+   ],
+   [
+    19.797,
+    "kya"
+   ],
+   [
+    20.032,
+    "aap"
+   ],
+   [
+    20.267,
+    "mujhse"
+   ],
+   [
+    20.561,
+    "vivaah"
+   ],
+   [
+    20.855,
+    "karenge?"
+   ]
+  ],
+  "rom": "Ganesh ji, kya aap mujhse vivaah karenge?"
+ },
+ {
+  "id": "06",
+  "spk": "GANESH",
+  "shot": "decline",
+  "start": 21.582,
+  "end": 25.432,
+  "words": [
+   [
+    21.582,
+    "Kshama"
+   ],
+   [
+    21.903,
+    "karo"
+   ],
+   [
+    22.16,
+    "Devi,"
+   ],
+   [
+    22.737,
+    "main"
+   ],
+   [
+    22.93,
+    "brahmachari"
+   ],
+   [
+    23.443,
+    "hoon."
+   ],
+   [
+    23.956,
+    "Mujhe"
+   ],
+   [
+    24.213,
+    "vivaah"
+   ],
+   [
+    24.534,
+    "nahi"
+   ],
+   [
+    24.79,
+    "karna."
+   ]
+  ],
+  "rom": "Kshama karo Devi, main brahmachari hoon. Mujhe vivaah nahi karna."
+ },
+ {
+  "id": "07",
+  "spk": "N",
+  "shot": "angry",
+  "start": 25.572,
+  "end": 29.366,
+  "words": [
+   [
+    25.572,
+    "Na"
+   ],
+   [
+    25.753,
+    "sunkar"
+   ],
+   [
+    26.114,
+    "Tulsi"
+   ],
+   [
+    26.415,
+    "ko"
+   ],
+   [
+    26.596,
+    "bahut"
+   ],
+   [
+    26.897,
+    "gussa"
+   ],
+   [
+    27.198,
+    "aaya,"
+   ],
+   [
+    27.74,
+    "aur"
+   ],
+   [
+    27.981,
+    "unhone"
+   ],
+   [
+    28.342,
+    "shraap"
+   ],
+   [
+    28.644,
+    "de"
+   ],
+   [
+    28.824,
+    "diya."
+   ]
+  ],
+  "rom": "Na sunkar Tulsi ko bahut gussa aaya, aur unhone shraap de diya."
+ },
+ {
+  "id": "08",
+  "spk": "TULSI",
+  "shot": "curse",
+  "start": 29.471,
+  "end": 32.436,
+  "words": [
+   [
+    29.471,
+    "Jao!"
+   ],
+   [
+    30.051,
+    "Tumhare"
+   ],
+   [
+    30.438,
+    "ek"
+   ],
+   [
+    30.696,
+    "nahi,"
+   ],
+   [
+    31.276,
+    "do-do"
+   ],
+   [
+    31.534,
+    "vivaah"
+   ],
+   [
+    31.856,
+    "honge!"
+   ]
+  ],
+  "rom": "Jao! Tumhare ek nahi, do-do vivaah honge!"
+ },
+ {
+  "id": "09",
+  "spk": "N",
+  "shot": "riddhi_siddhi",
+  "start": 32.576,
+  "end": 38.17,
+  "words": [
+   [
+    32.576,
+    "Manyata"
+   ],
+   [
+    33.007,
+    "hai,"
+   ],
+   [
+    33.58,
+    "isiliye"
+   ],
+   [
+    34.011,
+    "aage"
+   ],
+   [
+    34.297,
+    "chalkar"
+   ],
+   [
+    34.728,
+    "Ganesh"
+   ],
+   [
+    35.086,
+    "ji"
+   ],
+   [
+    35.301,
+    "ki"
+   ],
+   [
+    35.516,
+    "do"
+   ],
+   [
+    35.732,
+    "patniyaan"
+   ],
+   [
+    36.162,
+    "huin..."
+   ],
+   [
+    36.807,
+    "Riddhi"
+   ],
+   [
+    37.166,
+    "aur"
+   ],
+   [
+    37.453,
+    "Siddhi."
+   ]
+  ],
+  "rom": "Manyata hai, isiliye aage chalkar Ganesh ji ki do patniyaan huin... Riddhi aur Siddhi."
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "counter",
+  "start": 38.31,
+  "end": 41.444,
+  "words": [
+   [
+    38.31,
+    "Par"
+   ],
+   [
+    38.538,
+    "Ganesh"
+   ],
+   [
+    38.822,
+    "ji"
+   ],
+   [
+    38.993,
+    "bhi"
+   ],
+   [
+    39.164,
+    "chup"
+   ],
+   [
+    39.392,
+    "nahi"
+   ],
+   [
+    39.62,
+    "rahe."
+   ],
+   [
+    40.133,
+    "Unhone"
+   ],
+   [
+    40.475,
+    "bhi"
+   ],
+   [
+    40.646,
+    "shraap"
+   ],
+   [
+    40.931,
+    "diya..."
+   ]
+  ],
+  "rom": "Par Ganesh ji bhi chup nahi rahe. Unhone bhi shraap diya..."
+ },
+ {
+  "id": "11",
+  "spk": "GANESH",
+  "shot": "plant_curse",
+  "start": 41.549,
+  "end": 45.677,
+  "words": [
+   [
+    41.549,
+    "Tumhara"
+   ],
+   [
+    41.924,
+    "vivaah"
+   ],
+   [
+    42.237,
+    "ek"
+   ],
+   [
+    42.487,
+    "asur"
+   ],
+   [
+    42.8,
+    "se"
+   ],
+   [
+    42.987,
+    "hoga,"
+   ],
+   [
+    43.55,
+    "aur"
+   ],
+   [
+    43.8,
+    "phir"
+   ],
+   [
+    44.051,
+    "tum"
+   ],
+   [
+    44.301,
+    "ek"
+   ],
+   [
+    44.551,
+    "paudha"
+   ],
+   [
+    44.801,
+    "ban"
+   ],
+   [
+    45.051,
+    "jaogi!"
+   ]
+  ],
+  "rom": "Tumhara vivaah ek asur se hoga, aur phir tum ek paudha ban jaogi!"
+ },
+ {
+  "id": "12",
+  "spk": "N",
+  "shot": "sorry",
+  "start": 45.817,
+  "end": 49.832,
+  "words": [
+   [
+    45.817,
+    "Tulsi"
+   ],
+   [
+    46.163,
+    "ro"
+   ],
+   [
+    46.371,
+    "padin"
+   ],
+   [
+    46.648,
+    "aur"
+   ],
+   [
+    46.925,
+    "maafi"
+   ],
+   [
+    47.202,
+    "maangi."
+   ],
+   [
+    47.825,
+    "Ganesh"
+   ],
+   [
+    48.171,
+    "ji"
+   ],
+   [
+    48.379,
+    "ka"
+   ],
+   [
+    48.586,
+    "dil"
+   ],
+   [
+    48.863,
+    "pighal"
+   ],
+   [
+    49.209,
+    "gaya."
+   ]
+  ],
+  "rom": "Tulsi ro padin aur maafi maangi. Ganesh ji ka dil pighal gaya."
+ },
+ {
+  "id": "13",
+  "spk": "GANESH",
+  "shot": "boon",
+  "start": 49.972,
+  "end": 54.554,
+  "words": [
+   [
+    49.972,
+    "Tum"
+   ],
+   [
+    50.22,
+    "Vishnu"
+   ],
+   [
+    50.53,
+    "ji"
+   ],
+   [
+    50.715,
+    "ko"
+   ],
+   [
+    50.901,
+    "sabse"
+   ],
+   [
+    51.211,
+    "priya"
+   ],
+   [
+    51.52,
+    "rahogi..."
+   ],
+   [
+    52.139,
+    "par"
+   ],
+   [
+    52.387,
+    "meri"
+   ],
+   [
+    52.635,
+    "pooja"
+   ],
+   [
+    52.882,
+    "mein"
+   ],
+   [
+    53.068,
+    "tumhe"
+   ],
+   [
+    53.378,
+    "nahi"
+   ],
+   [
+    53.625,
+    "chadhaaya"
+   ],
+   [
+    53.935,
+    "jaayega."
+   ]
+  ],
+  "rom": "Tum Vishnu ji ko sabse priya rahogi... par meri pooja mein tumhe nahi chadhaaya jaayega."
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "today",
+  "start": 54.729,
+  "end": 60.845,
+  "words": [
+   [
+    54.729,
+    "Aur"
+   ],
+   [
+    54.981,
+    "tab"
+   ],
+   [
+    55.233,
+    "se,"
+   ],
+   [
+    55.738,
+    "har"
+   ],
+   [
+    55.99,
+    "aangan"
+   ],
+   [
+    56.305,
+    "mein"
+   ],
+   [
+    56.494,
+    "Tulsi"
+   ],
+   [
+    56.81,
+    "ki"
+   ],
+   [
+    56.999,
+    "pooja"
+   ],
+   [
+    57.251,
+    "hoti"
+   ],
+   [
+    57.503,
+    "hai..."
+   ],
+   [
+    58.008,
+    "par"
+   ],
+   [
+    58.26,
+    "Ganpati"
+   ],
+   [
+    58.638,
+    "ko"
+   ],
+   [
+    58.827,
+    "doorva"
+   ],
+   [
+    59.142,
+    "chadhti"
+   ],
+   [
+    59.458,
+    "hai,"
+   ],
+   [
+    59.962,
+    "Tulsi"
+   ],
+   [
+    60.277,
+    "nahi."
+   ]
+  ],
+  "rom": "Aur tab se, har aangan mein Tulsi ki pooja hoti hai... par Ganpati ko doorva chadhti hai, Tulsi nahi."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "cta",
+  "start": 61.02,
+  "end": 65.607,
+  "words": [
+   [
+    61.02,
+    "Ye"
+   ],
+   [
+    61.219,
+    "reel"
+   ],
+   [
+    61.485,
+    "us"
+   ],
+   [
+    61.751,
+    "dost"
+   ],
+   [
+    62.084,
+    "ko"
+   ],
+   [
+    62.283,
+    "bhejo"
+   ],
+   [
+    62.549,
+    "jo"
+   ],
+   [
+    62.748,
+    "har"
+   ],
+   [
+    63.014,
+    "saal"
+   ],
+   [
+    63.28,
+    "Ganpati"
+   ],
+   [
+    63.679,
+    "laata"
+   ],
+   [
+    63.945,
+    "hai..."
+   ],
+   [
+    64.477,
+    "aur"
+   ],
+   [
+    64.743,
+    "follow"
+   ],
+   [
+    65.009,
+    "karo!"
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo jo har saal Ganpati laata hai... aur follow karo!"
+ }
+]

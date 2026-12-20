@@ -1,0 +1,40 @@
+# (id, speaker, devanagari for TTS, roman caption, speed, pause_after_s, shot)
+LINES = [
+ ("01","N","गणेश जी की पूजा में तुलसी कभी नहीं चढ़ाते... पता है क्यों?",
+          "Ganesh ji ki pooja mein Tulsi kabhi nahi chadhaate... pata hai kyun?",1.0,0.15,"hook"),
+ ("02","N","क्योंकि कथा के अनुसार... एक श्राप की वजह से! और श्राप दिया था खुद तुलसी ने।",
+          "Kyunki katha ke anusaar... ek shraap ki wajah se! Aur shraap diya tha khud Tulsi ne.",1.0,0.2,"twist"),
+ ("03","N","बहुत पहले, गंगा किनारे, युवा गणेश जी गहरे ध्यान में बैठे थे।",
+          "Bahut pehle, Ganga kinaare, yuva Ganesh ji gehre dhyaan mein baithe the.",1.0,0.2,"meditate"),
+ ("04","N","तभी वहाँ से तुलसी नाम की एक सुंदर कन्या गुज़री... और उन्हें देखती ही रह गई।",
+          "Tabhi wahan se Tulsi naam ki ek sundar kanya guzri... aur unhe dekhti hi reh gayi.",1.0,0.2,"tulsi_sees"),
+ ("05","TULSI","गणेश जी, क्या आप मुझसे विवाह करेंगे?",
+          "Ganesh ji, kya aap mujhse vivaah karenge?",1.0,0.2,"proposal"),
+ ("06","GANESH","क्षमा करो देवी, मैं ब्रह्मचारी हूँ। मुझे विवाह नहीं करना।",
+          "Kshama karo Devi, main brahmachari hoon. Mujhe vivaah nahi karna.",1.0,0.2,"decline"),
+ ("07","N","ना सुनकर तुलसी को बहुत गुस्सा आया, और उन्होंने श्राप दे दिया।",
+          "Na sunkar Tulsi ko bahut gussa aaya, aur unhone shraap de diya.",1.0,0.15,"angry"),
+ ("08","TULSI","जाओ! तुम्हारे एक नहीं, दो-दो विवाह होंगे!",
+          "Jao! Tumhare ek nahi, do-do vivaah honge!",1.0,0.2,"curse"),
+ ("09","N","मान्यता है, इसीलिए आगे चलकर गणेश जी की दो पत्नियाँ हुईं... रिद्धि और सिद्धि।",
+          "Manyata hai, isiliye aage chalkar Ganesh ji ki do patniyaan huin... Riddhi aur Siddhi.",1.0,0.2,"riddhi_siddhi"),
+ ("10","N","पर गणेश जी भी चुप नहीं रहे। उन्होंने भी श्राप दिया...",
+          "Par Ganesh ji bhi chup nahi rahe. Unhone bhi shraap diya...",1.0,0.15,"counter"),
+ ("11","GANESH","तुम्हारा विवाह एक असुर से होगा, और फिर तुम एक पौधा बन जाओगी!",
+          "Tumhara vivaah ek asur se hoga, aur phir tum ek paudha ban jaogi!",1.0,0.2,"plant_curse"),
+ ("12","N","तुलसी रो पड़ीं और माफ़ी माँगी। गणेश जी का दिल पिघल गया।",
+          "Tulsi ro padin aur maafi maangi. Ganesh ji ka dil pighal gaya.",1.0,0.2,"sorry"),
+ ("13","GANESH","तुम विष्णु जी को सबसे प्रिय रहोगी... पर मेरी पूजा में तुम्हें नहीं चढ़ाया जाएगा।",
+          "Tum Vishnu ji ko sabse priya rahogi... par meri pooja mein tumhe nahi chadhaaya jaayega.",1.0,0.25,"boon"),
+ ("14","N","और तब से, हर आँगन में तुलसी की पूजा होती है... पर गणपति को दूर्वा चढ़ती है, तुलसी नहीं।",
+          "Aur tab se, har aangan mein Tulsi ki pooja hoti hai... par Ganpati ko doorva chadhti hai, Tulsi nahi.",1.0,0.25,"today"),
+ ("15","N","ये रील उस दोस्त को भेजो जो हर साल गणपति लाता है... और फ़ॉलो करो!",
+          "Ye reel us dost ko bhejo jo har saal Ganpati laata hai... aur follow karo!",1.0,0.6,"cta"),
+]
+for _l in LINES: assert len(_l[2].split()) == len(_l[3].split()), _l[0]
+NARR = "Rohit speaks in a deep, expressive and dramatic storytelling voice at a moderately fast pace, with rich emotion and natural intonation"
+PVOICES = {
+ "N":      (NARR, 0, 2),
+ "GANESH": ("Aman speaks in a calm, kind and firm young voice at a moderate pace with clear pronunciation", 0, 1),
+ "TULSI":  ("Divya speaks in an expressive, confident young voice at a moderate pace with clear pronunciation", 0, 1),
+}
