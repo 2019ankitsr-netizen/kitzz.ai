@@ -1,0 +1,1130 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 3.768,
+  "words": [
+   [
+    0.25,
+    "Shivling"
+   ],
+   [
+    0.627,
+    "par"
+   ],
+   [
+    0.878,
+    "kevde"
+   ],
+   [
+    1.192,
+    "ka"
+   ],
+   [
+    1.381,
+    "phool"
+   ],
+   [
+    1.632,
+    "kabhi"
+   ],
+   [
+    1.883,
+    "nahi"
+   ],
+   [
+    2.134,
+    "chadhaate..."
+   ],
+   [
+    2.763,
+    "pata"
+   ],
+   [
+    3.014,
+    "hai"
+   ],
+   [
+    3.202,
+    "kyun?"
+   ]
+  ],
+  "rom": "Shivling par kevde ka phool kabhi nahi chadhaate... pata hai kyun?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 3.873,
+  "end": 8.131,
+  "words": [
+   [
+    3.873,
+    "Kyunki"
+   ],
+   [
+    4.246,
+    "is"
+   ],
+   [
+    4.545,
+    "phool"
+   ],
+   [
+    4.844,
+    "ne..."
+   ],
+   [
+    5.442,
+    "Brahma"
+   ],
+   [
+    5.89,
+    "ji"
+   ],
+   [
+    6.114,
+    "ke"
+   ],
+   [
+    6.338,
+    "liye"
+   ],
+   [
+    6.637,
+    "jhoothi"
+   ],
+   [
+    6.936,
+    "gavaahi"
+   ],
+   [
+    7.309,
+    "di"
+   ],
+   [
+    7.533,
+    "thi!"
+   ]
+  ],
+  "rom": "Kyunki is phool ne... Brahma ji ke liye jhoothi gavaahi di thi!"
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "debate",
+  "start": 8.271,
+  "end": 13.842,
+  "words": [
+   [
+    8.271,
+    "Shiv"
+   ],
+   [
+    8.55,
+    "Puraan"
+   ],
+   [
+    8.898,
+    "ki"
+   ],
+   [
+    9.107,
+    "katha"
+   ],
+   [
+    9.385,
+    "hai."
+   ],
+   [
+    9.943,
+    "Brahma"
+   ],
+   [
+    10.36,
+    "ji"
+   ],
+   [
+    10.569,
+    "aur"
+   ],
+   [
+    10.848,
+    "Vishnu"
+   ],
+   [
+    11.196,
+    "ji"
+   ],
+   [
+    11.405,
+    "mein"
+   ],
+   [
+    11.614,
+    "behes"
+   ],
+   [
+    11.962,
+    "hui..."
+   ],
+   [
+    12.589,
+    "sabse"
+   ],
+   [
+    12.937,
+    "bada"
+   ],
+   [
+    13.216,
+    "kaun?"
+   ]
+  ],
+  "rom": "Shiv Puraan ki katha hai. Brahma ji aur Vishnu ji mein behes hui... sabse bada kaun?"
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "pillar",
+  "start": 13.982,
+  "end": 19.315,
+  "words": [
+   [
+    13.982,
+    "Tabhi"
+   ],
+   [
+    14.236,
+    "beech"
+   ],
+   [
+    14.49,
+    "mein"
+   ],
+   [
+    14.681,
+    "prakat"
+   ],
+   [
+    15.062,
+    "hua..."
+   ],
+   [
+    15.633,
+    "aag"
+   ],
+   [
+    15.887,
+    "ka"
+   ],
+   [
+    16.077,
+    "ek"
+   ],
+   [
+    16.331,
+    "anant"
+   ],
+   [
+    16.649,
+    "stambh,"
+   ],
+   [
+    17.283,
+    "jiska"
+   ],
+   [
+    17.601,
+    "na"
+   ],
+   [
+    17.791,
+    "aadi"
+   ],
+   [
+    18.045,
+    "tha,"
+   ],
+   [
+    18.553,
+    "na"
+   ],
+   [
+    18.743,
+    "ant."
+   ]
+  ],
+  "rom": "Tabhi beech mein prakat hua... aag ka ek anant stambh, jiska na aadi tha, na ant."
+ },
+ {
+  "id": "05",
+  "spk": "N",
+  "shot": "bet",
+  "start": 19.455,
+  "end": 23.068,
+  "words": [
+   [
+    19.455,
+    "Shart"
+   ],
+   [
+    19.772,
+    "lagi."
+   ],
+   [
+    20.342,
+    "Jo"
+   ],
+   [
+    20.533,
+    "iska"
+   ],
+   [
+    20.85,
+    "chhor"
+   ],
+   [
+    21.103,
+    "dhoondh"
+   ],
+   [
+    21.357,
+    "lega,"
+   ],
+   [
+    21.927,
+    "wahi"
+   ],
+   [
+    22.181,
+    "sabse"
+   ],
+   [
+    22.498,
+    "bada."
+   ]
+  ],
+  "rom": "Shart lagi. Jo iska chhor dhoondh lega, wahi sabse bada."
+ },
+ {
+  "id": "06",
+  "spk": "N",
+  "shot": "search",
+  "start": 23.208,
+  "end": 27.926,
+  "words": [
+   [
+    23.208,
+    "Vishnu"
+   ],
+   [
+    23.571,
+    "ji"
+   ],
+   [
+    23.789,
+    "Varaha"
+   ],
+   [
+    24.152,
+    "bankar"
+   ],
+   [
+    24.587,
+    "neeche"
+   ],
+   [
+    24.878,
+    "gaye."
+   ],
+   [
+    25.531,
+    "Brahma"
+   ],
+   [
+    25.966,
+    "ji"
+   ],
+   [
+    26.184,
+    "hans"
+   ],
+   [
+    26.474,
+    "bankar"
+   ],
+   [
+    26.91,
+    "upar"
+   ],
+   [
+    27.273,
+    "ude."
+   ]
+  ],
+  "rom": "Vishnu ji Varaha bankar neeche gaye. Brahma ji hans bankar upar ude."
+ },
+ {
+  "id": "07",
+  "spk": "N",
+  "shot": "noend",
+  "start": 28.066,
+  "end": 31.352,
+  "words": [
+   [
+    28.066,
+    "Yugon"
+   ],
+   [
+    28.305,
+    "tak"
+   ],
+   [
+    28.544,
+    "udte"
+   ],
+   [
+    28.843,
+    "rahe..."
+   ],
+   [
+    29.38,
+    "par"
+   ],
+   [
+    29.619,
+    "upar"
+   ],
+   [
+    29.918,
+    "ka"
+   ],
+   [
+    30.097,
+    "koi"
+   ],
+   [
+    30.336,
+    "chhor"
+   ],
+   [
+    30.575,
+    "nahi"
+   ],
+   [
+    30.814,
+    "mila."
+   ]
+  ],
+  "rom": "Yugon tak udte rahe... par upar ka koi chhor nahi mila."
+ },
+ {
+  "id": "08",
+  "spk": "N",
+  "shot": "ketaki_fall",
+  "start": 31.492,
+  "end": 35.777,
+  "words": [
+   [
+    31.492,
+    "Tabhi"
+   ],
+   [
+    31.768,
+    "upar"
+   ],
+   [
+    32.114,
+    "se"
+   ],
+   [
+    32.321,
+    "girta"
+   ],
+   [
+    32.667,
+    "hua"
+   ],
+   [
+    32.943,
+    "ek"
+   ],
+   [
+    33.22,
+    "phool"
+   ],
+   [
+    33.496,
+    "dikha..."
+   ],
+   [
+    34.118,
+    "Ketaki,"
+   ],
+   [
+    34.809,
+    "yaani"
+   ],
+   [
+    35.086,
+    "kevda."
+   ]
+  ],
+  "rom": "Tabhi upar se girta hua ek phool dikha... Ketaki, yaani kevda."
+ },
+ {
+  "id": "09",
+  "spk": "N",
+  "shot": "ketaki_origin",
+  "start": 35.917,
+  "end": 38.99,
+  "words": [
+   [
+    35.917,
+    "Woh"
+   ],
+   [
+    36.131,
+    "yugon"
+   ],
+   [
+    36.417,
+    "se"
+   ],
+   [
+    36.632,
+    "Shiv"
+   ],
+   [
+    36.918,
+    "ji"
+   ],
+   [
+    37.132,
+    "ke"
+   ],
+   [
+    37.346,
+    "sir"
+   ],
+   [
+    37.632,
+    "se"
+   ],
+   [
+    37.847,
+    "gir"
+   ],
+   [
+    38.133,
+    "raha"
+   ],
+   [
+    38.419,
+    "tha."
+   ]
+  ],
+  "rom": "Woh yugon se Shiv ji ke sir se gir raha tha."
+ },
+ {
+  "id": "10",
+  "spk": "BRAHMA",
+  "shot": "deal",
+  "start": 39.13,
+  "end": 43.356,
+  "words": [
+   [
+    39.13,
+    "Ketaki,"
+   ],
+   [
+    39.726,
+    "mera"
+   ],
+   [
+    39.964,
+    "ek"
+   ],
+   [
+    40.202,
+    "kaam"
+   ],
+   [
+    40.44,
+    "karo."
+   ],
+   [
+    40.976,
+    "Keh"
+   ],
+   [
+    41.214,
+    "dena"
+   ],
+   [
+    41.452,
+    "ki"
+   ],
+   [
+    41.63,
+    "maine"
+   ],
+   [
+    41.868,
+    "upar"
+   ],
+   [
+    42.166,
+    "ka"
+   ],
+   [
+    42.345,
+    "chhor"
+   ],
+   [
+    42.583,
+    "dekh"
+   ],
+   [
+    42.821,
+    "liya."
+   ]
+  ],
+  "rom": "Ketaki, mera ek kaam karo. Keh dena ki maine upar ka chhor dekh liya."
+ },
+ {
+  "id": "11",
+  "spk": "VISHNU",
+  "shot": "vishnu_talk",
+  "start": 43.531,
+  "end": 46.104,
+  "words": [
+   [
+    43.531,
+    "Main"
+   ],
+   [
+    43.715,
+    "haar"
+   ],
+   [
+    43.96,
+    "maanta"
+   ],
+   [
+    44.267,
+    "hoon."
+   ],
+   [
+    44.757,
+    "Iska"
+   ],
+   [
+    45.063,
+    "koi"
+   ],
+   [
+    45.308,
+    "ant"
+   ],
+   [
+    45.553,
+    "nahi."
+   ]
+  ],
+  "rom": "Main haar maanta hoon. Iska koi ant nahi."
+ },
+ {
+  "id": "12",
+  "spk": "BRAHMA",
+  "shot": "brahma_lie",
+  "start": 46.244,
+  "end": 49.285,
+  "words": [
+   [
+    46.244,
+    "Maine"
+   ],
+   [
+    46.474,
+    "toh"
+   ],
+   [
+    46.646,
+    "upar"
+   ],
+   [
+    46.933,
+    "ka"
+   ],
+   [
+    47.105,
+    "chhor"
+   ],
+   [
+    47.334,
+    "dekh"
+   ],
+   [
+    47.564,
+    "liya!"
+   ],
+   [
+    48.08,
+    "Ye"
+   ],
+   [
+    48.252,
+    "Ketaki"
+   ],
+   [
+    48.539,
+    "gavaah"
+   ],
+   [
+    48.826,
+    "hai."
+   ]
+  ],
+  "rom": "Maine toh upar ka chhor dekh liya! Ye Ketaki gavaah hai."
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "ketaki_nod",
+  "start": 49.425,
+  "end": 51.858,
+  "words": [
+   [
+    49.425,
+    "Aur"
+   ],
+   [
+    49.695,
+    "Ketaki"
+   ],
+   [
+    50.033,
+    "ne"
+   ],
+   [
+    50.236,
+    "bhi"
+   ],
+   [
+    50.439,
+    "haan"
+   ],
+   [
+    50.642,
+    "mein"
+   ],
+   [
+    50.844,
+    "haan"
+   ],
+   [
+    51.047,
+    "mila"
+   ],
+   [
+    51.318,
+    "di."
+   ]
+  ],
+  "rom": "Aur Ketaki ne bhi haan mein haan mila di."
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "shiva_appear",
+  "start": 51.998,
+  "end": 56.104,
+  "words": [
+   [
+    51.998,
+    "Bas!"
+   ],
+   [
+    52.558,
+    "Usi"
+   ],
+   [
+    52.807,
+    "pal"
+   ],
+   [
+    53.056,
+    "stambh"
+   ],
+   [
+    53.367,
+    "se"
+   ],
+   [
+    53.553,
+    "Shiv"
+   ],
+   [
+    53.802,
+    "prakat"
+   ],
+   [
+    54.175,
+    "hue..."
+   ],
+   [
+    54.735,
+    "aur"
+   ],
+   [
+    54.984,
+    "jhooth"
+   ],
+   [
+    55.233,
+    "pakda"
+   ],
+   [
+    55.544,
+    "gaya."
+   ]
+  ],
+  "rom": "Bas! Usi pal stambh se Shiv prakat hue... aur jhooth pakda gaya."
+ },
+ {
+  "id": "15",
+  "spk": "SHIVA",
+  "shot": "curse_brahma",
+  "start": 56.279,
+  "end": 60.19,
+  "words": [
+   [
+    56.279,
+    "Brahma,"
+   ],
+   [
+    57.139,
+    "jhooth"
+   ],
+   [
+    57.452,
+    "ke"
+   ],
+   [
+    57.687,
+    "kaaran"
+   ],
+   [
+    58.078,
+    "tumhari"
+   ],
+   [
+    58.547,
+    "pooja"
+   ],
+   [
+    58.86,
+    "kahin"
+   ],
+   [
+    59.173,
+    "nahi"
+   ],
+   [
+    59.486,
+    "hogi."
+   ]
+  ],
+  "rom": "Brahma, jhooth ke kaaran tumhari pooja kahin nahi hogi."
+ },
+ {
+  "id": "16",
+  "spk": "SHIVA",
+  "shot": "curse_ketaki",
+  "start": 60.365,
+  "end": 63.321,
+  "words": [
+   [
+    60.365,
+    "Aur"
+   ],
+   [
+    60.616,
+    "Ketaki,"
+   ],
+   [
+    61.245,
+    "tum"
+   ],
+   [
+    61.497,
+    "meri"
+   ],
+   [
+    61.748,
+    "pooja"
+   ],
+   [
+    62.0,
+    "mein"
+   ],
+   [
+    62.189,
+    "kabhi"
+   ],
+   [
+    62.44,
+    "nahi"
+   ],
+   [
+    62.692,
+    "chadhogi."
+   ]
+  ],
+  "rom": "Aur Ketaki, tum meri pooja mein kabhi nahi chadhogi."
+ },
+ {
+  "id": "17",
+  "spk": "N",
+  "shot": "brahma_temple",
+  "start": 63.496,
+  "end": 68.619,
+  "words": [
+   [
+    63.496,
+    "Manyata"
+   ],
+   [
+    63.941,
+    "hai,"
+   ],
+   [
+    64.535,
+    "isiliye"
+   ],
+   [
+    64.981,
+    "Brahma"
+   ],
+   [
+    65.426,
+    "ji"
+   ],
+   [
+    65.649,
+    "ke"
+   ],
+   [
+    65.872,
+    "mandir"
+   ],
+   [
+    66.243,
+    "bahut"
+   ],
+   [
+    66.614,
+    "kam"
+   ],
+   [
+    66.911,
+    "hain..."
+   ],
+   [
+    67.505,
+    "jaise"
+   ],
+   [
+    67.802,
+    "Pushkar."
+   ]
+  ],
+  "rom": "Manyata hai, isiliye Brahma ji ke mandir bahut kam hain... jaise Pushkar."
+ },
+ {
+  "id": "18",
+  "spk": "N",
+  "shot": "today",
+  "start": 68.759,
+  "end": 73.464,
+  "words": [
+   [
+    68.759,
+    "Aur"
+   ],
+   [
+    69.032,
+    "aaj"
+   ],
+   [
+    69.305,
+    "bhi"
+   ],
+   [
+    69.509,
+    "Shivling"
+   ],
+   [
+    69.918,
+    "par"
+   ],
+   [
+    70.191,
+    "belpatra,"
+   ],
+   [
+    71.009,
+    "dhatura"
+   ],
+   [
+    71.35,
+    "chadhta"
+   ],
+   [
+    71.691,
+    "hai..."
+   ],
+   [
+    72.237,
+    "par"
+   ],
+   [
+    72.509,
+    "kevda"
+   ],
+   [
+    72.85,
+    "nahi."
+   ]
+  ],
+  "rom": "Aur aaj bhi Shivling par belpatra, dhatura chadhta hai... par kevda nahi."
+ },
+ {
+  "id": "19",
+  "spk": "N",
+  "shot": "lesson",
+  "start": 73.604,
+  "end": 77.316,
+  "words": [
+   [
+    73.604,
+    "Ek"
+   ],
+   [
+    73.895,
+    "jhoothi"
+   ],
+   [
+    74.186,
+    "gavaahi..."
+   ],
+   [
+    74.914,
+    "aur"
+   ],
+   [
+    75.205,
+    "hamesha"
+   ],
+   [
+    75.569,
+    "ke"
+   ],
+   [
+    75.788,
+    "liye"
+   ],
+   [
+    76.079,
+    "pooja"
+   ],
+   [
+    76.37,
+    "se"
+   ],
+   [
+    76.588,
+    "baahar."
+   ]
+  ],
+  "rom": "Ek jhoothi gavaahi... aur hamesha ke liye pooja se baahar."
+ },
+ {
+  "id": "20",
+  "spk": "N",
+  "shot": "cta",
+  "start": 77.491,
+  "end": 82.912,
+  "words": [
+   [
+    77.491,
+    "Ye"
+   ],
+   [
+    77.708,
+    "reel"
+   ],
+   [
+    77.997,
+    "us"
+   ],
+   [
+    78.286,
+    "dost"
+   ],
+   [
+    78.648,
+    "ko"
+   ],
+   [
+    78.864,
+    "bhejo"
+   ],
+   [
+    79.153,
+    "jo"
+   ],
+   [
+    79.37,
+    "hamesha"
+   ],
+   [
+    79.732,
+    "sach"
+   ],
+   [
+    80.021,
+    "ko"
+   ],
+   [
+    80.238,
+    "adjust"
+   ],
+   [
+    80.743,
+    "karta"
+   ],
+   [
+    81.105,
+    "hai..."
+   ],
+   [
+    81.683,
+    "aur"
+   ],
+   [
+    81.972,
+    "follow"
+   ],
+   [
+    82.261,
+    "karo!"
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo jo hamesha sach ko adjust karta hai... aur follow karo!"
+ }
+]
