@@ -169,14 +169,14 @@ def paint_can(d, x, y, col, s=1.0):
     d.ellipse((x - 4, y - 20 * s, x + 154 * s, y + 24 * s), fill=(190, 196, 204), outline=INK, width=6)
     d.arc((x + 10, y - 70 * s, x + 140 * s, y + 40 * s), 190, 350, fill=INK, width=6)
 
-def chip(fr, t, t0, text, icon_kind="save", y=1262, bg=SUN, fg=INK, dur=1.6):
+def chip(fr, t, t0, text, icon_kind="save", y=1262, bg=SUN, fg=INK, dur=1.6, slide=300):
     """Small blinking save/send chip (soft mid-reel nudge)."""
     a = t - t0
     if not 0 <= a <= dur: return
     blink = int(a / .4) % 2 == 0
     b, f_ = (bg, fg) if blink else (fg, bg)
     f = HB(48); w = fr.d.textlength(text, font=f) + 120; k = eback(min(1, a / .3))
-    x0 = 90 - (1 - k) * 300
+    x0 = 90 - (1 - k) * slide
     fr.d.rounded_rectangle((x0, y, x0 + w, y + 96), 48, fill=b, outline=f_, width=5)
     icon(fr.d, icon_kind, x0 + 52, y + 48, 24, f_)
     fr.text((x0 + 90, y + 14), text, f, f_)
