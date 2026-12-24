@@ -1,0 +1,5 @@
+takes/
+vo.wav
+voice.wav
+__pycache__/
+*.seg*.mp4
