@@ -54,6 +54,8 @@ _P = {}
 def _parler():
     if not _P:
         import torch
+        if not hasattr(torch.jit, "script"):          # torch >= 2.16 dropped jit.script; dac only uses it as a decorator
+            torch.jit.script = lambda fn=None, *a, **k: fn
         from transformers import AutoTokenizer
         from parler_tts import ParlerTTSForConditionalGeneration
         torch.set_num_threads(max(1, os.cpu_count() or 2))
