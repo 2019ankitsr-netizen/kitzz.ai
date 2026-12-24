@@ -1,0 +1,1132 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 5.689,
+  "words": [
+   [
+    0.25,
+    "Mangalvaar"
+   ],
+   [
+    0.772,
+    "ko"
+   ],
+   [
+    0.995,
+    "Hanuman"
+   ],
+   [
+    1.442,
+    "ji"
+   ],
+   [
+    1.665,
+    "par"
+   ],
+   [
+    1.964,
+    "sindoor"
+   ],
+   [
+    2.336,
+    "kyun"
+   ],
+   [
+    2.634,
+    "chadhaate"
+   ],
+   [
+    3.006,
+    "hain?"
+   ],
+   [
+    3.603,
+    "Aur"
+   ],
+   [
+    3.901,
+    "woh"
+   ],
+   [
+    4.124,
+    "bhi"
+   ],
+   [
+    4.348,
+    "poore"
+   ],
+   [
+    4.646,
+    "shareer"
+   ],
+   [
+    5.018,
+    "par?"
+   ]
+  ],
+  "rom": "Mangalvaar ko Hanuman ji par sindoor kyun chadhaate hain? Aur woh bhi poore shareer par?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 5.794,
+  "end": 11.315,
+  "words": [
+   [
+    5.794,
+    "Katha"
+   ],
+   [
+    6.063,
+    "ke"
+   ],
+   [
+    6.265,
+    "anusaar,"
+   ],
+   [
+    7.006,
+    "iske"
+   ],
+   [
+    7.342,
+    "peeche"
+   ],
+   [
+    7.612,
+    "hai"
+   ],
+   [
+    7.814,
+    "ek"
+   ],
+   [
+    8.083,
+    "chutki"
+   ],
+   [
+    8.42,
+    "sindoor..."
+   ],
+   [
+    9.093,
+    "aur"
+   ],
+   [
+    9.363,
+    "Hanuman"
+   ],
+   [
+    9.767,
+    "ji"
+   ],
+   [
+    9.969,
+    "ka"
+   ],
+   [
+    10.171,
+    "bhola"
+   ],
+   [
+    10.44,
+    "sa"
+   ],
+   [
+    10.642,
+    "sawaal."
+   ]
+  ],
+  "rom": "Katha ke anusaar, iske peeche hai ek chutki sindoor... aur Hanuman ji ka bhola sa sawaal."
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "ayodhya",
+  "start": 11.455,
+  "end": 17.462,
+  "words": [
+   [
+    11.455,
+    "Lanka"
+   ],
+   [
+    11.756,
+    "jeetkar"
+   ],
+   [
+    12.206,
+    "Shri"
+   ],
+   [
+    12.507,
+    "Ram"
+   ],
+   [
+    12.807,
+    "Ayodhya"
+   ],
+   [
+    13.257,
+    "laute,"
+   ],
+   [
+    13.933,
+    "aur"
+   ],
+   [
+    14.234,
+    "Hanuman"
+   ],
+   [
+    14.684,
+    "ji"
+   ],
+   [
+    14.909,
+    "bhi"
+   ],
+   [
+    15.135,
+    "unke"
+   ],
+   [
+    15.51,
+    "saath"
+   ],
+   [
+    15.81,
+    "mahal"
+   ],
+   [
+    16.186,
+    "mein"
+   ],
+   [
+    16.411,
+    "rehne"
+   ],
+   [
+    16.787,
+    "lage."
+   ]
+  ],
+  "rom": "Lanka jeetkar Shri Ram Ayodhya laute, aur Hanuman ji bhi unke saath mahal mein rehne lage."
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "mirror",
+  "start": 17.602,
+  "end": 22.919,
+  "words": [
+   [
+    17.602,
+    "Ek"
+   ],
+   [
+    17.902,
+    "subah"
+   ],
+   [
+    18.276,
+    "Hanuman"
+   ],
+   [
+    18.726,
+    "ji"
+   ],
+   [
+    18.95,
+    "ne"
+   ],
+   [
+    19.175,
+    "dekha..."
+   ],
+   [
+    19.849,
+    "Sita"
+   ],
+   [
+    20.148,
+    "Mata"
+   ],
+   [
+    20.448,
+    "apni"
+   ],
+   [
+    20.822,
+    "maang"
+   ],
+   [
+    21.122,
+    "mein"
+   ],
+   [
+    21.346,
+    "sindoor"
+   ],
+   [
+    21.721,
+    "laga"
+   ],
+   [
+    22.02,
+    "rahi"
+   ],
+   [
+    22.32,
+    "thin."
+   ]
+  ],
+  "rom": "Ek subah Hanuman ji ne dekha... Sita Mata apni maang mein sindoor laga rahi thin."
+ },
+ {
+  "id": "05",
+  "spk": "HANUMAN",
+  "shot": "ask",
+  "start": 23.059,
+  "end": 25.925,
+  "words": [
+   [
+    23.059,
+    "Mata,"
+   ],
+   [
+    23.632,
+    "aap"
+   ],
+   [
+    23.887,
+    "ye"
+   ],
+   [
+    24.078,
+    "laal"
+   ],
+   [
+    24.333,
+    "rang"
+   ],
+   [
+    24.588,
+    "roz"
+   ],
+   [
+    24.842,
+    "kyun"
+   ],
+   [
+    25.097,
+    "lagaati"
+   ],
+   [
+    25.416,
+    "hain?"
+   ]
+  ],
+  "rom": "Mata, aap ye laal rang roz kyun lagaati hain?"
+ },
+ {
+  "id": "06",
+  "spk": "SITA",
+  "shot": "answer",
+  "start": 26.065,
+  "end": 31.996,
+  "words": [
+   [
+    26.065,
+    "Hanuman,"
+   ],
+   [
+    26.824,
+    "isse"
+   ],
+   [
+    27.169,
+    "tumhare"
+   ],
+   [
+    27.582,
+    "Prabhu"
+   ],
+   [
+    27.927,
+    "Shri"
+   ],
+   [
+    28.203,
+    "Ram"
+   ],
+   [
+    28.479,
+    "ki"
+   ],
+   [
+    28.686,
+    "umr"
+   ],
+   [
+    29.031,
+    "lambi"
+   ],
+   [
+    29.306,
+    "hoti"
+   ],
+   [
+    29.582,
+    "hai,"
+   ],
+   [
+    30.134,
+    "aur"
+   ],
+   [
+    30.41,
+    "woh"
+   ],
+   [
+    30.617,
+    "prasann"
+   ],
+   [
+    31.099,
+    "rehte"
+   ],
+   [
+    31.444,
+    "hain."
+   ]
+  ],
+  "rom": "Hanuman, isse tumhare Prabhu Shri Ram ki umr lambi hoti hai, aur woh prasann rehte hain."
+ },
+ {
+  "id": "07",
+  "spk": "N",
+  "shot": "think",
+  "start": 32.136,
+  "end": 35.902,
+  "words": [
+   [
+    32.136,
+    "Hanuman"
+   ],
+   [
+    32.539,
+    "ji"
+   ],
+   [
+    32.741,
+    "soch"
+   ],
+   [
+    33.01,
+    "mein"
+   ],
+   [
+    33.212,
+    "pad"
+   ],
+   [
+    33.481,
+    "gaye..."
+   ],
+   [
+    34.086,
+    "chutki"
+   ],
+   [
+    34.422,
+    "bhar"
+   ],
+   [
+    34.691,
+    "se"
+   ],
+   [
+    34.893,
+    "itna"
+   ],
+   [
+    35.229,
+    "faayda?"
+   ]
+  ],
+  "rom": "Hanuman ji soch mein pad gaye... chutki bhar se itna faayda?"
+ },
+ {
+  "id": "08",
+  "spk": "HANUMAN",
+  "shot": "idea",
+  "start": 36.007,
+  "end": 40.478,
+  "words": [
+   [
+    36.007,
+    "Toh"
+   ],
+   [
+    36.188,
+    "agar"
+   ],
+   [
+    36.49,
+    "main"
+   ],
+   [
+    36.671,
+    "poore"
+   ],
+   [
+    36.913,
+    "shareer"
+   ],
+   [
+    37.215,
+    "par"
+   ],
+   [
+    37.457,
+    "laga"
+   ],
+   [
+    37.699,
+    "loon,"
+   ],
+   [
+    38.182,
+    "toh"
+   ],
+   [
+    38.363,
+    "Prabhu"
+   ],
+   [
+    38.665,
+    "ki"
+   ],
+   [
+    38.847,
+    "umr"
+   ],
+   [
+    39.149,
+    "kitni"
+   ],
+   [
+    39.451,
+    "lambi"
+   ],
+   [
+    39.693,
+    "ho"
+   ],
+   [
+    39.874,
+    "jaayegi!"
+   ]
+  ],
+  "rom": "Toh agar main poore shareer par laga loon, toh Prabhu ki umr kitni lambi ho jaayegi!"
+ },
+ {
+  "id": "09",
+  "spk": "N",
+  "shot": "cover",
+  "start": 40.618,
+  "end": 45.647,
+  "words": [
+   [
+    40.618,
+    "Bas"
+   ],
+   [
+    40.879,
+    "phir"
+   ],
+   [
+    41.141,
+    "kya"
+   ],
+   [
+    41.402,
+    "tha!"
+   ],
+   [
+    41.924,
+    "Unhone"
+   ],
+   [
+    42.316,
+    "sindoor"
+   ],
+   [
+    42.643,
+    "ka"
+   ],
+   [
+    42.839,
+    "poora"
+   ],
+   [
+    43.1,
+    "dibba..."
+   ],
+   [
+    43.753,
+    "sir"
+   ],
+   [
+    44.015,
+    "se"
+   ],
+   [
+    44.211,
+    "pair"
+   ],
+   [
+    44.472,
+    "tak"
+   ],
+   [
+    44.733,
+    "udel"
+   ],
+   [
+    45.06,
+    "liya."
+   ]
+  ],
+  "rom": "Bas phir kya tha! Unhone sindoor ka poora dibba... sir se pair tak udel liya."
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "arrive",
+  "start": 45.787,
+  "end": 49.823,
+  "words": [
+   [
+    45.787,
+    "Aur"
+   ],
+   [
+    46.036,
+    "aise"
+   ],
+   [
+    46.284,
+    "hi,"
+   ],
+   [
+    46.781,
+    "poore"
+   ],
+   [
+    47.029,
+    "naarangi"
+   ],
+   [
+    47.34,
+    "hokar..."
+   ],
+   [
+    47.961,
+    "woh"
+   ],
+   [
+    48.147,
+    "Ram"
+   ],
+   [
+    48.395,
+    "darbaar"
+   ],
+   [
+    48.768,
+    "mein"
+   ],
+   [
+    48.954,
+    "pahunch"
+   ],
+   [
+    49.265,
+    "gaye!"
+   ]
+  ],
+  "rom": "Aur aise hi, poore naarangi hokar... woh Ram darbaar mein pahunch gaye!"
+ },
+ {
+  "id": "11",
+  "spk": "N",
+  "shot": "laugh",
+  "start": 49.963,
+  "end": 54.346,
+  "words": [
+   [
+    49.963,
+    "Poora"
+   ],
+   [
+    50.214,
+    "darbaar"
+   ],
+   [
+    50.589,
+    "hans"
+   ],
+   [
+    50.84,
+    "pada."
+   ],
+   [
+    51.403,
+    "Par"
+   ],
+   [
+    51.654,
+    "Shri"
+   ],
+   [
+    51.904,
+    "Ram"
+   ],
+   [
+    52.155,
+    "ne"
+   ],
+   [
+    52.342,
+    "poocha,"
+   ],
+   [
+    52.906,
+    "Hanuman,"
+   ],
+   [
+    53.595,
+    "ye"
+   ],
+   [
+    53.782,
+    "kya?"
+   ]
+  ],
+  "rom": "Poora darbaar hans pada. Par Shri Ram ne poocha, Hanuman, ye kya?"
+ },
+ {
+  "id": "12",
+  "spk": "HANUMAN",
+  "shot": "reply",
+  "start": 54.486,
+  "end": 58.332,
+  "words": [
+   [
+    54.486,
+    "Prabhu,"
+   ],
+   [
+    55.069,
+    "Mata"
+   ],
+   [
+    55.302,
+    "chutki"
+   ],
+   [
+    55.593,
+    "bhar"
+   ],
+   [
+    55.826,
+    "lagaati"
+   ],
+   [
+    56.118,
+    "hain..."
+   ],
+   [
+    56.584,
+    "maine"
+   ],
+   [
+    56.817,
+    "aapke"
+   ],
+   [
+    57.108,
+    "liye"
+   ],
+   [
+    57.342,
+    "poora"
+   ],
+   [
+    57.575,
+    "laga"
+   ],
+   [
+    57.808,
+    "liya!"
+   ]
+  ],
+  "rom": "Prabhu, Mata chutki bhar lagaati hain... maine aapke liye poora laga liya!"
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "hug",
+  "start": 58.507,
+  "end": 64.538,
+  "words": [
+   [
+    58.507,
+    "Ye"
+   ],
+   [
+    58.728,
+    "bholi"
+   ],
+   [
+    59.022,
+    "bhakti"
+   ],
+   [
+    59.39,
+    "dekhkar"
+   ],
+   [
+    59.831,
+    "Shri"
+   ],
+   [
+    60.125,
+    "Ram"
+   ],
+   [
+    60.42,
+    "ki"
+   ],
+   [
+    60.64,
+    "aankhen"
+   ],
+   [
+    60.934,
+    "bhar"
+   ],
+   [
+    61.229,
+    "aayin,"
+   ],
+   [
+    61.891,
+    "aur"
+   ],
+   [
+    62.185,
+    "unhone"
+   ],
+   [
+    62.626,
+    "Hanuman"
+   ],
+   [
+    63.067,
+    "ko"
+   ],
+   [
+    63.288,
+    "gale"
+   ],
+   [
+    63.582,
+    "laga"
+   ],
+   [
+    63.876,
+    "liya."
+   ]
+  ],
+  "rom": "Ye bholi bhakti dekhkar Shri Ram ki aankhen bhar aayin, aur unhone Hanuman ko gale laga liya."
+ },
+ {
+  "id": "14",
+  "spk": "RAM",
+  "shot": "bless",
+  "start": 64.678,
+  "end": 68.165,
+  "words": [
+   [
+    64.678,
+    "Jo"
+   ],
+   [
+    64.869,
+    "bhi"
+   ],
+   [
+    65.059,
+    "tumhe"
+   ],
+   [
+    65.376,
+    "sindoor"
+   ],
+   [
+    65.693,
+    "chadhaayega,"
+   ],
+   [
+    66.39,
+    "uski"
+   ],
+   [
+    66.707,
+    "har"
+   ],
+   [
+    66.961,
+    "mushkil"
+   ],
+   [
+    67.341,
+    "door"
+   ],
+   [
+    67.595,
+    "hogi."
+   ]
+  ],
+  "rom": "Jo bhi tumhe sindoor chadhaayega, uski har mushkil door hogi."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "today",
+  "start": 68.34,
+  "end": 76.038,
+  "words": [
+   [
+    68.34,
+    "Manyata"
+   ],
+   [
+    68.784,
+    "hai,"
+   ],
+   [
+    69.376,
+    "isiliye"
+   ],
+   [
+    69.821,
+    "aaj"
+   ],
+   [
+    70.117,
+    "bhi"
+   ],
+   [
+    70.339,
+    "Mangalvaar"
+   ],
+   [
+    70.857,
+    "aur"
+   ],
+   [
+    71.153,
+    "Shanivaar"
+   ],
+   [
+    71.597,
+    "ko..."
+   ],
+   [
+    72.189,
+    "Hanuman"
+   ],
+   [
+    72.633,
+    "ji"
+   ],
+   [
+    72.855,
+    "ko"
+   ],
+   [
+    73.078,
+    "chameli"
+   ],
+   [
+    73.448,
+    "ke"
+   ],
+   [
+    73.67,
+    "tel"
+   ],
+   [
+    73.966,
+    "mein"
+   ],
+   [
+    74.188,
+    "sindoor"
+   ],
+   [
+    74.558,
+    "ka"
+   ],
+   [
+    74.78,
+    "chola"
+   ],
+   [
+    75.076,
+    "chadhta"
+   ],
+   [
+    75.446,
+    "hai."
+   ]
+  ],
+  "rom": "Manyata hai, isiliye aaj bhi Mangalvaar aur Shanivaar ko... Hanuman ji ko chameli ke tel mein sindoor ka chola chadhta hai."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "moral",
+  "start": 76.213,
+  "end": 79.109,
+  "words": [
+   [
+    76.213,
+    "Bhakti"
+   ],
+   [
+    76.521,
+    "mein"
+   ],
+   [
+    76.706,
+    "hisaab"
+   ],
+   [
+    77.014,
+    "nahi"
+   ],
+   [
+    77.261,
+    "hota..."
+   ],
+   [
+    77.815,
+    "bas"
+   ],
+   [
+    78.061,
+    "pyaar"
+   ],
+   [
+    78.369,
+    "hota"
+   ],
+   [
+    78.616,
+    "hai."
+   ]
+  ],
+  "rom": "Bhakti mein hisaab nahi hota... bas pyaar hota hai."
+ },
+ {
+  "id": "17",
+  "spk": "N",
+  "shot": "cta",
+  "start": 79.249,
+  "end": 85.944,
+  "words": [
+   [
+    79.249,
+    "Ye"
+   ],
+   [
+    79.467,
+    "reel"
+   ],
+   [
+    79.758,
+    "apne"
+   ],
+   [
+    80.122,
+    "us"
+   ],
+   [
+    80.413,
+    "Hanuman"
+   ],
+   [
+    80.85,
+    "bhakt"
+   ],
+   [
+    81.214,
+    "dost"
+   ],
+   [
+    81.577,
+    "ko"
+   ],
+   [
+    81.796,
+    "bhejo,"
+   ],
+   [
+    82.451,
+    "jo"
+   ],
+   [
+    82.669,
+    "har"
+   ],
+   [
+    82.96,
+    "Mangalvaar"
+   ],
+   [
+    83.47,
+    "mandir"
+   ],
+   [
+    83.833,
+    "jaata"
+   ],
+   [
+    84.125,
+    "hai..."
+   ],
+   [
+    84.707,
+    "aur"
+   ],
+   [
+    84.998,
+    "follow"
+   ],
+   [
+    85.289,
+    "karo!"
+   ]
+  ],
+  "rom": "Ye reel apne us Hanuman bhakt dost ko bhejo, jo har Mangalvaar mandir jaata hai... aur follow karo!"
+ }
+]
