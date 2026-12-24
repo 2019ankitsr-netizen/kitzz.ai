@@ -1,0 +1,65 @@
+{
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Das course kiye, phir bhi kuch aata kyun nahi?",
+   "start": 0.3,
+   "end": 3.216
+  },
+  {
+   "key": "fear",
+   "text": "Arjun uljhan mein tha. Gyaan saamne tha, par mann shak mein atka tha.",
+   "start": 3.566,
+   "end": 8.213
+  },
+  {
+   "key": "krishna",
+   "text": "Tab Krishna bole,",
+   "start": 8.563,
+   "end": 10.07
+  },
+  {
+   "key": "sh1",
+   "text": "श्रद्धावाँल्लभते ज्ञानं / तत्परः संयतेन्द्रियः ।",
+   "start": 10.52,
+   "end": 15.163
+  },
+  {
+   "key": "sh2",
+   "text": "ज्ञानं लब्ध्वा परां / शान्तिमचिरेणाधिगच्छति ॥",
+   "start": 15.513,
+   "end": 20.447
+  },
+  {
+   "key": "mean1",
+   "text": "Yaani, jise bharosa hai, jo poora laga hai, aur jisne mann ko saadha hai, wahi sach mein seekhta hai.",
+   "start": 20.997,
+   "end": 28.021
+  },
+  {
+   "key": "mean2",
+   "text": "Aur seekh milte hi, use jaldi shaanti milti hai.",
+   "start": 28.271,
+   "end": 31.866
+  },
+  {
+   "key": "today",
+   "text": "Das tab nahi, ek skill. Phone door. Roz ek ghanta, poore bharose se.",
+   "start": 32.266,
+   "end": 37.29
+  },
+  {
+   "key": "shoot",
+   "text": "Toh shak kam karo, focus badhao. Gyaan khud aayega, aur shaanti bhi.",
+   "start": 37.64,
+   "end": 42.375
+  },
+  {
+   "key": "cta",
+   "text": "Jo har din naya course shuru karta hai, use ye bhejo. Kyunki,",
+   "start": 42.875,
+   "end": 47.335
+  }
+ ],
+ "total": 47.685
+}
