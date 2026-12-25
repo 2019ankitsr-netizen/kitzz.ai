@@ -26,7 +26,20 @@ def shimmer():
     for i,m in enumerate([76,81,83,88]):A.place(x,A.note(A.mtof(m),1.1,'bell',.12),i*.12)
     return x
 def pop():return A.sfx('pop')
-FX=dict(fan=fan,powerdown=powerdown,powerup=powerup,match=match,splash=splash,swish=swish,wipe=wipe,shimmer=shimmer,pop=pop,thud=lambda:A.kick(.6))
+def static(): # TV snow hiss
+    d=.8;t=t_(d);return (bp(ns(d),1200,7500)*np.minimum(1,t/.02)*np.minimum(1,(d-t)/.35)*.45).astype('float32')
+def creak(): # metal pole turning
+    d=.55;t=t_(d);f=330+90*np.sin(2*np.pi*3.1*t)+60*t;x=np.sin(2*np.pi*np.cumsum(f)/SR)+.5*np.sin(2*np.pi*np.cumsum(f*2.7)/SR);return (x*np.sin(np.pi*t/d)**2*(.5+.5*np.sign(np.sin(2*np.pi*31*t)))*.16).astype('float32')
+def flap():
+    d=.7;t=t_(d);return (bp(ns(d),200,1600)*np.maximum(0,np.sin(2*np.pi*9*t))*np.sin(np.pi*t/d)*.7).astype('float32')
+def hoot():
+    x=np.zeros(int(SR*.9),'float32')
+    for a,d in((0,.22),(.34,.42)):
+        t=t_(d);A.place(x,(np.sin(2*np.pi*(390-40*t/d)*t)*np.sin(np.pi*t/d)*.4).astype('float32'),a)
+    return x
+def clink():
+    d=.6;t=t_(d);return ((np.sin(2*np.pi*2350*t)+.6*np.sin(2*np.pi*3720*t))*np.exp(-t*11)*.22).astype('float32')
+FX=dict(static=static,creak=creak,flap=flap,hoot=hoot,clink=clink,fan=fan,powerdown=powerdown,powerup=powerup,match=match,splash=splash,swish=swish,wipe=wipe,shimmer=shimmer,pop=pop,thud=lambda:A.kick(.6))
 fx=np.zeros(N+SR,'float32')
 for k,t,v in S.SFX(T,E):A.place(fx,FX[k]()*v,t)
 for l in TL['lines'][1:]:A.place(fx,wipe()*.35,l['start']-.24)
