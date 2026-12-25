@@ -186,3 +186,41 @@ def make_reel(name, lines, seed):
     R = Reel(name, "festive", lines, tone="warm", seed=seed, tail=.4)
     R.cap_style = dict(fg=WHITE, hi=SUN, bg=(34, 28, 40, 225), font="xb", who_fg=SUN, fontfile=FB, size=52, lh=62, maxchars=24)
     return R
+
+# ---------------- "upgrade" format helpers (engine/STYLE_KEYWORD_UPGRADE.md, part A) ----------------
+def wipe_states(fr, t, t0, box, old_fn, new_fn, dur=.5):
+    """Same wall, same camera: a paint roller sweeps down; above it the NEW state, below it the OLD state."""
+    a = t - t0
+    if a < 0: old_fn(fr); return False
+    if a >= dur: new_fn(fr); return True
+    x0, y0, x1, y1 = [int(v) for v in box]
+    old_fn(fr); keep = fr.img.crop((x0, y0, x1, y1))
+    new_fn(fr)
+    yy = int(y0 + (y1 - y0) * eout(a / dur))
+    if yy < y1:
+        fr.img.paste(keep.crop((0, yy - y0, x1 - x0, y1 - y0)), (x0, yy)); fr.d = ImageDraw.Draw(fr.img)
+    fr.d.rounded_rectangle((x0 - 6, yy - 30, x1 + 6, yy + 30), 30, fill=SUN, outline=INK, width=6)
+    for i in range(x0 + 30, x1 - 10, 46): fr.d.line((i, yy - 24, i, yy + 24), fill=(230, 160, 20), width=4)
+    return False
+
+def step_title(fr, t, t0, n, N, title, dur=1.3, y=560):
+    """Big step card '2/5 + title' that pops in at the start of a step and leaves before the wipe settles."""
+    a = t - t0
+    if not 0 <= a <= dur: return
+    k = eback(min(1, a / .25)); k_out = 1 - ease((a - (dur - .2)) / .2)
+    s = max(.01, min(k, k_out))
+    f1 = YO(int(120 * s) + 1); f2 = HB(int(64 * s) + 1)
+    w = max(fr.d.textlength(f"{n}/{N}", font=f1), fr.d.textlength(title, font=f2)) + 90
+    cx = 540; h = 270 * s
+    fr.d.rounded_rectangle((cx - w / 2 + 10, y + 12, cx + w / 2 + 10, y + h + 12), 40, fill=INK)
+    fr.d.rounded_rectangle((cx - w / 2, y, cx + w / 2, y + h), 40, fill=SUN, outline=INK, width=7)
+    if s > .6:
+        fr.text((cx, y + h * .33), f"{n}/{N}", f1, RED, anchor="mm")
+        fr.text((cx, y + h * .75), title, f2, INK, anchor="mm")
+
+def step_dots(fr, done, N, xy=(360, 1012), r=13):
+    """Row of N progress dots above the burned-in captions (filled = steps done)."""
+    x, y = xy
+    for i in range(N):
+        fr.d.ellipse((x - r, y - r, x + r, y + r), fill=GREEN if i < done else WHITE, outline=INK, width=4)
+        x += r * 3.2
