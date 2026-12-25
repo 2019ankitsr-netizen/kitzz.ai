@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Hind;src:url(/fonts/Hind-Bold.ttf)}body{margin:0;background:#000;font-family:Hind}</style><canvas id=c></canvas>
+<script type=importmap>{"imports":{"three":"/three/build/three.module.js","addons/":"/three/examples/jsm/"}}</script>
+<script type=module>
+import * as THREE from 'three';
+const q=new URLSearchParams(location.search),ep=q.get('ep'),W=+q.get('w')||720,H=W*16/9;
+await document.fonts.load('bold 40px Hind');
+const TL=await(await fetch(`/ep/${ep}/timeline.json`)).json();
+const {build}=await import(`/ep/${ep}/scene.js`);
+const r=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(1);r.setSize(W,H,false);r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFShadowMap;r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=1.12;
+const L=TL.lines,at=i=>L.find(l=>l.id===i),nx=i=>{const k=L.findIndex(l=>l.id===i);return k+1<L.length?L[k+1].start-.06:TL.end};
+const f=await build({R:r,T:i=>i===L[0].id?0:at(i).start-.06,E:nx,END:TL.end});
+window.frame=t=>{let cur=L[0];for(const l of L)if(t>=l.start-.06)cur=l;const o=f(t,cur.id);o.cam.setViewOffset(W,H,0,Math.round(H*.085),W,H);r.render(o.scene,o.cam);return document.getElementById('c').toDataURL('image/jpeg',.94)};
+window.READY=true;
+</script>
