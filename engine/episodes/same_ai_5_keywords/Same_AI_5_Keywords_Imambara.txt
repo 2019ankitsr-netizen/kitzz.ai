@@ -1,0 +1,18 @@
+Ye AI ne banaya hai… aur ye BHI! 🤯 Farak? Sirf 5 keywords.
+
+"Lucknow ka Imambara bana do" likhoge to dabbe milenge. Ye 5 shabd jodo:
+
+1️⃣ Procedural modeling: gumbad aur mehraab ki asli detail
+2️⃣ PBR materials: sona, sona lagta hai
+3️⃣ Shadow mapping: har cheez ki parchhai
+4️⃣ Water shader: paani mein reflection
+5️⃣ Emissive lighting + bloom: shaam ki jagmag
+
+📋 Copy karo: "Build Lucknow's Chota Imambara in Three.js with procedural modeling, PBR materials, soft shadow mapping, a reflective water shader, emissive lights and bloom at dusk."
+
+📌 Save kar lo, aur us dost ko bhejo jo bolta hai "AI bekaar hai" 😄
+Agli baar kaunsi jagah banayein? 👇
+
+#kitzzai #Lucknow #AIinHindi #ThreeJS #AITools
+
+Keywords: AI se 3D kaise banaye, Lucknow Imambara 3D, Chota Imambara, AI prompt keywords, Three.js AI prompt, procedural modeling, PBR materials, AI tips in Hindi
