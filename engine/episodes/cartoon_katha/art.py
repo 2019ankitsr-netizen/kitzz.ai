@@ -403,3 +403,69 @@ def qmark(c, x, y, s, font):
     w = font.measureText('?')
     c.drawString('?', -w/2, 0, font, strokep(INK, 12)); c.drawString('?', -w/2, 0, font, paint)
     c.restore()
+
+# ---------------- cinematic LOOK helpers (25 Dec 2026 style upgrade, flat 2D) ----------------
+# New names only, so earlier episodes are unchanged. Use: warm_glow around flames/doors, soft_shadow under
+# characters, lamp_row for diyas lighting one by one, lit_doorway for a glowing shrine door, reflect for rippling water.
+def warm_glow(c, x, y, r, col='#ffb347', a=160):
+    g = skia.Paint(AntiAlias=True); g.setShader(skia.GradientShader.MakeRadial(skia.Point(x, y), max(1, r), [C(col, int(max(0, min(255, a)))), C(col, 0)]))
+    c.drawCircle(x, y, r, g)
+
+def soft_shadow(c, x, y, rx, ry=None, a=80, blur=14, col='#000000'):
+    p = skia.Paint(AntiAlias=True, Color=C(col, a)); p.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, blur))
+    c.drawOval(skia.Rect(x - rx, y - (ry or rx*0.18), x + rx, y + (ry or rx*0.18)), p)
+
+def diya_lit(c, x, y, s, T, k=1.0, seed=0):
+    """clay diya; k = 0 unlit ... 1 fully lit (flame grows, glow blooms)"""
+    if k > 0:
+        warm_glow(c, x, y - 34*s, 150*s*(0.5 + 0.5*k), '#ffb347', 120*k)
+        warm_glow(c, x, y - 34*s, 60*s, '#fff2b0', 170*k)
+    c.save(); c.translate(x, y); c.scale(s, s)
+    p = skia.Path(); p.moveTo(-40, -10); p.quadTo(0, 40, 40, -10); p.close(); shape(c, p, '#c2563a', outline=4)
+    c.drawPath(oval(0, -10, 40, 7), fillp(Color=C('#7a2e1a')))
+    if k > 0:
+        fh = (50 + 6*math.sin(T*9 + seed*1.7))*k
+        fl = skia.Path(); fl.moveTo(0, -12 - fh); fl.quadTo(14, -24, 0, -12); fl.quadTo(-14, -24, 0, -12 - fh)
+        c.drawPath(fl, fillp(Color=C('#ffb347'))); c.drawPath(fl, strokep(INK, 3))
+        c.drawPath(oval(0, -22 - fh*0.25, 4, fh*0.22), fillp(Color=C('#fff6d0')))
+    c.restore()
+
+def lamp_row(c, pts, u, T, t_on=0.0, gap=0.35, s=0.7, ramp=0.3):
+    """diyas at pts light up one by one from local time t_on; returns how many are lit"""
+    n = 0
+    for i, (x, y) in enumerate(pts):
+        k = max(0.0, min(1.0, (u - t_on - i*gap)/ramp))
+        k = k*k*(3 - 2*k)
+        diya_lit(c, x, y, s, T, k, seed=i); n += k > 0.5
+    return n
+
+def lit_doorway(c, x0, y0, x1, y1, a=1.0, col='#ffd98a', floor_y=None):
+    """warm light spilling out of an arched doorway: inner glow, halo around the frame, light pool on the floor"""
+    cx, w = (x0 + x1)/2, x1 - x0
+    warm_glow(c, cx, (y0 + y1)/2, max(w, y1 - y0)*0.95, col, 120*a)
+    door = rrect(x0, y0, x1, y1, w/2)
+    g = skia.Paint(AntiAlias=True); g.setShader(skia.GradientShader.MakeLinear([skia.Point(0, y0), skia.Point(0, y1)], [C('#fff6d8', int(255*a)), C(col, int(235*a))]))
+    c.drawPath(door, g)
+    fy = y1 if floor_y is None else floor_y
+    pool = poly([(x0 + 10, fy), (x1 - 10, fy), (x1 + w*0.9, fy + 260), (x0 - w*0.9, fy + 260)])
+    g2 = skia.Paint(AntiAlias=True); g2.setShader(skia.GradientShader.MakeLinear([skia.Point(0, fy), skia.Point(0, fy + 260)], [C(col, int(110*a)), C(col, 0)]))
+    c.drawPath(pool, g2)
+
+def reflect(c, draw_fn, line_y, T, depth=520, alpha=120, amp=7, band=8, tint=None, W=1080):
+    """rippling mirror image of whatever draw_fn(canvas) paints above line_y, drawn below line_y.
+    draw_fn must draw in world coordinates; only the strip [line_y - depth, line_y] is mirrored."""
+    surf = skia.Surface(W, int(depth)); sc = surf.getCanvas(); sc.translate(0, -(line_y - depth)); draw_fn(sc)
+    img = surf.makeImageSnapshot()
+    c.save(); c.clipRect(skia.Rect(0, line_y, W, line_y + depth)); c.translate(0, 2*line_y); c.scale(1, -1)
+    for by in range(0, int(depth), band):
+        f = by/depth
+        dx = amp*(0.4 + 1.6*f)*math.sin(T*2.6 + by*0.045) + amp*0.5*math.sin(T*1.3 - by*0.11)
+        p = skia.Paint(AntiAlias=True); p.setAlphaf(max(0.0, alpha/255*(1 - 0.7*f)))
+        src = skia.Rect(0, depth - by - band, W, depth - by)
+        dst = skia.Rect(dx, line_y - by - band, W + dx, line_y - by)
+        c.drawImageRect(img, src, dst, skia.SamplingOptions(skia.FilterMode.kLinear), p)
+    c.restore()
+    if tint: c.drawRect(skia.Rect(0, line_y, W, line_y + depth), fillp(Color=C(tint, 70)))
+    for i in range(10):   # glints on the ripples
+        gy = line_y + 20 + i*depth/11; gx = (i*173 + T*40*(1 if i % 2 else -1)) % (W + 200) - 100
+        c.drawLine(gx, gy, gx + 60 + 30*math.sin(i), gy, strokep('#fff2c8', 3, 90))

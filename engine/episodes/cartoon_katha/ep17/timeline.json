@@ -1,0 +1,1144 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 4.666,
+  "words": [
+   [
+    0.25,
+    "Shiv"
+   ],
+   [
+    0.544,
+    "mandir"
+   ],
+   [
+    0.912,
+    "mein"
+   ],
+   [
+    1.133,
+    "log"
+   ],
+   [
+    1.428,
+    "Nandi"
+   ],
+   [
+    1.722,
+    "ke"
+   ],
+   [
+    1.943,
+    "kaan"
+   ],
+   [
+    2.237,
+    "mein"
+   ],
+   [
+    2.458,
+    "kya"
+   ],
+   [
+    2.752,
+    "kehte"
+   ],
+   [
+    3.12,
+    "hain?"
+   ],
+   [
+    3.709,
+    "Aur"
+   ],
+   [
+    4.004,
+    "kyun?"
+   ]
+  ],
+  "rom": "Shiv mandir mein log Nandi ke kaan mein kya kehte hain? Aur kyun?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 4.771,
+  "end": 9.241,
+  "words": [
+   [
+    4.771,
+    "Kyunki"
+   ],
+   [
+    5.126,
+    "manyata"
+   ],
+   [
+    5.551,
+    "hai..."
+   ],
+   [
+    6.119,
+    "Nandi"
+   ],
+   [
+    6.403,
+    "ji"
+   ],
+   [
+    6.616,
+    "aapki"
+   ],
+   [
+    6.971,
+    "baat"
+   ],
+   [
+    7.254,
+    "seedhe"
+   ],
+   [
+    7.538,
+    "Mahadev"
+   ],
+   [
+    7.964,
+    "tak"
+   ],
+   [
+    8.248,
+    "pahunchaate"
+   ],
+   [
+    8.674,
+    "hain!"
+   ]
+  ],
+  "rom": "Kyunki manyata hai... Nandi ji aapki baat seedhe Mahadev tak pahunchaate hain!"
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "shilad",
+  "start": 9.381,
+  "end": 14.55,
+  "words": [
+   [
+    9.381,
+    "Katha"
+   ],
+   [
+    9.657,
+    "ke"
+   ],
+   [
+    9.864,
+    "anusaar,"
+   ],
+   [
+    10.622,
+    "Shilad"
+   ],
+   [
+    10.966,
+    "rishi"
+   ],
+   [
+    11.242,
+    "ko"
+   ],
+   [
+    11.449,
+    "ek"
+   ],
+   [
+    11.724,
+    "aisa"
+   ],
+   [
+    12.0,
+    "putra"
+   ],
+   [
+    12.344,
+    "chahiye"
+   ],
+   [
+    12.689,
+    "tha..."
+   ],
+   [
+    13.24,
+    "jo"
+   ],
+   [
+    13.447,
+    "kabhi"
+   ],
+   [
+    13.723,
+    "na"
+   ],
+   [
+    13.929,
+    "mare."
+   ]
+  ],
+  "rom": "Katha ke anusaar, Shilad rishi ko ek aisa putra chahiye tha... jo kabhi na mare."
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "tapas",
+  "start": 14.689,
+  "end": 20.867,
+  "words": [
+   [
+    14.689,
+    "Unki"
+   ],
+   [
+    15.057,
+    "kathor"
+   ],
+   [
+    15.425,
+    "tapasya"
+   ],
+   [
+    15.866,
+    "se"
+   ],
+   [
+    16.087,
+    "Shiv"
+   ],
+   [
+    16.381,
+    "ji"
+   ],
+   [
+    16.602,
+    "prasann"
+   ],
+   [
+    17.116,
+    "hue,"
+   ],
+   [
+    17.778,
+    "aur"
+   ],
+   [
+    18.072,
+    "bole..."
+   ],
+   [
+    18.734,
+    "main"
+   ],
+   [
+    18.955,
+    "swayam"
+   ],
+   [
+    19.323,
+    "tumhara"
+   ],
+   [
+    19.764,
+    "putra"
+   ],
+   [
+    20.132,
+    "banoonga."
+   ]
+  ],
+  "rom": "Unki kathor tapasya se Shiv ji prasann hue, aur bole... main swayam tumhara putra banoonga."
+ },
+ {
+  "id": "05",
+  "spk": "N",
+  "shot": "yagya",
+  "start": 21.007,
+  "end": 26.175,
+  "words": [
+   [
+    21.007,
+    "Yagya"
+   ],
+   [
+    21.366,
+    "ki"
+   ],
+   [
+    21.581,
+    "agni"
+   ],
+   [
+    21.94,
+    "se"
+   ],
+   [
+    22.156,
+    "ek"
+   ],
+   [
+    22.443,
+    "tejasvi"
+   ],
+   [
+    22.873,
+    "baalak"
+   ],
+   [
+    23.232,
+    "prakat"
+   ],
+   [
+    23.663,
+    "hua..."
+   ],
+   [
+    24.309,
+    "naam"
+   ],
+   [
+    24.596,
+    "rakha"
+   ],
+   [
+    24.883,
+    "gaya,"
+   ],
+   [
+    25.529,
+    "Nandi."
+   ]
+  ],
+  "rom": "Yagya ki agni se ek tejasvi baalak prakat hua... naam rakha gaya, Nandi."
+ },
+ {
+  "id": "06",
+  "spk": "N",
+  "shot": "prophecy",
+  "start": 26.315,
+  "end": 30.541,
+  "words": [
+   [
+    26.315,
+    "Par"
+   ],
+   [
+    26.55,
+    "ek"
+   ],
+   [
+    26.785,
+    "din"
+   ],
+   [
+    27.019,
+    "do"
+   ],
+   [
+    27.195,
+    "rishi"
+   ],
+   [
+    27.43,
+    "aaye,"
+   ],
+   [
+    27.959,
+    "aur"
+   ],
+   [
+    28.193,
+    "bole..."
+   ],
+   [
+    28.722,
+    "ye"
+   ],
+   [
+    28.898,
+    "baalak"
+   ],
+   [
+    29.191,
+    "sirf"
+   ],
+   [
+    29.485,
+    "aath"
+   ],
+   [
+    29.719,
+    "saal"
+   ],
+   [
+    29.954,
+    "jiyega."
+   ]
+  ],
+  "rom": "Par ek din do rishi aaye, aur bole... ye baalak sirf aath saal jiyega."
+ },
+ {
+  "id": "07",
+  "spk": "N",
+  "shot": "river",
+  "start": 30.681,
+  "end": 35.541,
+  "words": [
+   [
+    30.681,
+    "Nandi"
+   ],
+   [
+    30.937,
+    "dare"
+   ],
+   [
+    31.193,
+    "nahi."
+   ],
+   [
+    31.768,
+    "Raat"
+   ],
+   [
+    32.024,
+    "bhar"
+   ],
+   [
+    32.28,
+    "nadi"
+   ],
+   [
+    32.536,
+    "kinaare"
+   ],
+   [
+    32.855,
+    "baithkar,"
+   ],
+   [
+    33.559,
+    "woh"
+   ],
+   [
+    33.75,
+    "Shiv"
+   ],
+   [
+    34.006,
+    "ji"
+   ],
+   [
+    34.198,
+    "ka"
+   ],
+   [
+    34.39,
+    "jaap"
+   ],
+   [
+    34.646,
+    "karte"
+   ],
+   [
+    34.965,
+    "rahe."
+   ]
+  ],
+  "rom": "Nandi dare nahi. Raat bhar nadi kinaare baithkar, woh Shiv ji ka jaap karte rahe."
+ },
+ {
+  "id": "08",
+  "spk": "NANDI",
+  "shot": "plea",
+  "start": 35.681,
+  "end": 38.446,
+  "words": [
+   [
+    35.681,
+    "Mahadev,"
+   ],
+   [
+    36.423,
+    "mujhe"
+   ],
+   [
+    36.693,
+    "bas"
+   ],
+   [
+    36.962,
+    "aapke"
+   ],
+   [
+    37.3,
+    "paas"
+   ],
+   [
+    37.57,
+    "rehna"
+   ],
+   [
+    37.907,
+    "hai."
+   ]
+  ],
+  "rom": "Mahadev, mujhe bas aapke paas rehna hai."
+ },
+ {
+  "id": "09",
+  "spk": "SHIVA",
+  "shot": "shiva_appear",
+  "start": 38.586,
+  "end": 42.495,
+  "words": [
+   [
+    38.586,
+    "Nandi,"
+   ],
+   [
+    39.154,
+    "tumhe"
+   ],
+   [
+    39.469,
+    "koi"
+   ],
+   [
+    39.721,
+    "nahi"
+   ],
+   [
+    39.973,
+    "chhoo"
+   ],
+   [
+    40.162,
+    "sakta."
+   ],
+   [
+    40.793,
+    "Tum"
+   ],
+   [
+    41.045,
+    "hamesha"
+   ],
+   [
+    41.36,
+    "mere"
+   ],
+   [
+    41.612,
+    "saath"
+   ],
+   [
+    41.864,
+    "rahoge."
+   ]
+  ],
+  "rom": "Nandi, tumhe koi nahi chhoo sakta. Tum hamesha mere saath rahoge."
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "transform",
+  "start": 42.635,
+  "end": 47.671,
+  "words": [
+   [
+    42.635,
+    "Shiv"
+   ],
+   [
+    42.88,
+    "ji"
+   ],
+   [
+    43.065,
+    "ne"
+   ],
+   [
+    43.249,
+    "apna"
+   ],
+   [
+    43.556,
+    "haar"
+   ],
+   [
+    43.802,
+    "pehnaaya..."
+   ],
+   [
+    44.477,
+    "aur"
+   ],
+   [
+    44.723,
+    "Nandi"
+   ],
+   [
+    44.969,
+    "ban"
+   ],
+   [
+    45.214,
+    "gaye,"
+   ],
+   [
+    45.767,
+    "unke"
+   ],
+   [
+    46.074,
+    "vahan"
+   ],
+   [
+    46.381,
+    "aur"
+   ],
+   [
+    46.627,
+    "ganon"
+   ],
+   [
+    46.873,
+    "ke"
+   ],
+   [
+    47.057,
+    "swami."
+   ]
+  ],
+  "rom": "Shiv ji ne apna haar pehnaaya... aur Nandi ban gaye, unke vahan aur ganon ke swami."
+ },
+ {
+  "id": "11",
+  "spk": "N",
+  "shot": "facing",
+  "start": 47.811,
+  "end": 53.072,
+  "words": [
+   [
+    47.811,
+    "Tab"
+   ],
+   [
+    48.081,
+    "se"
+   ],
+   [
+    48.283,
+    "Nandi"
+   ],
+   [
+    48.553,
+    "har"
+   ],
+   [
+    48.823,
+    "Shiv"
+   ],
+   [
+    49.092,
+    "mandir"
+   ],
+   [
+    49.43,
+    "mein,"
+   ],
+   [
+    49.969,
+    "darwaaze"
+   ],
+   [
+    50.374,
+    "par"
+   ],
+   [
+    50.644,
+    "baithe"
+   ],
+   [
+    50.914,
+    "hain..."
+   ],
+   [
+    51.453,
+    "aankhen"
+   ],
+   [
+    51.723,
+    "sirf"
+   ],
+   [
+    52.06,
+    "Mahadev"
+   ],
+   [
+    52.465,
+    "par."
+   ]
+  ],
+  "rom": "Tab se Nandi har Shiv mandir mein, darwaaze par baithe hain... aankhen sirf Mahadev par."
+ },
+ {
+  "id": "12",
+  "spk": "N",
+  "shot": "dhyan",
+  "start": 53.212,
+  "end": 57.94,
+  "words": [
+   [
+    53.212,
+    "Kehte"
+   ],
+   [
+    53.511,
+    "hain,"
+   ],
+   [
+    53.99,
+    "jab"
+   ],
+   [
+    54.229,
+    "Shiv"
+   ],
+   [
+    54.469,
+    "ji"
+   ],
+   [
+    54.648,
+    "gehre"
+   ],
+   [
+    54.948,
+    "dhyaan"
+   ],
+   [
+    55.247,
+    "mein"
+   ],
+   [
+    55.426,
+    "hote"
+   ],
+   [
+    55.666,
+    "hain,"
+   ],
+   [
+    56.145,
+    "toh"
+   ],
+   [
+    56.324,
+    "koi"
+   ],
+   [
+    56.564,
+    "unhe"
+   ],
+   [
+    56.863,
+    "jaga"
+   ],
+   [
+    57.102,
+    "nahi"
+   ],
+   [
+    57.342,
+    "sakta."
+   ]
+  ],
+  "rom": "Kehte hain, jab Shiv ji gehre dhyaan mein hote hain, toh koi unhe jaga nahi sakta."
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "devas",
+  "start": 58.08,
+  "end": 64.668,
+  "words": [
+   [
+    58.08,
+    "Tab"
+   ],
+   [
+    58.346,
+    "devta"
+   ],
+   [
+    58.679,
+    "bhi"
+   ],
+   [
+    58.879,
+    "apni"
+   ],
+   [
+    59.211,
+    "baat"
+   ],
+   [
+    59.478,
+    "Nandi"
+   ],
+   [
+    59.744,
+    "ji"
+   ],
+   [
+    59.943,
+    "ko"
+   ],
+   [
+    60.143,
+    "sunaate"
+   ],
+   [
+    60.476,
+    "the..."
+   ],
+   [
+    61.008,
+    "aur"
+   ],
+   [
+    61.274,
+    "Nandi,"
+   ],
+   [
+    61.873,
+    "dhyaan"
+   ],
+   [
+    62.206,
+    "khulte"
+   ],
+   [
+    62.538,
+    "hi,"
+   ],
+   [
+    63.071,
+    "Mahadev"
+   ],
+   [
+    63.47,
+    "tak"
+   ],
+   [
+    63.736,
+    "pahuncha"
+   ],
+   [
+    64.069,
+    "dete."
+   ]
+  ],
+  "rom": "Tab devta bhi apni baat Nandi ji ko sunaate the... aur Nandi, dhyaan khulte hi, Mahadev tak pahuncha dete."
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "today",
+  "start": 64.808,
+  "end": 70.387,
+  "words": [
+   [
+    64.808,
+    "Manyata"
+   ],
+   [
+    65.248,
+    "hai,"
+   ],
+   [
+    65.836,
+    "isiliye"
+   ],
+   [
+    66.276,
+    "aaj"
+   ],
+   [
+    66.57,
+    "bhi"
+   ],
+   [
+    66.79,
+    "bhakt,"
+   ],
+   [
+    67.524,
+    "Nandi"
+   ],
+   [
+    67.818,
+    "ke"
+   ],
+   [
+    68.038,
+    "kaan"
+   ],
+   [
+    68.332,
+    "mein"
+   ],
+   [
+    68.552,
+    "apni"
+   ],
+   [
+    68.919,
+    "manokaamna"
+   ],
+   [
+    69.433,
+    "kehte"
+   ],
+   [
+    69.8,
+    "hain."
+   ]
+  ],
+  "rom": "Manyata hai, isiliye aaj bhi bhakt, Nandi ke kaan mein apni manokaamna kehte hain."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "aarti",
+  "start": 70.527,
+  "end": 76.112,
+  "words": [
+   [
+    70.527,
+    "Shaam"
+   ],
+   [
+    70.784,
+    "ki"
+   ],
+   [
+    70.977,
+    "aarti"
+   ],
+   [
+    71.298,
+    "mein"
+   ],
+   [
+    71.49,
+    "diye"
+   ],
+   [
+    71.747,
+    "jalte"
+   ],
+   [
+    72.068,
+    "hain..."
+   ],
+   [
+    72.582,
+    "aur"
+   ],
+   [
+    72.838,
+    "har"
+   ],
+   [
+    73.095,
+    "ichha,"
+   ],
+   [
+    73.737,
+    "Nandi"
+   ],
+   [
+    73.994,
+    "se"
+   ],
+   [
+    74.187,
+    "hokar,"
+   ],
+   [
+    74.829,
+    "Shiv"
+   ],
+   [
+    75.085,
+    "tak"
+   ],
+   [
+    75.342,
+    "jaati"
+   ],
+   [
+    75.599,
+    "hai."
+   ]
+  ],
+  "rom": "Shaam ki aarti mein diye jalte hain... aur har ichha, Nandi se hokar, Shiv tak jaati hai."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "newyear",
+  "start": 76.252,
+  "end": 80.69,
+  "words": [
+   [
+    76.252,
+    "Toh"
+   ],
+   [
+    76.46,
+    "naye"
+   ],
+   [
+    76.738,
+    "saal"
+   ],
+   [
+    77.015,
+    "ki"
+   ],
+   [
+    77.223,
+    "pehli"
+   ],
+   [
+    77.57,
+    "subah..."
+   ],
+   [
+    78.263,
+    "aap"
+   ],
+   [
+    78.541,
+    "Nandi"
+   ],
+   [
+    78.818,
+    "ji"
+   ],
+   [
+    79.026,
+    "ke"
+   ],
+   [
+    79.234,
+    "kaan"
+   ],
+   [
+    79.511,
+    "mein"
+   ],
+   [
+    79.719,
+    "kya"
+   ],
+   [
+    79.997,
+    "kahoge?"
+   ]
+  ],
+  "rom": "Toh naye saal ki pehli subah... aap Nandi ji ke kaan mein kya kahoge?"
+ },
+ {
+  "id": "17",
+  "spk": "N",
+  "shot": "cta",
+  "start": 80.865,
+  "end": 86.646,
+  "words": [
+   [
+    80.865,
+    "Ye"
+   ],
+   [
+    81.077,
+    "reel"
+   ],
+   [
+    81.359,
+    "us"
+   ],
+   [
+    81.641,
+    "dost"
+   ],
+   [
+    81.993,
+    "ko"
+   ],
+   [
+    82.205,
+    "bhejo,"
+   ],
+   [
+    82.839,
+    "jiske"
+   ],
+   [
+    83.192,
+    "saath"
+   ],
+   [
+    83.474,
+    "naye"
+   ],
+   [
+    83.756,
+    "saal"
+   ],
+   [
+    84.038,
+    "ki"
+   ],
+   [
+    84.249,
+    "wish"
+   ],
+   [
+    84.531,
+    "maangni"
+   ],
+   [
+    84.884,
+    "hai..."
+   ],
+   [
+    85.448,
+    "aur"
+   ],
+   [
+    85.73,
+    "follow"
+   ],
+   [
+    86.012,
+    "karo!"
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo, jiske saath naye saal ki wish maangni hai... aur follow karo!"
+ }
+]
