@@ -223,10 +223,12 @@ def bg(kind="dots", c1=(255, 200, 170), c2=(255, 236, 214)):
                 if (x // 60 + y // 60) % 2: d.rectangle((x, y, x + 60, y + 60), fill=tuple(max(0, v - 14) for v in c2))
     return img
 
-def headline(fr, text, cx, y, size=96, fill=(255, 255, 255), stroke=(28, 22, 20), sw=8, k=1.0, maxw=900):
+def headline(fr, text, cx, y, size=96, fill=(255, 255, 255), stroke=(28, 22, 20), sw=8, k=1.0, maxw=900, font=None):
+    """font: optional size -> ImageFont factory (default Bangers; use Inter Black when the text has digits like 7, which Bangers draws like a 1)."""
     if k <= .02: return
-    f = BANG(size)
-    while fr.d.textlength(text, font=f) > maxw and size > 40: size -= 4; f = BANG(size)
+    mk = font or BANG
+    f = mk(size)
+    while fr.d.textlength(text, font=f) > maxw and size > 40: size -= 4; f = mk(size)
     yy = y + (1 - eback(k)) * 40
     return fr.text((cx, yy), text, f, fill, anchor="ma", stroke=sw, stroke_fill=stroke)
 
