@@ -39,7 +39,26 @@ def hoot():
     return x
 def clink():
     d=.6;t=t_(d);return ((np.sin(2*np.pi*2350*t)+.6*np.sin(2*np.pi*3720*t))*np.exp(-t*11)*.22).astype('float32')
-FX=dict(static=static,creak=creak,flap=flap,hoot=hoot,clink=clink,fan=fan,powerdown=powerdown,powerup=powerup,match=match,splash=splash,swish=swish,wipe=wipe,shimmer=shimmer,pop=pop,thud=lambda:A.kick(.6))
+def tring(): # cycle-rickshaw bell
+    d=.7;t=t_(d);return (sum(np.sin(2*np.pi*f*t)*a for f,a in((2100,1),(3170,.6),(4420,.3)))*np.exp(-t*5)*(.55+.45*np.sin(2*np.pi*17*t))*.2).astype('float32')
+def clunk(): # cassette going into the machine
+    x=np.zeros(int(SR*.3),'float32')
+    for a,v in((0,.7),(.09,1)):A.place(x,bp(ns(.12),180,1900)*np.exp(-t_(.12)*45).astype('float32')*v,a)
+    return x
+def seeti(): # joyful two-finger whistle
+    d=.75;t=t_(d);f=1500+900*np.sin(np.pi*np.minimum(1,t/.5))+30*np.sin(2*np.pi*24*t);return (np.sin(2*np.pi*np.cumsum(f)/SR)*np.sin(np.pi*t/d)**.7*.22).astype('float32')
+def crackle(): # peanut shells
+    x=np.zeros(int(SR*.7),'float32')
+    for a in(0,.05,.17,.21,.36,.44):A.place(x,bp(ns(.03),1500,6500)*np.exp(-t_(.03)*120).astype('float32')*1.1,a)
+    return x
+def snore():
+    d=1.;t=t_(d);e=np.sin(np.pi*t/d)**2;return (bp(ns(d),90,900)*(.5+.5*np.sign(np.sin(2*np.pi*(26+8*t)*t)))*e*.9+np.sin(2*np.pi*95*t)*e*.12).astype('float32')
+def birds():
+    x=np.zeros(int(SR*1.6),'float32')
+    for a in(0,.16,.32,.9,1.06):
+        t=t_(.12);A.place(x,(np.sin(2*np.pi*np.cumsum(2900+1300*np.sin(np.pi*t/.12))/SR)*np.sin(np.pi*t/.12)*.2).astype('float32'),a)
+    return x
+FX=dict(tring=tring,clunk=clunk,seeti=seeti,crackle=crackle,snore=snore,birds=birds,static=static,creak=creak,flap=flap,hoot=hoot,clink=clink,fan=fan,powerdown=powerdown,powerup=powerup,match=match,splash=splash,swish=swish,wipe=wipe,shimmer=shimmer,pop=pop,thud=lambda:A.kick(.6))
 fx=np.zeros(N+SR,'float32')
 for k,t,v in S.SFX(T,E):A.place(fx,FX[k]()*v,t)
 for l in TL['lines'][1:]:A.place(fx,wipe()*.35,l['start']-.24)
