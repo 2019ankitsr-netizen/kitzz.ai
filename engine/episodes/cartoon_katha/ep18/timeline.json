@@ -1,0 +1,1060 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 4.844,
+  "words": [
+   [
+    0.25,
+    "Shivling"
+   ],
+   [
+    0.633,
+    "par"
+   ],
+   [
+    0.888,
+    "jal"
+   ],
+   [
+    1.143,
+    "kyun"
+   ],
+   [
+    1.398,
+    "chadhaate"
+   ],
+   [
+    1.718,
+    "hain?"
+   ],
+   [
+    2.228,
+    "Somvaar"
+   ],
+   [
+    2.611,
+    "ko,"
+   ],
+   [
+    3.121,
+    "Sawan"
+   ],
+   [
+    3.44,
+    "mein..."
+   ],
+   [
+    3.951,
+    "aakhir"
+   ],
+   [
+    4.27,
+    "kyun?"
+   ]
+  ],
+  "rom": "Shivling par jal kyun chadhaate hain? Somvaar ko, Sawan mein... aakhir kyun?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 4.949,
+  "end": 8.842,
+  "words": [
+   [
+    4.949,
+    "Kyunki"
+   ],
+   [
+    5.273,
+    "ek"
+   ],
+   [
+    5.533,
+    "baar,"
+   ],
+   [
+    6.117,
+    "Shiv"
+   ],
+   [
+    6.377,
+    "ji"
+   ],
+   [
+    6.571,
+    "ne"
+   ],
+   [
+    6.766,
+    "poori"
+   ],
+   [
+    7.025,
+    "duniya"
+   ],
+   [
+    7.35,
+    "ka"
+   ],
+   [
+    7.545,
+    "zeher"
+   ],
+   [
+    7.869,
+    "pee"
+   ],
+   [
+    8.064,
+    "liya"
+   ],
+   [
+    8.323,
+    "tha!"
+   ]
+  ],
+  "rom": "Kyunki ek baar, Shiv ji ne poori duniya ka zeher pee liya tha!"
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "manthan",
+  "start": 8.982,
+  "end": 13.908,
+  "words": [
+   [
+    8.982,
+    "Katha"
+   ],
+   [
+    9.242,
+    "ke"
+   ],
+   [
+    9.436,
+    "anusaar,"
+   ],
+   [
+    10.149,
+    "devta"
+   ],
+   [
+    10.473,
+    "aur"
+   ],
+   [
+    10.732,
+    "asur,"
+   ],
+   [
+    11.381,
+    "amrit"
+   ],
+   [
+    11.705,
+    "ke"
+   ],
+   [
+    11.899,
+    "liye"
+   ],
+   [
+    12.158,
+    "samudra"
+   ],
+   [
+    12.547,
+    "manthan"
+   ],
+   [
+    12.871,
+    "kar"
+   ],
+   [
+    13.131,
+    "rahe"
+   ],
+   [
+    13.39,
+    "the."
+   ]
+  ],
+  "rom": "Katha ke anusaar, devta aur asur, amrit ke liye samudra manthan kar rahe the."
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "vasuki",
+  "start": 14.048,
+  "end": 17.58,
+  "words": [
+   [
+    14.048,
+    "Mandar"
+   ],
+   [
+    14.388,
+    "parvat"
+   ],
+   [
+    14.795,
+    "bana"
+   ],
+   [
+    15.067,
+    "mathaani,"
+   ],
+   [
+    15.746,
+    "aur"
+   ],
+   [
+    16.018,
+    "Vasuki"
+   ],
+   [
+    16.357,
+    "naag"
+   ],
+   [
+    16.629,
+    "bane"
+   ],
+   [
+    16.901,
+    "rassi."
+   ]
+  ],
+  "rom": "Mandar parvat bana mathaani, aur Vasuki naag bane rassi."
+ },
+ {
+  "id": "05",
+  "spk": "N",
+  "shot": "poison",
+  "start": 17.72,
+  "end": 23.076,
+  "words": [
+   [
+    17.72,
+    "Par"
+   ],
+   [
+    17.972,
+    "amrit"
+   ],
+   [
+    18.287,
+    "se"
+   ],
+   [
+    18.476,
+    "pehle"
+   ],
+   [
+    18.791,
+    "nikla..."
+   ],
+   [
+    19.421,
+    "Halahal!"
+   ],
+   [
+    20.114,
+    "Aisa"
+   ],
+   [
+    20.366,
+    "zeher,"
+   ],
+   [
+    20.997,
+    "jiski"
+   ],
+   [
+    21.312,
+    "bhaap"
+   ],
+   [
+    21.564,
+    "se"
+   ],
+   [
+    21.753,
+    "hi"
+   ],
+   [
+    21.942,
+    "sab"
+   ],
+   [
+    22.194,
+    "jalne"
+   ],
+   [
+    22.509,
+    "lage."
+   ]
+  ],
+  "rom": "Par amrit se pehle nikla... Halahal! Aisa zeher, jiski bhaap se hi sab jalne lage."
+ },
+ {
+  "id": "06",
+  "spk": "N",
+  "shot": "panic",
+  "start": 23.216,
+  "end": 28.01,
+  "words": [
+   [
+    23.216,
+    "Ped"
+   ],
+   [
+    23.498,
+    "sookhne"
+   ],
+   [
+    23.851,
+    "lage,"
+   ],
+   [
+    24.485,
+    "nadiyaan"
+   ],
+   [
+    24.838,
+    "ubalne"
+   ],
+   [
+    25.261,
+    "lagin,"
+   ],
+   [
+    25.895,
+    "aur"
+   ],
+   [
+    26.177,
+    "devta"
+   ],
+   [
+    26.53,
+    "bhaage"
+   ],
+   [
+    26.812,
+    "Kailash"
+   ],
+   [
+    27.164,
+    "ki"
+   ],
+   [
+    27.376,
+    "or."
+   ]
+  ],
+  "rom": "Ped sookhne lage, nadiyaan ubalne lagin, aur devta bhaage Kailash ki or."
+ },
+ {
+  "id": "07",
+  "spk": "DEVA",
+  "shot": "plea",
+  "start": 28.15,
+  "end": 31.41,
+  "words": [
+   [
+    28.15,
+    "Mahadev,"
+   ],
+   [
+    28.791,
+    "bachaiye!"
+   ],
+   [
+    29.431,
+    "Ye"
+   ],
+   [
+    29.605,
+    "zeher"
+   ],
+   [
+    29.896,
+    "sab"
+   ],
+   [
+    30.129,
+    "kuch"
+   ],
+   [
+    30.362,
+    "khatam"
+   ],
+   [
+    30.653,
+    "kar"
+   ],
+   [
+    30.886,
+    "dega!"
+   ]
+  ],
+  "rom": "Mahadev, bachaiye! Ye zeher sab kuch khatam kar dega!"
+ },
+ {
+  "id": "08",
+  "spk": "SHIVA",
+  "shot": "shiva_says",
+  "start": 31.55,
+  "end": 34.276,
+  "words": [
+   [
+    31.55,
+    "Daro"
+   ],
+   [
+    31.792,
+    "mat."
+   ],
+   [
+    32.337,
+    "Ye"
+   ],
+   [
+    32.519,
+    "vish,"
+   ],
+   [
+    33.064,
+    "main"
+   ],
+   [
+    33.246,
+    "swayam"
+   ],
+   [
+    33.549,
+    "pee"
+   ],
+   [
+    33.731,
+    "loonga."
+   ]
+  ],
+  "rom": "Daro mat. Ye vish, main swayam pee loonga."
+ },
+ {
+  "id": "09",
+  "spk": "N",
+  "shot": "drink",
+  "start": 34.416,
+  "end": 38.004,
+  "words": [
+   [
+    34.416,
+    "Aur"
+   ],
+   [
+    34.677,
+    "Shiv"
+   ],
+   [
+    34.938,
+    "ji"
+   ],
+   [
+    35.134,
+    "ne"
+   ],
+   [
+    35.329,
+    "poora"
+   ],
+   [
+    35.59,
+    "Halahal,"
+   ],
+   [
+    36.308,
+    "ek"
+   ],
+   [
+    36.569,
+    "hi"
+   ],
+   [
+    36.764,
+    "baar"
+   ],
+   [
+    37.025,
+    "mein"
+   ],
+   [
+    37.221,
+    "pee"
+   ],
+   [
+    37.417,
+    "liya."
+   ]
+  ],
+  "rom": "Aur Shiv ji ne poora Halahal, ek hi baar mein pee liya."
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "parvati",
+  "start": 38.144,
+  "end": 42.988,
+  "words": [
+   [
+    38.144,
+    "Tabhi"
+   ],
+   [
+    38.446,
+    "Mata"
+   ],
+   [
+    38.749,
+    "Parvati"
+   ],
+   [
+    39.203,
+    "ne"
+   ],
+   [
+    39.431,
+    "unka"
+   ],
+   [
+    39.809,
+    "gala"
+   ],
+   [
+    40.112,
+    "thaam"
+   ],
+   [
+    40.415,
+    "liya,"
+   ],
+   [
+    41.096,
+    "taaki"
+   ],
+   [
+    41.399,
+    "zeher"
+   ],
+   [
+    41.777,
+    "neeche"
+   ],
+   [
+    42.08,
+    "na"
+   ],
+   [
+    42.307,
+    "jaaye."
+   ]
+  ],
+  "rom": "Tabhi Mata Parvati ne unka gala thaam liya, taaki zeher neeche na jaaye."
+ },
+ {
+  "id": "11",
+  "spk": "N",
+  "shot": "neelkanth",
+  "start": 43.128,
+  "end": 48.547,
+  "words": [
+   [
+    43.128,
+    "Zeher"
+   ],
+   [
+    43.459,
+    "gale"
+   ],
+   [
+    43.723,
+    "mein"
+   ],
+   [
+    43.921,
+    "hi"
+   ],
+   [
+    44.119,
+    "ruk"
+   ],
+   [
+    44.384,
+    "gaya,"
+   ],
+   [
+    44.978,
+    "aur"
+   ],
+   [
+    45.243,
+    "gala"
+   ],
+   [
+    45.507,
+    "ho"
+   ],
+   [
+    45.705,
+    "gaya"
+   ],
+   [
+    45.97,
+    "neela..."
+   ],
+   [
+    46.564,
+    "isiliye"
+   ],
+   [
+    46.961,
+    "naam"
+   ],
+   [
+    47.225,
+    "pada,"
+   ],
+   [
+    47.82,
+    "Neelkanth."
+   ]
+  ],
+  "rom": "Zeher gale mein hi ruk gaya, aur gala ho gaya neela... isiliye naam pada, Neelkanth."
+ },
+ {
+  "id": "12",
+  "spk": "N",
+  "shot": "heat",
+  "start": 48.687,
+  "end": 52.781,
+  "words": [
+   [
+    48.687,
+    "Par"
+   ],
+   [
+    48.935,
+    "us"
+   ],
+   [
+    49.183,
+    "vish"
+   ],
+   [
+    49.431,
+    "ki"
+   ],
+   [
+    49.617,
+    "jalan"
+   ],
+   [
+    49.927,
+    "bahut"
+   ],
+   [
+    50.237,
+    "tez"
+   ],
+   [
+    50.485,
+    "thi."
+   ],
+   [
+    50.982,
+    "Shiv"
+   ],
+   [
+    51.23,
+    "ji"
+   ],
+   [
+    51.416,
+    "ka"
+   ],
+   [
+    51.602,
+    "shareer"
+   ],
+   [
+    51.912,
+    "tapne"
+   ],
+   [
+    52.222,
+    "laga."
+   ]
+  ],
+  "rom": "Par us vish ki jalan bahut tez thi. Shiv ji ka shareer tapne laga."
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "cooling",
+  "start": 52.921,
+  "end": 57.806,
+  "words": [
+   [
+    52.921,
+    "Manyata"
+   ],
+   [
+    53.301,
+    "hai,"
+   ],
+   [
+    53.809,
+    "tab"
+   ],
+   [
+    54.063,
+    "devtaon"
+   ],
+   [
+    54.443,
+    "ne"
+   ],
+   [
+    54.634,
+    "un"
+   ],
+   [
+    54.887,
+    "par"
+   ],
+   [
+    55.141,
+    "thanda"
+   ],
+   [
+    55.395,
+    "jal"
+   ],
+   [
+    55.649,
+    "chadhaya,"
+   ],
+   [
+    56.283,
+    "aur"
+   ],
+   [
+    56.537,
+    "Ganga"
+   ],
+   [
+    56.791,
+    "ki"
+   ],
+   [
+    56.981,
+    "dhaara"
+   ],
+   [
+    57.235,
+    "bahi."
+   ]
+  ],
+  "rom": "Manyata hai, tab devtaon ne un par thanda jal chadhaya, aur Ganga ki dhaara bahi."
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "today",
+  "start": 57.946,
+  "end": 62.984,
+  "words": [
+   [
+    57.946,
+    "Isiliye"
+   ],
+   [
+    58.324,
+    "aaj"
+   ],
+   [
+    58.575,
+    "bhi,"
+   ],
+   [
+    59.079,
+    "Shivling"
+   ],
+   [
+    59.457,
+    "par"
+   ],
+   [
+    59.709,
+    "jal"
+   ],
+   [
+    59.961,
+    "aur"
+   ],
+   [
+    60.213,
+    "doodh"
+   ],
+   [
+    60.465,
+    "chadhaate"
+   ],
+   [
+    60.78,
+    "hain..."
+   ],
+   [
+    61.284,
+    "unhe"
+   ],
+   [
+    61.599,
+    "sheetalta"
+   ],
+   [
+    61.976,
+    "dene"
+   ],
+   [
+    62.228,
+    "ke"
+   ],
+   [
+    62.417,
+    "liye."
+   ]
+  ],
+  "rom": "Isiliye aaj bhi, Shivling par jal aur doodh chadhaate hain... unhe sheetalta dene ke liye."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "sawan",
+  "start": 63.124,
+  "end": 69.362,
+  "words": [
+   [
+    63.124,
+    "Kehte"
+   ],
+   [
+    63.475,
+    "hain,"
+   ],
+   [
+    64.035,
+    "manthan"
+   ],
+   [
+    64.386,
+    "Sawan"
+   ],
+   [
+    64.736,
+    "mein"
+   ],
+   [
+    64.947,
+    "hua"
+   ],
+   [
+    65.227,
+    "tha."
+   ],
+   [
+    65.788,
+    "Isliye"
+   ],
+   [
+    66.208,
+    "Sawan"
+   ],
+   [
+    66.559,
+    "mein,"
+   ],
+   [
+    67.119,
+    "jal"
+   ],
+   [
+    67.4,
+    "abhishek"
+   ],
+   [
+    67.82,
+    "ka"
+   ],
+   [
+    68.031,
+    "itna"
+   ],
+   [
+    68.381,
+    "mahatva"
+   ],
+   [
+    68.802,
+    "hai."
+   ]
+  ],
+  "rom": "Kehte hain, manthan Sawan mein hua tha. Isliye Sawan mein, jal abhishek ka itna mahatva hai."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "thanks",
+  "start": 69.502,
+  "end": 74.261,
+  "words": [
+   [
+    69.502,
+    "Toh"
+   ],
+   [
+    69.681,
+    "agli"
+   ],
+   [
+    69.978,
+    "baar"
+   ],
+   [
+    70.216,
+    "jab"
+   ],
+   [
+    70.454,
+    "jal"
+   ],
+   [
+    70.692,
+    "chadhaao..."
+   ],
+   [
+    71.287,
+    "yaad"
+   ],
+   [
+    71.525,
+    "rakhna,"
+   ],
+   [
+    72.12,
+    "ye"
+   ],
+   [
+    72.298,
+    "dhanyavaad"
+   ],
+   [
+    72.715,
+    "hai,"
+   ],
+   [
+    73.191,
+    "duniya"
+   ],
+   [
+    73.488,
+    "bachaane"
+   ],
+   [
+    73.786,
+    "ka."
+   ]
+  ],
+  "rom": "Toh agli baar jab jal chadhaao... yaad rakhna, ye dhanyavaad hai, duniya bachaane ka."
+ },
+ {
+  "id": "17",
+  "spk": "N",
+  "shot": "cta",
+  "start": 74.436,
+  "end": 79.985,
+  "words": [
+   [
+    74.436,
+    "Ye"
+   ],
+   [
+    74.647,
+    "reel"
+   ],
+   [
+    74.928,
+    "us"
+   ],
+   [
+    75.209,
+    "dost"
+   ],
+   [
+    75.56,
+    "ko"
+   ],
+   [
+    75.771,
+    "bhejo,"
+   ],
+   [
+    76.403,
+    "jo"
+   ],
+   [
+    76.614,
+    "har"
+   ],
+   [
+    76.894,
+    "Somvaar"
+   ],
+   [
+    77.316,
+    "Shiv"
+   ],
+   [
+    77.597,
+    "mandir"
+   ],
+   [
+    77.948,
+    "jaata"
+   ],
+   [
+    78.229,
+    "hai..."
+   ],
+   [
+    78.791,
+    "aur"
+   ],
+   [
+    79.072,
+    "follow"
+   ],
+   [
+    79.352,
+    "karo!"
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo, jo har Somvaar Shiv mandir jaata hai... aur follow karo!"
+ }
+]
