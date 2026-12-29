@@ -16,6 +16,8 @@ Posts Tue/Thu/Sat/Sun 9:11 PM IST. Drive queue `1u1LtmfLs9m01PS31DlQOVJ_CoVoOzPg
 - `../light_chali_gayi/kit.js` (import as `/lcg/kit.js`): people, primitives, camera helpers.
 - `sets/`: `fort.js` (fort, signboard, banyan, bats, boulder, ghost, tantrik, princess), `map.js` (india, at(lat,lon), route, train, palm, teaRows, temple, label),
   `village.js` (village().time(0 day..1 dusk), hut, tree, lauki, hen, buffalo, chacha, pumpkin, axe, handi), `body.js` (stage, glassHead, macro tongue, molecule, casein, mirchi, face()),
+  `sunrise.js` (toyClock/clockPost .set(hours), toySun, dong() mountain village .set(day, t, sunX, sunY, dusk), kutch() salt desert at night, camel, teaGarden, twoClocks, pin,
+  dayNight(root) .set(x) = moving day/night line on the map; labels at the map edge must be shifted inward),
   `kadhai.js` (kitchen lighting, kadhai, oil, bubbles, jalebi, cone, jhara). Add new sets or props as new exports; never change existing ones, so old episodes still render.
 - `sets/india.json`: Survey of India boundary via DataMeet (CC BY 4.0). ALWAYS use this file for India's outline, never another map. Credit "Map data: DataMeet (CC BY 4.0)" in every naksha caption.
 - `<ep>/script.py` + `<ep>/scene.js`: copy the newest episode of the SAME series.
