@@ -58,10 +58,18 @@ def birds():
     for a in(0,.16,.32,.9,1.06):
         t=t_(.12);A.place(x,(np.sin(2*np.pi*np.cumsum(2900+1300*np.sin(np.pi*t/.12))/SR)*np.sin(np.pi*t/.12)*.2).astype('float32'),a)
     return x
-FX=dict(tring=tring,clunk=clunk,seeti=seeti,crackle=crackle,snore=snore,birds=birds,static=static,creak=creak,flap=flap,hoot=hoot,clink=clink,fan=fan,powerdown=powerdown,powerup=powerup,match=match,splash=splash,swish=swish,wipe=wipe,shimmer=shimmer,pop=pop,thud=lambda:A.kick(.6))
+def scribble(): # felt pen squeaking on paper
+    d=.7;t=t_(d);return (bp(ns(d),1500,5200)*np.abs(np.sin(2*np.pi*5.5*t))*np.sin(np.pi*t/d)*.32).astype('float32')
+def drip():
+    d=.22;t=t_(d);return (np.sin(2*np.pi*np.cumsum(520+1500*(t/d)**1.6)/SR)*np.exp(-t*16)*.55).astype('float32')
+def shaker(): # glitter jar
+    x=np.zeros(int(SR*.9),'float32')
+    for i in range(5):A.place(x,bp(ns(.09),4200,9500)*np.exp(-t_(.09)*38).astype('float32')*.6,i*.15)
+    return x
+FX=dict(scribble=scribble,drip=drip,shaker=shaker,tring=tring,clunk=clunk,seeti=seeti,crackle=crackle,snore=snore,birds=birds,static=static,creak=creak,flap=flap,hoot=hoot,clink=clink,fan=fan,powerdown=powerdown,powerup=powerup,match=match,splash=splash,swish=swish,wipe=wipe,shimmer=shimmer,pop=pop,thud=lambda:A.kick(.6))
 fx=np.zeros(N+SR,'float32')
 for k,t,v in S.SFX(T,E):A.place(fx,FX[k]()*v,t)
-for l in TL['lines'][1:]:A.place(fx,wipe()*.35,l['start']-.24)
+for l in TL['lines'][1:]:A.place(fx,wipe()*.3,l['start']-.36)
 # crickets after dark
 q0=S.DARK(T,E);c=np.zeros(N+SR,'float32');t=q0+.3
 while t<END-.3:
