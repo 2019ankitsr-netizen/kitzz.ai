@@ -469,3 +469,22 @@ def reflect(c, draw_fn, line_y, T, depth=520, alpha=120, amp=7, band=8, tint=Non
     for i in range(10):   # glints on the ripples
         gy = line_y + 20 + i*depth/11; gx = (i*173 + T*40*(1 if i % 2 else -1)) % (W + 200) - 100
         c.drawLine(gx, gy, gx + 60 + 30*math.sin(i), gy, strokep('#fff2c8', 3, 90))
+
+# ---------------- fire helpers (added for ep19, new names only) ----------------
+def flame_tongue(c, x, y, s, T, seed=0, a=255, glow=True):
+    """one cartoon flame standing on (x, y): orange body, yellow core, flicker + sway, warm glow"""
+    h = (90 + 16*math.sin(T*8 + seed*2.3))*s; w = 34*s; sway = 10*s*math.sin(T*6 + seed)
+    if glow: warm_glow(c, x, y - h*0.4, h*0.95, '#ff8a2a', 90*a/255)
+    def tongue(hh, ww, col, outline):
+        p = skia.Path(); p.moveTo(x, y)
+        p.cubicTo(x - ww*1.25, y - hh*0.3, x - ww*0.35 + sway, y - hh*0.72, x + sway*1.5, y - hh)
+        p.cubicTo(x + ww*0.55 + sway, y - hh*0.62, x + ww*1.25, y - hh*0.3, x, y); p.close()
+        c.drawPath(p, fillp(Color=C(col, a)))
+        if outline: c.drawPath(p, strokep(INK, 3*s + 1, a))
+    tongue(h, w, '#ff6a1a', True); tongue(h*0.62, w*0.6, '#ffd23f', False)
+
+def fire_patch(c, x, y, w, T, n=5, s=1.0, seed=0, a=255):
+    """a row of n flames spread over width w centred at x"""
+    for i in range(n):
+        fx = x - w/2 + (i + 0.5)*w/n
+        flame_tongue(c, fx, y + 6*math.sin(i*1.7), s*(0.75 + 0.35*((i*7 + seed) % 5)/4), T, seed=seed + i, a=a, glow=(i % 2 == 0))

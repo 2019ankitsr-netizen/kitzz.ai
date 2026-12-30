@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 5.851,
+  "words": [
+   [
+    0.25,
+    "Ganesh"
+   ],
+   [
+    0.604,
+    "ji"
+   ],
+   [
+    0.817,
+    "ko"
+   ],
+   [
+    1.03,
+    "doorva"
+   ],
+   [
+    1.384,
+    "ghaas"
+   ],
+   [
+    1.668,
+    "hi"
+   ],
+   [
+    1.881,
+    "kyun"
+   ],
+   [
+    2.164,
+    "chadhaate"
+   ],
+   [
+    2.519,
+    "hain?"
+   ],
+   [
+    3.086,
+    "Aur"
+   ],
+   [
+    3.369,
+    "woh"
+   ],
+   [
+    3.582,
+    "bhi"
+   ],
+   [
+    3.795,
+    "poori"
+   ],
+   [
+    4.078,
+    "ikkees..."
+   ],
+   [
+    4.858,
+    "aakhir"
+   ],
+   [
+    5.213,
+    "kyun?"
+   ]
+  ],
+  "rom": "Ganesh ji ko doorva ghaas hi kyun chadhaate hain? Aur woh bhi poori ikkees... aakhir kyun?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 5.956,
+  "end": 11.424,
+  "words": [
+   [
+    5.956,
+    "Kyunki"
+   ],
+   [
+    6.32,
+    "katha"
+   ],
+   [
+    6.612,
+    "ke"
+   ],
+   [
+    6.831,
+    "anusaar,"
+   ],
+   [
+    7.633,
+    "Ganesh"
+   ],
+   [
+    7.997,
+    "ji"
+   ],
+   [
+    8.216,
+    "ne"
+   ],
+   [
+    8.435,
+    "ek"
+   ],
+   [
+    8.726,
+    "aag"
+   ],
+   [
+    9.018,
+    "waale"
+   ],
+   [
+    9.31,
+    "asur"
+   ],
+   [
+    9.674,
+    "ko"
+   ],
+   [
+    9.893,
+    "poora"
+   ],
+   [
+    10.185,
+    "nigal"
+   ],
+   [
+    10.549,
+    "liya"
+   ],
+   [
+    10.841,
+    "tha!"
+   ]
+  ],
+  "rom": "Kyunki katha ke anusaar, Ganesh ji ne ek aag waale asur ko poora nigal liya tha!"
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "anala",
+  "start": 11.564,
+  "end": 17.057,
+  "words": [
+   [
+    11.564,
+    "Us"
+   ],
+   [
+    11.832,
+    "asur"
+   ],
+   [
+    12.167,
+    "ka"
+   ],
+   [
+    12.368,
+    "naam"
+   ],
+   [
+    12.636,
+    "tha"
+   ],
+   [
+    12.837,
+    "Analasur."
+   ],
+   [
+    13.641,
+    "Uski"
+   ],
+   [
+    13.976,
+    "aankhon"
+   ],
+   [
+    14.243,
+    "se"
+   ],
+   [
+    14.444,
+    "aag"
+   ],
+   [
+    14.712,
+    "nikalti"
+   ],
+   [
+    15.114,
+    "thi,"
+   ],
+   [
+    15.65,
+    "aur"
+   ],
+   [
+    15.918,
+    "saans"
+   ],
+   [
+    16.186,
+    "se"
+   ],
+   [
+    16.387,
+    "lapten."
+   ]
+  ],
+  "rom": "Us asur ka naam tha Analasur. Uski aankhon se aag nikalti thi, aur saans se lapten."
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "burning",
+  "start": 17.197,
+  "end": 22.418,
+  "words": [
+   [
+    17.197,
+    "Jahan"
+   ],
+   [
+    17.475,
+    "woh"
+   ],
+   [
+    17.684,
+    "jaata,"
+   ],
+   [
+    18.311,
+    "jungle"
+   ],
+   [
+    18.659,
+    "jal"
+   ],
+   [
+    18.937,
+    "jaate,"
+   ],
+   [
+    19.564,
+    "gaon"
+   ],
+   [
+    19.842,
+    "raakh"
+   ],
+   [
+    20.121,
+    "ho"
+   ],
+   [
+    20.33,
+    "jaate."
+   ],
+   [
+    20.956,
+    "Devta"
+   ],
+   [
+    21.304,
+    "bhi"
+   ],
+   [
+    21.513,
+    "dar"
+   ],
+   [
+    21.792,
+    "gaye."
+   ]
+  ],
+  "rom": "Jahan woh jaata, jungle jal jaate, gaon raakh ho jaate. Devta bhi dar gaye."
+ },
+ {
+  "id": "05",
+  "spk": "DEVA",
+  "shot": "plea",
+  "start": 22.558,
+  "end": 25.843,
+  "words": [
+   [
+    22.558,
+    "Ganpati"
+   ],
+   [
+    22.876,
+    "Bappa,"
+   ],
+   [
+    23.406,
+    "bachaiye!"
+   ],
+   [
+    23.989,
+    "Is"
+   ],
+   [
+    24.201,
+    "aag"
+   ],
+   [
+    24.412,
+    "ko"
+   ],
+   [
+    24.571,
+    "koi"
+   ],
+   [
+    24.783,
+    "nahi"
+   ],
+   [
+    24.995,
+    "rok"
+   ],
+   [
+    25.207,
+    "pa"
+   ],
+   [
+    25.366,
+    "raha!"
+   ]
+  ],
+  "rom": "Ganpati Bappa, bachaiye! Is aag ko koi nahi rok pa raha!"
+ },
+ {
+  "id": "06",
+  "spk": "GANESH",
+  "shot": "ganesh_says",
+  "start": 25.983,
+  "end": 28.839,
+  "words": [
+   [
+    25.983,
+    "Chinta"
+   ],
+   [
+    26.231,
+    "mat"
+   ],
+   [
+    26.479,
+    "karo."
+   ],
+   [
+    27.038,
+    "Is"
+   ],
+   [
+    27.287,
+    "aag"
+   ],
+   [
+    27.535,
+    "ko"
+   ],
+   [
+    27.721,
+    "main"
+   ],
+   [
+    27.908,
+    "khud"
+   ],
+   [
+    28.156,
+    "sambhaloonga."
+   ]
+  ],
+  "rom": "Chinta mat karo. Is aag ko main khud sambhaloonga."
+ },
+ {
+  "id": "07",
+  "spk": "N",
+  "shot": "swallow",
+  "start": 28.979,
+  "end": 33.889,
+  "words": [
+   [
+    28.979,
+    "Ganesh"
+   ],
+   [
+    29.325,
+    "ji"
+   ],
+   [
+    29.532,
+    "ne"
+   ],
+   [
+    29.74,
+    "vishaal"
+   ],
+   [
+    30.085,
+    "roop"
+   ],
+   [
+    30.362,
+    "liya,"
+   ],
+   [
+    30.984,
+    "aur"
+   ],
+   [
+    31.261,
+    "Analasur"
+   ],
+   [
+    31.745,
+    "ko"
+   ],
+   [
+    31.953,
+    "ek"
+   ],
+   [
+    32.229,
+    "hi"
+   ],
+   [
+    32.437,
+    "baar"
+   ],
+   [
+    32.713,
+    "mein"
+   ],
+   [
+    32.921,
+    "nigal"
+   ],
+   [
+    33.266,
+    "liya!"
+   ]
+  ],
+  "rom": "Ganesh ji ne vishaal roop liya, aur Analasur ko ek hi baar mein nigal liya!"
+ },
+ {
+  "id": "08",
+  "spk": "N",
+  "shot": "belly",
+  "start": 34.029,
+  "end": 38.506,
+  "words": [
+   [
+    34.029,
+    "Duniya"
+   ],
+   [
+    34.363,
+    "bach"
+   ],
+   [
+    34.63,
+    "gayi..."
+   ],
+   [
+    35.232,
+    "par"
+   ],
+   [
+    35.499,
+    "ab"
+   ],
+   [
+    35.766,
+    "Ganesh"
+   ],
+   [
+    36.101,
+    "ji"
+   ],
+   [
+    36.301,
+    "ke"
+   ],
+   [
+    36.502,
+    "pet"
+   ],
+   [
+    36.769,
+    "mein,"
+   ],
+   [
+    37.303,
+    "aag"
+   ],
+   [
+    37.571,
+    "jalne"
+   ],
+   [
+    37.905,
+    "lagi."
+   ]
+  ],
+  "rom": "Duniya bach gayi... par ab Ganesh ji ke pet mein, aag jalne lagi."
+ },
+ {
+  "id": "09",
+  "spk": "N",
+  "shot": "tries",
+  "start": 38.646,
+  "end": 44.829,
+  "words": [
+   [
+    38.646,
+    "Devtaon"
+   ],
+   [
+    39.017,
+    "ne"
+   ],
+   [
+    39.203,
+    "sab"
+   ],
+   [
+    39.45,
+    "kuch"
+   ],
+   [
+    39.698,
+    "aazmaaya..."
+   ],
+   [
+    40.378,
+    "Chandrama"
+   ],
+   [
+    40.749,
+    "ki"
+   ],
+   [
+    40.934,
+    "thandak,"
+   ],
+   [
+    41.552,
+    "kamal,"
+   ],
+   [
+    42.171,
+    "aur"
+   ],
+   [
+    42.418,
+    "jal"
+   ],
+   [
+    42.665,
+    "ki"
+   ],
+   [
+    42.851,
+    "bauchhaar..."
+   ],
+   [
+    43.469,
+    "par"
+   ],
+   [
+    43.716,
+    "jalan"
+   ],
+   [
+    44.026,
+    "nahi"
+   ],
+   [
+    44.273,
+    "ruki."
+   ]
+  ],
+  "rom": "Devtaon ne sab kuch aazmaaya... Chandrama ki thandak, kamal, aur jal ki bauchhaar... par jalan nahi ruki."
+ },
+ {
+  "id": "10",
+  "spk": "N",
+  "shot": "rishis",
+  "start": 44.969,
+  "end": 48.748,
+  "words": [
+   [
+    44.969,
+    "Tab"
+   ],
+   [
+    45.239,
+    "kuch"
+   ],
+   [
+    45.509,
+    "rishi"
+   ],
+   [
+    45.779,
+    "aaye,"
+   ],
+   [
+    46.386,
+    "apne"
+   ],
+   [
+    46.724,
+    "haathon"
+   ],
+   [
+    46.994,
+    "mein"
+   ],
+   [
+    47.196,
+    "hari"
+   ],
+   [
+    47.466,
+    "doorva"
+   ],
+   [
+    47.803,
+    "ghaas"
+   ],
+   [
+    48.073,
+    "lekar."
+   ]
+  ],
+  "rom": "Tab kuch rishi aaye, apne haathon mein hari doorva ghaas lekar."
+ },
+ {
+  "id": "11",
+  "spk": "N",
+  "shot": "place",
+  "start": 48.888,
+  "end": 52.719,
+  "words": [
+   [
+    48.888,
+    "Unhone"
+   ],
+   [
+    49.348,
+    "ikkees"
+   ],
+   [
+    49.807,
+    "doorva,"
+   ],
+   [
+    50.574,
+    "Ganesh"
+   ],
+   [
+    50.957,
+    "ji"
+   ],
+   [
+    51.186,
+    "ke"
+   ],
+   [
+    51.416,
+    "sir"
+   ],
+   [
+    51.723,
+    "par"
+   ],
+   [
+    52.029,
+    "rakhin..."
+   ]
+  ],
+  "rom": "Unhone ikkees doorva, Ganesh ji ke sir par rakhin..."
+ },
+ {
+  "id": "12",
+  "spk": "N",
+  "shot": "cool",
+  "start": 52.824,
+  "end": 57.701,
+  "words": [
+   [
+    52.824,
+    "Aur"
+   ],
+   [
+    53.077,
+    "chamatkaar"
+   ],
+   [
+    53.52,
+    "ho"
+   ],
+   [
+    53.71,
+    "gaya!"
+   ],
+   [
+    54.281,
+    "Pet"
+   ],
+   [
+    54.534,
+    "ki"
+   ],
+   [
+    54.724,
+    "aag"
+   ],
+   [
+    54.977,
+    "shaant"
+   ],
+   [
+    55.231,
+    "ho"
+   ],
+   [
+    55.421,
+    "gayi,"
+   ],
+   [
+    55.991,
+    "aur"
+   ],
+   [
+    56.244,
+    "Ganesh"
+   ],
+   [
+    56.561,
+    "ji"
+   ],
+   [
+    56.751,
+    "muskura"
+   ],
+   [
+    57.131,
+    "uthe."
+   ]
+  ],
+  "rom": "Aur chamatkaar ho gaya! Pet ki aag shaant ho gayi, aur Ganesh ji muskura uthe."
+ },
+ {
+  "id": "13",
+  "spk": "GANESH",
+  "shot": "boon",
+  "start": 57.841,
+  "end": 62.333,
+  "words": [
+   [
+    57.841,
+    "Aaj"
+   ],
+   [
+    58.09,
+    "se"
+   ],
+   [
+    58.278,
+    "doorva"
+   ],
+   [
+    58.59,
+    "mujhe"
+   ],
+   [
+    58.839,
+    "sabse"
+   ],
+   [
+    59.151,
+    "priya"
+   ],
+   [
+    59.463,
+    "hai."
+   ],
+   [
+    59.962,
+    "Jo"
+   ],
+   [
+    60.15,
+    "ise"
+   ],
+   [
+    60.399,
+    "chadhaayega,"
+   ],
+   [
+    61.086,
+    "main"
+   ],
+   [
+    61.273,
+    "prasann"
+   ],
+   [
+    61.71,
+    "rahoonga."
+   ]
+  ],
+  "rom": "Aaj se doorva mujhe sabse priya hai. Jo ise chadhaayega, main prasann rahoonga."
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "today",
+  "start": 62.473,
+  "end": 69.395,
+  "words": [
+   [
+    62.473,
+    "Manyata"
+   ],
+   [
+    62.906,
+    "hai,"
+   ],
+   [
+    63.483,
+    "isiliye"
+   ],
+   [
+    63.915,
+    "aaj"
+   ],
+   [
+    64.204,
+    "bhi"
+   ],
+   [
+    64.42,
+    "Ganpati"
+   ],
+   [
+    64.853,
+    "pooja"
+   ],
+   [
+    65.141,
+    "mein,"
+   ],
+   [
+    65.718,
+    "ikkees"
+   ],
+   [
+    66.15,
+    "doorva"
+   ],
+   [
+    66.511,
+    "chadhaayi"
+   ],
+   [
+    66.871,
+    "jaati"
+   ],
+   [
+    67.16,
+    "hai..."
+   ],
+   [
+    67.737,
+    "unki"
+   ],
+   [
+    68.097,
+    "sheetalta"
+   ],
+   [
+    68.53,
+    "ke"
+   ],
+   [
+    68.746,
+    "liye."
+   ]
+  ],
+  "rom": "Manyata hai, isiliye aaj bhi Ganpati pooja mein, ikkees doorva chadhaayi jaati hai... unki sheetalta ke liye."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "thanks",
+  "start": 69.535,
+  "end": 75.633,
+  "words": [
+   [
+    69.535,
+    "Toh"
+   ],
+   [
+    69.734,
+    "agli"
+   ],
+   [
+    70.065,
+    "baar"
+   ],
+   [
+    70.33,
+    "doorva"
+   ],
+   [
+    70.662,
+    "chadhaao,"
+   ],
+   [
+    71.325,
+    "toh"
+   ],
+   [
+    71.523,
+    "yaad"
+   ],
+   [
+    71.789,
+    "rakhna..."
+   ],
+   [
+    72.451,
+    "isi"
+   ],
+   [
+    72.717,
+    "chhoti"
+   ],
+   [
+    72.982,
+    "si"
+   ],
+   [
+    73.181,
+    "ghaas"
+   ],
+   [
+    73.446,
+    "ne,"
+   ],
+   [
+    73.976,
+    "Bappa"
+   ],
+   [
+    74.307,
+    "ki"
+   ],
+   [
+    74.506,
+    "aag"
+   ],
+   [
+    74.771,
+    "bujhaayi"
+   ],
+   [
+    75.103,
+    "thi."
+   ]
+  ],
+  "rom": "Toh agli baar doorva chadhaao, toh yaad rakhna... isi chhoti si ghaas ne, Bappa ki aag bujhaayi thi."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "cta",
+  "start": 75.808,
+  "end": 80.612,
+  "words": [
+   [
+    75.808,
+    "Ye"
+   ],
+   [
+    75.993,
+    "reel"
+   ],
+   [
+    76.239,
+    "us"
+   ],
+   [
+    76.486,
+    "dost"
+   ],
+   [
+    76.794,
+    "ko"
+   ],
+   [
+    76.978,
+    "bhejo,"
+   ],
+   [
+    77.533,
+    "jo"
+   ],
+   [
+    77.717,
+    "har"
+   ],
+   [
+    77.964,
+    "saal"
+   ],
+   [
+    78.21,
+    "Ganpati"
+   ],
+   [
+    78.58,
+    "ghar"
+   ],
+   [
+    78.826,
+    "laata"
+   ],
+   [
+    79.072,
+    "hai..."
+   ],
+   [
+    79.565,
+    "aur"
+   ],
+   [
+    79.811,
+    "follow"
+   ],
+   [
+    80.058,
+    "karo!"
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo, jo har saal Ganpati ghar laata hai... aur follow karo!"
+ }
+]

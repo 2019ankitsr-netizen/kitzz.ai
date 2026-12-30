@@ -1,0 +1,42 @@
+# (id, speaker, devanagari for TTS, roman caption, speed, pause_after_s, shot)
+LINES = [
+ ("01","N","गणेश जी को दूर्वा घास ही क्यों चढ़ाते हैं? और वो भी पूरी इक्कीस... आख़िर क्यों?",
+          "Ganesh ji ko doorva ghaas hi kyun chadhaate hain? Aur woh bhi poori ikkees... aakhir kyun?",1.0,0.15,"hook"),
+ ("02","N","क्योंकि कथा के अनुसार, गणेश जी ने एक आग वाले असुर को पूरा निगल लिया था!",
+          "Kyunki katha ke anusaar, Ganesh ji ne ek aag waale asur ko poora nigal liya tha!",1.0,0.2,"twist"),
+ ("03","N","उस असुर का नाम था अनलासुर। उसकी आँखों से आग निकलती थी, और साँस से लपटें।",
+          "Us asur ka naam tha Analasur. Uski aankhon se aag nikalti thi, aur saans se lapten.",1.0,0.2,"anala"),
+ ("04","N","जहाँ वो जाता, जंगल जल जाते, गाँव राख हो जाते। देवता भी डर गए।",
+          "Jahan woh jaata, jungle jal jaate, gaon raakh ho jaate. Devta bhi dar gaye.",1.0,0.2,"burning"),
+ ("05","DEVA","गणपति बप्पा, बचाइए! इस आग को कोई नहीं रोक पा रहा!",
+          "Ganpati Bappa, bachaiye! Is aag ko koi nahi rok pa raha!",1.0,0.2,"plea"),
+ ("06","GANESH","चिंता मत करो। इस आग को मैं ख़ुद संभालूँगा।",
+          "Chinta mat karo. Is aag ko main khud sambhaloonga.",1.0,0.2,"ganesh_says"),
+ ("07","N","गणेश जी ने विशाल रूप लिया, और अनलासुर को एक ही बार में निगल लिया!",
+          "Ganesh ji ne vishaal roop liya, aur Analasur ko ek hi baar mein nigal liya!",1.0,0.2,"swallow"),
+ ("08","N","दुनिया बच गई... पर अब गणेश जी के पेट में, आग जलने लगी।",
+          "Duniya bach gayi... par ab Ganesh ji ke pet mein, aag jalne lagi.",1.0,0.2,"belly"),
+ ("09","N","देवताओं ने सब कुछ आज़माया... चंद्रमा की ठंडक, कमल, और जल की बौछार... पर जलन नहीं रुकी।",
+          "Devtaon ne sab kuch aazmaaya... Chandrama ki thandak, kamal, aur jal ki bauchhaar... par jalan nahi ruki.",1.0,0.2,"tries"),
+ ("10","N","तब कुछ ऋषि आए, अपने हाथों में हरी दूर्वा घास लेकर।",
+          "Tab kuch rishi aaye, apne haathon mein hari doorva ghaas lekar.",1.0,0.2,"rishis"),
+ ("11","N","उन्होंने इक्कीस दूर्वा, गणेश जी के सिर पर रखीं...",
+          "Unhone ikkees doorva, Ganesh ji ke sir par rakhin...",1.0,0.15,"place"),
+ ("12","N","और चमत्कार हो गया! पेट की आग शांत हो गई, और गणेश जी मुस्कुरा उठे।",
+          "Aur chamatkaar ho gaya! Pet ki aag shaant ho gayi, aur Ganesh ji muskura uthe.",1.0,0.2,"cool"),
+ ("13","GANESH","आज से दूर्वा मुझे सबसे प्रिय है। जो इसे चढ़ाएगा, मैं प्रसन्न रहूँगा।",
+          "Aaj se doorva mujhe sabse priya hai. Jo ise chadhaayega, main prasann rahoonga.",1.0,0.2,"boon"),
+ ("14","N","मान्यता है, इसीलिए आज भी गणपति पूजा में, इक्कीस दूर्वा चढ़ाई जाती है... उनकी शीतलता के लिए।",
+          "Manyata hai, isiliye aaj bhi Ganpati pooja mein, ikkees doorva chadhaayi jaati hai... unki sheetalta ke liye.",1.0,0.2,"today"),
+ ("15","N","तो अगली बार दूर्वा चढ़ाओ, तो याद रखना... इसी छोटी सी घास ने, बप्पा की आग बुझाई थी।",
+          "Toh agli baar doorva chadhaao, toh yaad rakhna... isi chhoti si ghaas ne, Bappa ki aag bujhaayi thi.",1.0,0.25,"thanks"),
+ ("16","N","ये रील उस दोस्त को भेजो, जो हर साल गणपति घर लाता है... और फ़ॉलो करो!",
+          "Ye reel us dost ko bhejo, jo har saal Ganpati ghar laata hai... aur follow karo!",1.0,0.6,"cta"),
+]
+for _l in LINES: assert len(_l[2].split()) == len(_l[3].split()), _l[0]
+NARR = "Rohit speaks in a deep, expressive and dramatic storytelling voice at a moderately fast pace, with rich emotion and natural intonation"
+PVOICES = {
+ "N":      (NARR, 0, 2),
+ "GANESH": ("Aman speaks in a calm, kind and firm young voice at a moderate pace with clear pronunciation", 0, 1),
+ "DEVA":   ("Aman speaks in a loud, urgent and worried voice at a fast pace with clear pronunciation", 0, 1),
+}
