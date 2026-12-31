@@ -18,6 +18,8 @@ Posts Tue/Thu/Sat/Sun 9:11 PM IST. Drive queue `1u1LtmfLs9m01PS31DlQOVJ_CoVoOzPg
   `village.js` (village().time(0 day..1 dusk), hut, tree, lauki, hen, buffalo, chacha, pumpkin, axe, handi), `body.js` (stage, glassHead, macro tongue, molecule, casein, mirchi, face()),
   `sunrise.js` (toyClock/clockPost .set(hours), toySun, dong() mountain village .set(day, t, sunX, sunY, dusk), kutch() salt desert at night, camel, teaGarden, twoClocks, pin,
   dayNight(root) .set(x) = moving day/night line on the map; labels at the map edge must be shifted inward),
+  `winter.js` (use over village(): winter(V) .set(k 1 frost..0 summer, t) after V.time(); iceWord(txt, col) .freeze(k) .melt(k, t) = solid 3D Hindi word that ices over or melts into a puddle;
+  bori sack, alaav campfire .tick(t), kulhad .set(k) with frozen tea, shawl(person, col), handpump, breath, rings, bubble(txt)). post.py sounds: shiver, freeze, icedrop, creak, drips, birds, moo,
   `kadhai.js` (kitchen lighting, kadhai, oil, bubbles, jalebi, cone, jhara). Add new sets or props as new exports; never change existing ones, so old episodes still render.
 - `sets/india.json`: Survey of India boundary via DataMeet (CC BY 4.0). ALWAYS use this file for India's outline, never another map. Credit "Map data: DataMeet (CC BY 4.0)" in every naksha caption.
 - `<ep>/script.py` + `<ep>/scene.js`: copy the newest episode of the SAME series.
@@ -35,6 +37,7 @@ python3 render.py EP still /tmp/s.jpg 0.3 2 5 ...    # LOOK: red box = safe zone
 python3 render.py EP video /tmp/v.mp4                # background, about 3-7 min
 python3 post.py EP /tmp/v.mp4 /tmp/<BASE>.mp4        # about -14 LUFS
 ```
+Voice check: whisper `small` mishears good Hindi takes; confirm doubtful lines with `large-v3-turbo` before redoing them. On torch >= 2.16 the `@torch.jit.script` line in dac/nn/layers.py is indented.
 ## Look rules
 Frame is tall and narrow: keep heroes inside x ±0.8 at camera distance 4-6. Action belongs between y 560 and 1040 (hook sits at 380-680 during line 1, captions at 1060-1230),
 so aim the camera lower to lift the subject. Close-ups of faces need the front fill light. Something must move on screen in the first second.

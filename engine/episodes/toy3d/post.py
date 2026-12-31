@@ -39,6 +39,29 @@ def zap():return sweep(300,2400,.5,.18)
 def ding():return A.note(1318,.9,'bell',.3)
 def pop():return A.sfx('pop')
 def whoosh():t=t_(.45);return f32(bp(ns(.45),300,2200)*np.sin(np.pi*t/.45)**2*.6)
+def shiver(): # teeth chattering
+    x=np.zeros(int(SR*1.2),'float32')
+    for i in range(15):A.place(x,f32(bp(ns(.03),1400,5200)*np.exp(-t_(.03)*140))*(.5+.3*(i%2)),i*.072)
+    return x
+def freeze(): # crackle of ice, then a glassy shimmer
+    x=np.zeros(int(SR*1.3),'float32')
+    for i in range(12):A.place(x,f32(bp(ns(.025),2500,9000)*np.exp(-t_(.025)*180)),i*.035)
+    for i in range(6):A.place(x,A.note(1568*(1+.122*i),.7,'bell',.09),.12+i*.05)
+    return x
+def icedrop():
+    x=np.zeros(int(SR*.8),'float32');A.place(x,A.kick(.5),0)
+    for i,f in enumerate((2093,2637,3136)):A.place(x,A.note(f,.35,'bell',.16-.04*i),i*.045)
+    return x
+def creak():t=t_(.6);return f32(np.sign(np.sin(2*np.pi*np.cumsum(150+60*np.sin(t*9))/SR))*np.sin(np.pi*t/.6)*.08)
+def drips():
+    x=np.zeros(int(SR*2.2),'float32')
+    for i in range(11):A.place(x,sweep(520+70*((i*5)%7),1250+90*((i*3)%5),.07,.3),i*.17+.03*(i%3))
+    return x
+def birds():
+    x=np.zeros(int(SR*1.8),'float32')
+    for i,f in enumerate((2600,3100,2800,3300,2500,3000)):A.place(x,sweep(f,f*1.25,.09,.12),i*.24+.05*(i%2))
+    return x
+def moo():t=t_(1.1);f=150+28*np.sin(np.pi*t/1.1);return f32(np.tanh(2.2*np.sin(2*np.pi*np.cumsum(f)/SR)+.6*np.sin(4*np.pi*np.cumsum(f)/SR))*np.sin(np.pi*t/1.1)**.7*.3)
 FX={k:v for k,v in globals().items() if callable(v)};X=np.zeros(N+SR*4,'float32')
 for k,t,v in getattr(S,'SFX',lambda T,E:[])(T,E):A.place(X,FX[k]()*v,max(0,t))
 if S.LINES:
