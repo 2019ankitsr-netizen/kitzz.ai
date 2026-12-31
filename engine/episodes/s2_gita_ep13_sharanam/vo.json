@@ -1,0 +1,65 @@
+{
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Sab kuch control karke bhi, neend nahi aati?",
+   "start": 0.3,
+   "end": 3.446
+  },
+  {
+   "key": "fear",
+   "text": "Arjun ka mann ulajh gaya tha. Kaunsa dharm sahi, kaunsa galat?",
+   "start": 3.796,
+   "end": 8.43
+  },
+  {
+   "key": "krishna",
+   "text": "Tab Krishna bole,",
+   "start": 8.78,
+   "end": 10.287
+  },
+  {
+   "key": "sh1",
+   "text": "सर्वधर्मान्परित्यज्य / मामेकं शरणं व्रज ।",
+   "start": 10.737,
+   "end": 15.444
+  },
+  {
+   "key": "sh2",
+   "text": "अहं त्वां सर्वपापेभ्यो / मोक्षयिष्यामि मा शुचः ॥",
+   "start": 15.794,
+   "end": 20.366
+  },
+  {
+   "key": "mean1",
+   "text": "Yaani, saari uljhan chhodo, aur bas meri sharan mein aao.",
+   "start": 20.916,
+   "end": 25.055
+  },
+  {
+   "key": "mean2",
+   "text": "Main tumhe har paap se mukt karunga. Shok mat karo.",
+   "start": 25.305,
+   "end": 28.909
+  },
+  {
+   "key": "today",
+   "text": "Result ka kya hoga? Log kya kahenge? Kal kya hoga? Jo haath mein nahi, use chhod do.",
+   "start": 29.309,
+   "end": 35.753
+  },
+  {
+   "key": "shoot",
+   "text": "Toh mutthi kholo, bharosa rakho, aur halke ho jao.",
+   "start": 36.103,
+   "end": 39.892
+  },
+  {
+   "key": "cta",
+   "text": "Jo har baat ki tension leta hai, use ye bhejo. Kyunki,",
+   "start": 40.392,
+   "end": 44.284
+  }
+ ],
+ "total": 44.634
+}
