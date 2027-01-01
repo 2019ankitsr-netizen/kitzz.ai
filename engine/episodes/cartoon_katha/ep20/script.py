@@ -1,0 +1,42 @@
+# (id, speaker, devanagari for TTS, roman caption, speed, pause_after_s, shot)
+LINES = [
+ ("01","N","एक गाँव, जहाँ घरों में दरवाज़े ही नहीं हैं! न दरवाज़ा, न ताला... आख़िर क्यों?",
+          "Ek gaon, jahan gharon mein darwaaze hi nahi hain! Na darwaaza, na taala... aakhir kyun?",1.0,0.15,"hook"),
+ ("02","N","क्योंकि मान्यता है, इस गाँव की रखवाली, ख़ुद शनि देव करते हैं!",
+          "Kyunki manyata hai, is gaon ki rakhwaali, khud Shani dev karte hain!",1.0,0.2,"twist"),
+ ("03","N","ये है शनि शिंगणापुर, महाराष्ट्र का एक छोटा सा गाँव। पर ये शुरू कैसे हुआ?",
+          "Ye hai Shani Shingnapur, Maharashtra ka ek chhota sa gaon. Par ye shuru kaise hua?",1.0,0.2,"village"),
+ ("04","N","कहते हैं, बहुत पहले यहाँ भारी बाढ़ आई, और नदी के किनारे, एक बड़ी काली शिला आकर रुक गई।",
+          "Kehte hain, bahut pehle yahan bhaari baadh aayi, aur nadi ke kinaare, ek badi kaali shila aakar ruk gayi.",1.0,0.2,"flood"),
+ ("05","N","कुछ चरवाहे वहाँ पहुँचे, और एक ने डंडे से उस शिला को छुआ।",
+          "Kuch charwaahe wahan pahunche, aur ek ne dande se us shila ko chhua.",1.0,0.2,"shepherds"),
+ ("06","N","और तभी, उस पत्थर से लाल धार बहने लगी!",
+          "Aur tabhi, us patthar se laal dhaar behne lagi!",1.0,0.2,"redstream"),
+ ("07","SHEP","अरे बाप रे! ये कोई आम पत्थर नहीं है!",
+          "Arre baap re! Ye koi aam patthar nahi hai!",1.0,0.2,"shock"),
+ ("08","N","उसी रात, पूरे गाँव में दीये जले, और शनि देव उस चरवाहे के सपने में आए।",
+          "Usi raat, poore gaon mein diye jale, aur Shani dev us charwaahe ke sapne mein aaye.",1.0,0.2,"dream"),
+ ("09","SHANI","वो शिला मैं ही हूँ। रोज़ मेरी पूजा करना, और शनिवार को तेल चढ़ाना।",
+          "Woh shila main hi hoon. Roz meri pooja karna, aur Shanivaar ko tel chadhaana.",1.0,0.2,"shani_says"),
+ ("10","SHEP","प्रभु, हम आपके लिए एक सुंदर मंदिर बनाएँगे, ऊँची छत वाला!",
+          "Prabhu, hum aapke liye ek sundar mandir banaayenge, oonchi chhat waala!",1.0,0.2,"offer"),
+ ("11","SHANI","मुझे छत नहीं चाहिए। ये पूरा आसमान ही मेरी छत है।",
+          "Mujhe chhat nahi chahiye. Ye poora aasmaan hi meri chhat hai.",1.0,0.2,"sky_roof"),
+ ("12","SHANI","और तुम्हें दरवाज़ों की भी ज़रूरत नहीं। इस गाँव की रक्षा मैं करूँगा।",
+          "Aur tumhe darwaazon ki bhi zaroorat nahi. Is gaon ki raksha main karoonga.",1.0,0.25,"promise"),
+ ("13","N","मान्यता है, इसीलिए आज भी वो शिला, खुले आसमान के नीचे है, बिना छत के।",
+          "Manyata hai, isiliye aaj bhi woh shila, khule aasmaan ke neeche hai, bina chhat ke.",1.0,0.2,"today"),
+ ("14","N","और कहते हैं, यहाँ के बहुत से घरों में, आज भी दरवाज़े नहीं लगाए जाते।",
+          "Aur kehte hain, yahan ke bahut se gharon mein, aaj bhi darwaaze nahi lagaaye jaate.",1.0,0.2,"doors_today"),
+ ("15","N","शनिवार की शाम, भक्त तेल चढ़ाते हैं, दीये जलाते हैं, और भरोसा रखते हैं... कि शनि देव देख रहे हैं।",
+          "Shanivaar ki shaam, bhakt tel chadhaate hain, diye jalaate hain, aur bharosa rakhte hain... ki Shani dev dekh rahe hain.",1.0,0.25,"evening"),
+ ("16","N","ये रील उस दोस्त को भेजो, जो रात को तीन बार ताला चेक करता है... और फ़ॉलो करो!",
+          "Ye reel us dost ko bhejo, jo raat ko teen baar taala check karta hai... aur follow karo!",1.0,0.6,"cta"),
+]
+for _l in LINES: assert len(_l[2].split()) == len(_l[3].split()), _l[0]
+NARR = "Rohit speaks in a deep, expressive and dramatic storytelling voice at a moderately fast pace, with rich emotion and natural intonation"
+PVOICES = {
+ "N":     (NARR, 0, 2),
+ "SHANI": ("Aman speaks in a deep, slow, calm and powerful voice with authority and clear pronunciation", -2.5, 1),
+ "SHEP":  ("Aman speaks in a loud, surprised and excited village voice at a fast pace with clear pronunciation", 0, 1),
+}

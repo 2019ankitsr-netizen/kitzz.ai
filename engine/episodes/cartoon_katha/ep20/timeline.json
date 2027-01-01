@@ -1,0 +1,1062 @@
+[
+ {
+  "id": "01",
+  "spk": "N",
+  "shot": "hook",
+  "start": 0.25,
+  "end": 5.705,
+  "words": [
+   [
+    0.25,
+    "Ek"
+   ],
+   [
+    0.507,
+    "gaon,"
+   ],
+   [
+    1.084,
+    "jahan"
+   ],
+   [
+    1.341,
+    "gharon"
+   ],
+   [
+    1.598,
+    "mein"
+   ],
+   [
+    1.79,
+    "darwaaze"
+   ],
+   [
+    2.175,
+    "hi"
+   ],
+   [
+    2.368,
+    "nahi"
+   ],
+   [
+    2.625,
+    "hain!"
+   ],
+   [
+    3.138,
+    "Na"
+   ],
+   [
+    3.331,
+    "darwaaza,"
+   ],
+   [
+    4.037,
+    "na"
+   ],
+   [
+    4.229,
+    "taala..."
+   ],
+   [
+    4.807,
+    "aakhir"
+   ],
+   [
+    5.128,
+    "kyun?"
+   ]
+  ],
+  "rom": "Ek gaon, jahan gharon mein darwaaze hi nahi hain! Na darwaaza, na taala... aakhir kyun?"
+ },
+ {
+  "id": "02",
+  "spk": "N",
+  "shot": "twist",
+  "start": 5.81,
+  "end": 10.088,
+  "words": [
+   [
+    5.81,
+    "Kyunki"
+   ],
+   [
+    6.134,
+    "manyata"
+   ],
+   [
+    6.523,
+    "hai,"
+   ],
+   [
+    7.042,
+    "is"
+   ],
+   [
+    7.301,
+    "gaon"
+   ],
+   [
+    7.56,
+    "ki"
+   ],
+   [
+    7.755,
+    "rakhwaali,"
+   ],
+   [
+    8.468,
+    "khud"
+   ],
+   [
+    8.727,
+    "Shani"
+   ],
+   [
+    8.986,
+    "dev"
+   ],
+   [
+    9.245,
+    "karte"
+   ],
+   [
+    9.569,
+    "hain!"
+   ]
+  ],
+  "rom": "Kyunki manyata hai, is gaon ki rakhwaali, khud Shani dev karte hain!"
+ },
+ {
+  "id": "03",
+  "spk": "N",
+  "shot": "village",
+  "start": 10.228,
+  "end": 15.357,
+  "words": [
+   [
+    10.228,
+    "Ye"
+   ],
+   [
+    10.428,
+    "hai"
+   ],
+   [
+    10.628,
+    "Shani"
+   ],
+   [
+    10.894,
+    "Shingnapur,"
+   ],
+   [
+    11.693,
+    "Maharashtra"
+   ],
+   [
+    12.226,
+    "ka"
+   ],
+   [
+    12.426,
+    "ek"
+   ],
+   [
+    12.693,
+    "chhota"
+   ],
+   [
+    12.959,
+    "sa"
+   ],
+   [
+    13.159,
+    "gaon."
+   ],
+   [
+    13.758,
+    "Par"
+   ],
+   [
+    14.025,
+    "ye"
+   ],
+   [
+    14.225,
+    "shuru"
+   ],
+   [
+    14.491,
+    "kaise"
+   ],
+   [
+    14.758,
+    "hua?"
+   ]
+  ],
+  "rom": "Ye hai Shani Shingnapur, Maharashtra ka ek chhota sa gaon. Par ye shuru kaise hua?"
+ },
+ {
+  "id": "04",
+  "spk": "N",
+  "shot": "flood",
+  "start": 15.497,
+  "end": 20.925,
+  "words": [
+   [
+    15.497,
+    "Kehte"
+   ],
+   [
+    15.771,
+    "hain,"
+   ],
+   [
+    16.21,
+    "bahut"
+   ],
+   [
+    16.484,
+    "pehle"
+   ],
+   [
+    16.758,
+    "yahan"
+   ],
+   [
+    16.978,
+    "bhaari"
+   ],
+   [
+    17.197,
+    "baadh"
+   ],
+   [
+    17.416,
+    "aayi,"
+   ],
+   [
+    17.91,
+    "aur"
+   ],
+   [
+    18.129,
+    "nadi"
+   ],
+   [
+    18.348,
+    "ke"
+   ],
+   [
+    18.513,
+    "kinaare,"
+   ],
+   [
+    19.061,
+    "ek"
+   ],
+   [
+    19.28,
+    "badi"
+   ],
+   [
+    19.5,
+    "kaali"
+   ],
+   [
+    19.719,
+    "shila"
+   ],
+   [
+    19.938,
+    "aakar"
+   ],
+   [
+    20.213,
+    "ruk"
+   ],
+   [
+    20.432,
+    "gayi."
+   ]
+  ],
+  "rom": "Kehte hain, bahut pehle yahan bhaari baadh aayi, aur nadi ke kinaare, ek badi kaali shila aakar ruk gayi."
+ },
+ {
+  "id": "05",
+  "spk": "N",
+  "shot": "shepherds",
+  "start": 21.065,
+  "end": 25.779,
+  "words": [
+   [
+    21.065,
+    "Kuch"
+   ],
+   [
+    21.369,
+    "charwaahe"
+   ],
+   [
+    21.826,
+    "wahan"
+   ],
+   [
+    22.13,
+    "pahunche,"
+   ],
+   [
+    22.89,
+    "aur"
+   ],
+   [
+    23.194,
+    "ek"
+   ],
+   [
+    23.498,
+    "ne"
+   ],
+   [
+    23.726,
+    "dande"
+   ],
+   [
+    24.031,
+    "se"
+   ],
+   [
+    24.259,
+    "us"
+   ],
+   [
+    24.563,
+    "shila"
+   ],
+   [
+    24.867,
+    "ko"
+   ],
+   [
+    25.095,
+    "chhua."
+   ]
+  ],
+  "rom": "Kuch charwaahe wahan pahunche, aur ek ne dande se us shila ko chhua."
+ },
+ {
+  "id": "06",
+  "spk": "N",
+  "shot": "redstream",
+  "start": 25.919,
+  "end": 28.856,
+  "words": [
+   [
+    25.919,
+    "Aur"
+   ],
+   [
+    26.164,
+    "tabhi,"
+   ],
+   [
+    26.715,
+    "us"
+   ],
+   [
+    26.959,
+    "patthar"
+   ],
+   [
+    27.327,
+    "se"
+   ],
+   [
+    27.51,
+    "laal"
+   ],
+   [
+    27.755,
+    "dhaar"
+   ],
+   [
+    28.0,
+    "behne"
+   ],
+   [
+    28.306,
+    "lagi!"
+   ]
+  ],
+  "rom": "Aur tabhi, us patthar se laal dhaar behne lagi!"
+ },
+ {
+  "id": "07",
+  "spk": "SHEP",
+  "shot": "shock",
+  "start": 28.996,
+  "end": 31.899,
+  "words": [
+   [
+    28.996,
+    "Arre"
+   ],
+   [
+    29.254,
+    "baap"
+   ],
+   [
+    29.512,
+    "re!"
+   ],
+   [
+    30.028,
+    "Ye"
+   ],
+   [
+    30.222,
+    "koi"
+   ],
+   [
+    30.48,
+    "aam"
+   ],
+   [
+    30.738,
+    "patthar"
+   ],
+   [
+    31.125,
+    "nahi"
+   ],
+   [
+    31.383,
+    "hai!"
+   ]
+  ],
+  "rom": "Arre baap re! Ye koi aam patthar nahi hai!"
+ },
+ {
+  "id": "08",
+  "spk": "N",
+  "shot": "dream",
+  "start": 32.039,
+  "end": 37.124,
+  "words": [
+   [
+    32.039,
+    "Usi"
+   ],
+   [
+    32.296,
+    "raat,"
+   ],
+   [
+    32.875,
+    "poore"
+   ],
+   [
+    33.133,
+    "gaon"
+   ],
+   [
+    33.39,
+    "mein"
+   ],
+   [
+    33.584,
+    "diye"
+   ],
+   [
+    33.841,
+    "jale,"
+   ],
+   [
+    34.42,
+    "aur"
+   ],
+   [
+    34.678,
+    "Shani"
+   ],
+   [
+    34.935,
+    "dev"
+   ],
+   [
+    35.193,
+    "us"
+   ],
+   [
+    35.45,
+    "charwaahe"
+   ],
+   [
+    35.837,
+    "ke"
+   ],
+   [
+    36.03,
+    "sapne"
+   ],
+   [
+    36.352,
+    "mein"
+   ],
+   [
+    36.545,
+    "aaye."
+   ]
+  ],
+  "rom": "Usi raat, poore gaon mein diye jale, aur Shani dev us charwaahe ke sapne mein aaye."
+ },
+ {
+  "id": "09",
+  "spk": "SHANI",
+  "shot": "shani_says",
+  "start": 37.264,
+  "end": 42.143,
+  "words": [
+   [
+    37.264,
+    "Woh"
+   ],
+   [
+    37.473,
+    "shila"
+   ],
+   [
+    37.752,
+    "main"
+   ],
+   [
+    37.961,
+    "hi"
+   ],
+   [
+    38.17,
+    "hoon."
+   ],
+   [
+    38.728,
+    "Roz"
+   ],
+   [
+    39.006,
+    "meri"
+   ],
+   [
+    39.285,
+    "pooja"
+   ],
+   [
+    39.564,
+    "karna,"
+   ],
+   [
+    40.261,
+    "aur"
+   ],
+   [
+    40.54,
+    "Shanivaar"
+   ],
+   [
+    40.958,
+    "ko"
+   ],
+   [
+    41.167,
+    "tel"
+   ],
+   [
+    41.446,
+    "chadhaana."
+   ]
+  ],
+  "rom": "Woh shila main hi hoon. Roz meri pooja karna, aur Shanivaar ko tel chadhaana."
+ },
+ {
+  "id": "10",
+  "spk": "SHEP",
+  "shot": "offer",
+  "start": 42.283,
+  "end": 46.235,
+  "words": [
+   [
+    42.283,
+    "Prabhu,"
+   ],
+   [
+    42.891,
+    "hum"
+   ],
+   [
+    43.134,
+    "aapke"
+   ],
+   [
+    43.438,
+    "liye"
+   ],
+   [
+    43.681,
+    "ek"
+   ],
+   [
+    43.924,
+    "sundar"
+   ],
+   [
+    44.228,
+    "mandir"
+   ],
+   [
+    44.532,
+    "banaayenge,"
+   ],
+   [
+    45.201,
+    "oonchi"
+   ],
+   [
+    45.444,
+    "chhat"
+   ],
+   [
+    45.687,
+    "waala!"
+   ]
+  ],
+  "rom": "Prabhu, hum aapke liye ek sundar mandir banaayenge, oonchi chhat waala!"
+ },
+ {
+  "id": "11",
+  "spk": "SHANI",
+  "shot": "sky_roof",
+  "start": 46.375,
+  "end": 50.231,
+  "words": [
+   [
+    46.375,
+    "Mujhe"
+   ],
+   [
+    46.66,
+    "chhat"
+   ],
+   [
+    46.946,
+    "nahi"
+   ],
+   [
+    47.232,
+    "chahiye."
+   ],
+   [
+    47.946,
+    "Ye"
+   ],
+   [
+    48.16,
+    "poora"
+   ],
+   [
+    48.446,
+    "aasmaan"
+   ],
+   [
+    48.874,
+    "hi"
+   ],
+   [
+    49.088,
+    "meri"
+   ],
+   [
+    49.374,
+    "chhat"
+   ],
+   [
+    49.66,
+    "hai."
+   ]
+  ],
+  "rom": "Mujhe chhat nahi chahiye. Ye poora aasmaan hi meri chhat hai."
+ },
+ {
+  "id": "12",
+  "spk": "SHANI",
+  "shot": "promise",
+  "start": 50.371,
+  "end": 54.667,
+  "words": [
+   [
+    50.371,
+    "Aur"
+   ],
+   [
+    50.635,
+    "tumhe"
+   ],
+   [
+    50.966,
+    "darwaazon"
+   ],
+   [
+    51.362,
+    "ki"
+   ],
+   [
+    51.561,
+    "bhi"
+   ],
+   [
+    51.759,
+    "zaroorat"
+   ],
+   [
+    52.156,
+    "nahi."
+   ],
+   [
+    52.751,
+    "Is"
+   ],
+   [
+    53.015,
+    "gaon"
+   ],
+   [
+    53.279,
+    "ki"
+   ],
+   [
+    53.478,
+    "raksha"
+   ],
+   [
+    53.808,
+    "main"
+   ],
+   [
+    54.006,
+    "karoonga."
+   ]
+  ],
+  "rom": "Aur tumhe darwaazon ki bhi zaroorat nahi. Is gaon ki raksha main karoonga."
+ },
+ {
+  "id": "13",
+  "spk": "N",
+  "shot": "today",
+  "start": 54.842,
+  "end": 60.209,
+  "words": [
+   [
+    54.842,
+    "Manyata"
+   ],
+   [
+    55.245,
+    "hai,"
+   ],
+   [
+    55.782,
+    "isiliye"
+   ],
+   [
+    56.184,
+    "aaj"
+   ],
+   [
+    56.453,
+    "bhi"
+   ],
+   [
+    56.654,
+    "woh"
+   ],
+   [
+    56.855,
+    "shila,"
+   ],
+   [
+    57.459,
+    "khule"
+   ],
+   [
+    57.727,
+    "aasmaan"
+   ],
+   [
+    58.13,
+    "ke"
+   ],
+   [
+    58.331,
+    "neeche"
+   ],
+   [
+    58.599,
+    "hai,"
+   ],
+   [
+    59.136,
+    "bina"
+   ],
+   [
+    59.404,
+    "chhat"
+   ],
+   [
+    59.673,
+    "ke."
+   ]
+  ],
+  "rom": "Manyata hai, isiliye aaj bhi woh shila, khule aasmaan ke neeche hai, bina chhat ke."
+ },
+ {
+  "id": "14",
+  "spk": "N",
+  "shot": "doors_today",
+  "start": 60.349,
+  "end": 64.945,
+  "words": [
+   [
+    60.349,
+    "Aur"
+   ],
+   [
+    60.595,
+    "kehte"
+   ],
+   [
+    60.901,
+    "hain,"
+   ],
+   [
+    61.391,
+    "yahan"
+   ],
+   [
+    61.636,
+    "ke"
+   ],
+   [
+    61.82,
+    "bahut"
+   ],
+   [
+    62.127,
+    "se"
+   ],
+   [
+    62.31,
+    "gharon"
+   ],
+   [
+    62.555,
+    "mein,"
+   ],
+   [
+    63.046,
+    "aaj"
+   ],
+   [
+    63.291,
+    "bhi"
+   ],
+   [
+    63.475,
+    "darwaaze"
+   ],
+   [
+    63.842,
+    "nahi"
+   ],
+   [
+    64.087,
+    "lagaaye"
+   ],
+   [
+    64.394,
+    "jaate."
+   ]
+  ],
+  "rom": "Aur kehte hain, yahan ke bahut se gharon mein, aaj bhi darwaaze nahi lagaaye jaate."
+ },
+ {
+  "id": "15",
+  "spk": "N",
+  "shot": "evening",
+  "start": 65.085,
+  "end": 72.037,
+  "words": [
+   [
+    65.085,
+    "Shanivaar"
+   ],
+   [
+    65.479,
+    "ki"
+   ],
+   [
+    65.676,
+    "shaam,"
+   ],
+   [
+    66.266,
+    "bhakt"
+   ],
+   [
+    66.594,
+    "tel"
+   ],
+   [
+    66.856,
+    "chadhaate"
+   ],
+   [
+    67.184,
+    "hain,"
+   ],
+   [
+    67.709,
+    "diye"
+   ],
+   [
+    67.971,
+    "jalaate"
+   ],
+   [
+    68.299,
+    "hain,"
+   ],
+   [
+    68.824,
+    "aur"
+   ],
+   [
+    69.086,
+    "bharosa"
+   ],
+   [
+    69.414,
+    "rakhte"
+   ],
+   [
+    69.742,
+    "hain..."
+   ],
+   [
+    70.267,
+    "ki"
+   ],
+   [
+    70.463,
+    "Shani"
+   ],
+   [
+    70.726,
+    "dev"
+   ],
+   [
+    70.988,
+    "dekh"
+   ],
+   [
+    71.25,
+    "rahe"
+   ],
+   [
+    71.513,
+    "hain."
+   ]
+  ],
+  "rom": "Shanivaar ki shaam, bhakt tel chadhaate hain, diye jalaate hain, aur bharosa rakhte hain... ki Shani dev dekh rahe hain."
+ },
+ {
+  "id": "16",
+  "spk": "N",
+  "shot": "cta",
+  "start": 72.212,
+  "end": 77.796,
+  "words": [
+   [
+    72.212,
+    "Ye"
+   ],
+   [
+    72.412,
+    "reel"
+   ],
+   [
+    72.678,
+    "us"
+   ],
+   [
+    72.943,
+    "dost"
+   ],
+   [
+    73.276,
+    "ko"
+   ],
+   [
+    73.475,
+    "bhejo,"
+   ],
+   [
+    74.073,
+    "jo"
+   ],
+   [
+    74.273,
+    "raat"
+   ],
+   [
+    74.539,
+    "ko"
+   ],
+   [
+    74.738,
+    "teen"
+   ],
+   [
+    75.004,
+    "baar"
+   ],
+   [
+    75.27,
+    "taala"
+   ],
+   [
+    75.536,
+    "check"
+   ],
+   [
+    75.802,
+    "karta"
+   ],
+   [
+    76.134,
+    "hai..."
+   ],
+   [
+    76.666,
+    "aur"
+   ],
+   [
+    76.932,
+    "follow"
+   ],
+   [
+    77.197,
+    "karo!"
+   ]
+  ],
+  "rom": "Ye reel us dost ko bhejo, jo raat ko teen baar taala check karta hai... aur follow karo!"
+ }
+]
