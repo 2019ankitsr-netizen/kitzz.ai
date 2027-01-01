@@ -66,7 +66,17 @@ def shaker(): # glitter jar
     x=np.zeros(int(SR*.9),'float32')
     for i in range(5):A.place(x,bp(ns(.09),4200,9500)*np.exp(-t_(.09)*38).astype('float32')*.6,i*.15)
     return x
-FX=dict(scribble=scribble,drip=drip,shaker=shaker,tring=tring,clunk=clunk,seeti=seeti,crackle=crackle,snore=snore,birds=birds,static=static,creak=creak,flap=flap,hoot=hoot,clink=clink,fan=fan,powerdown=powerdown,powerup=powerup,match=match,splash=splash,swish=swish,wipe=wipe,shimmer=shimmer,pop=pop,thud=lambda:A.kick(.6))
+def fire(): # bonfire: soft roar with snaps
+    d=1.25;t=t_(d);x=(bp(ns(d),90,700)*np.sin(np.pi*t/d)**.6*(.7+.3*np.sin(2*np.pi*7*t))*.4).astype('float32')
+    for a in R.random(7)*1.1:A.place(x,bp(ns(.025),1200,6000)*np.exp(-t_(.025)*150).astype('float32')*(.5+R.random()*.7),a)
+    return x[:int(SR*d)]
+def rustle(): # heavy quilt being pulled
+    d=.55;t=t_(d);return (bp(ns(d),250,2600)*np.sin(np.pi*t/d)**1.5*(.6+.4*np.sin(2*np.pi*11*t))*.75).astype('float32')
+def chatter(): # teeth clicking in the cold
+    x=np.zeros(int(SR*.8),'float32')
+    for i in range(9):A.place(x,bp(ns(.02),1600,4200)*np.exp(-t_(.02)*190).astype('float32')*1.1,i*.075)
+    return x
+FX=dict(fire=fire,rustle=rustle,chatter=chatter,scribble=scribble,drip=drip,shaker=shaker,tring=tring,clunk=clunk,seeti=seeti,crackle=crackle,snore=snore,birds=birds,static=static,creak=creak,flap=flap,hoot=hoot,clink=clink,fan=fan,powerdown=powerdown,powerup=powerup,match=match,splash=splash,swish=swish,wipe=wipe,shimmer=shimmer,pop=pop,thud=lambda:A.kick(.6))
 fx=np.zeros(N+SR,'float32')
 for k,t,v in S.SFX(T,E):A.place(fx,FX[k]()*v,t)
 for l in TL['lines'][1:]:A.place(fx,wipe()*.3,l['start']-.36)

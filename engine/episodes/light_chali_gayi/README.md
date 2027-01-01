@@ -16,6 +16,10 @@ Posts Mon/Wed/Fri 7:19 PM IST. Drive queue folder `11YXurePHfFJXHbNlp5O76cMZKRJL
   Added in ep04: `reach(p,'L'|'R',[x,y,z])` puts a hand on a world point (use it for anything held), `classroom() .tick(t)` (day set) + `desk(w,h)`, `card(kind) .open(k)` with child-drawn art
   ('saal','scene','madam','dost','dadi' via `cardArt`), `paper() .draw(k) .tip(k)` live rainbow drawing, `sketchPen(col,capped)`, `penCap()`, `glitter(n) .shake() .burst() .hide()`, `faceGlitter(p)`,
   `glitterJar()`, `specs(p)`, `schoolBag()`, `trunk() .open(k)`. post.py sounds: scribble, drip, shaker. Keep loud sounds off the first second of a line, they mask the first word.
+  Added in ep05: `sardiRoom() .mode(night,dark,morning) .modern(bool)` winter bedroom, `palang()` wide bed (mattress top y .5, pillows z -.7), `razai(w,{a,b,plain})` quilt with
+  `.sit({cx,bodies,t,wave})` / `.lie({...})` / `.edge(x)` (slide `cx` for a tug of war; put it at y .5), `aangan() .tick(t)` courtyard + `alav() .set(t)` bonfire (outdoor sets only), `woolCap(p) monkeyCap(p) muffler(p)`,
+  `shawl(p) .on(bool)`, `peanut() shellHalf() bigShell() .open(k) thonga()`. post.py sounds: fire, rustle, chatter. Four people across need x ±.87 and the camera about 6.3 m away.
+  Setup note (Jan 2027): the torch.jit.script line is in dist-packages/dac/nn/layers.py on this image.
 - `index.html`, `render.py` — headless Chrome renders 720x1280 frames; Python adds captions, hook, chips, torch-beam wipe at 1080x1920.
 - `ep01/script.py` (lines, hook, chip, end card, crowd, sound cues) + `ep01/scene.js` (one branch per line id). COPY THIS FOLDER for a new episode.
 - `prep.py` timing, `crowd.py` street shouts, `check_voice.py` speech check, `post.py` score + SFX + -14 LUFS. Voice engine = `../cartoon_katha/voice3.py`.
